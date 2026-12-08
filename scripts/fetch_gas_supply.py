@@ -239,7 +239,39 @@ def log_get_json(url, params, retries=8):
     raise RuntimeError(f"giving up on {url} {params}")
 
 
+CLOSED_AFTER_DAYS = 45  # ENTSOG still revises recent days; treat a year as final 45 days after it ends
+
+
+def year_dir(indicator):
+    return RAW / "entsog" / (indicator.replace(" ", "_") + "_years")
+
+
+def fetch_operator_years(op, indicator, start, end):
+    """Year-chunked fetch with one cache file per closed year, so a daily run only downloads the open year(s)."""
+    ydir = year_dir(indicator)
+    ydir.mkdir(parents=True, exist_ok=True)
+    n_cached = n_rows = 0
+    for y in range(start.year, end.year + 1):
+        f = ydir / f"{op}_{y}.json.gz"
+        closed = date(y, 12, 31) + timedelta(days=CLOSED_AFTER_DAYS) < end
+        if closed and f.exists():
+            n_cached += 1
+            continue
+        s, e = max(start, date(y, 1, 1)), min(date(y, 12, 31), end)
+        j = log_get_json(f"{ENTSOG}/operationaldatas",
+                         {"operatorKey": op, "indicator": indicator, "from": s.isoformat(), "to": e.isoformat(),
+                          "periodType": "day", "timezone": "CET", "limit": 500000})
+        rows = j.get("operationaldatas", [])
+        n_rows += len(rows)
+        with gzip.open(f, "wt", encoding="utf-8") as fh:
+            json.dump(rows, fh)
+        time.sleep(2)
+    log(f"  {indicator} {op}: {n_rows} rows fetched, {n_cached} closed year(s) from cache")
+
+
 def fetch_operator(op, indicator, start, end, chunk="year"):
+    if chunk == "year":
+        return fetch_operator_years(op, indicator, start, end)
     rawdir = RAW / "entsog" / indicator.replace(" ", "_")
     rawdir.mkdir(parents=True, exist_ok=True)
     rows = []
@@ -281,7 +313,9 @@ def fetch_entsog():
 
 def load_raw(indicator):
     recs = []
-    for fn in sorted((RAW / "entsog" / indicator.replace(" ", "_")).glob("DE-TSO-*.json.gz")):
+    ydir = year_dir(indicator)
+    src = ydir if ydir.exists() else RAW / "entsog" / indicator.replace(" ", "_")
+    for fn in sorted(src.glob("DE-TSO-*.json.gz")):
         with gzip.open(fn, "rt", encoding="utf-8") as fh:
             recs += json.load(fh)
     d = to_df([r for r in recs if r.get("pointKey")])
