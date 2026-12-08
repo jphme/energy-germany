@@ -16,15 +16,15 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: astral-sh/setup-uv@v5
+      - uses: astral-sh/setup-uv@v10
         with:
           enable-cache: true
 
       # Raw downloads (closed periods are cached by the fetchers) so history is not refetched every day.
       - name: Restore raw data cache
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: data/raw
           key: raw-${{ github.run_id }}
