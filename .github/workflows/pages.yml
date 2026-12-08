@@ -1,6 +1,7 @@
 name: Deploy site to GitHub Pages
 
-# Optional: needs Settings > Pages > Source "GitHub Actions".
+# Optional: needs Settings > Pages > Source "GitHub Actions" and the repository
+# variable PAGES_ENABLED=true; without it the daily trigger is skipped instead of failing.
 on:
   workflow_run:
     workflows: ["Daily update"]
@@ -18,7 +19,7 @@ concurrency:
 
 jobs:
   deploy:
-    if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
+    if: ${{ vars.PAGES_ENABLED == 'true' && (github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success') }}
     runs-on: ubuntu-latest
     environment:
       name: github-pages

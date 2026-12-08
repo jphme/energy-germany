@@ -81,9 +81,8 @@ Per-step status is written to `report/status.json`. Without `ANTHROPIC_API_KEY` 
 
 Set up once:
 
-1. Repository secrets `ANTHROPIC_API_KEY` (assessment text) and `AGSI_API_KEY` (GIE data). Both are optional; without them the run falls back to the template text and skips GIE.
-2. Settings, Actions, General, Workflow permissions: **Read and write permissions**.
-3. Optional: Settings, Pages, Source **GitHub Actions**. `.github/workflows/pages.yml` then publishes `site/` after every successful daily run.
+1. Repository secrets `ANTHROPIC_API_KEY` (assessment text) and `AGSI_API_KEY` (GIE data). Both are optional; without them the run falls back to the template text and skips GIE. The workflow grants itself write access to commit, so the repository's default workflow permissions can stay read-only.
+2. Optional: Settings, Pages, Source **GitHub Actions**, and add the repository variable `PAGES_ENABLED` = `true` (Settings, Secrets and variables, Actions, Variables). `.github/workflows/pages.yml` then publishes `site/` after every successful daily run. On a private repository the Pages site itself is public unless the account is on GitHub Enterprise.
 
 ## Limitations
 
