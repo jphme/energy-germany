@@ -9,11 +9,11 @@ What changed:
 - Norway pipeline flow (2026-12-07): 1465 GWh/day (-19 vs. yesterday).
 - THE gas price (2026-12-08): 79.3 EUR/MWh (-3.5 vs. yesterday).
 - Day-ahead power price, last 7 days: mean 348, max 994 EUR/MWh (previous week: mean 241.6, max 426.3).
-- Temperature 2026-12-07: 0.1 C (-3.4 C vs. normal); outlook for the next 16 days: mean 4.1 C (+1.5 C vs. normal).
+- Temperature 2026-12-07: 0.1 C (-3.4 C vs. normal); outlook for the next 16 days: mean 4.2 C (+1.6 C vs. normal).
 
 Warning signs: none of the watch indicators is beyond its warning level.
 Next storage checkpoint 2027-01-01: central path 40 %, warning below 38 % (now 47.4 %).
-Scenarios: replaying the weather of 76 past winters from today's storage level, 14 would leave more than 1 TWh of demand unmet under central supply assumptions (27 under pessimistic, 7 under optimistic) before any market response. This is a weather replay with judgement-based supply assumptions, not a forecast.
+Scenarios: replaying the weather of 76 past winters from today's storage level, 11 would leave more than 1 TWh of demand unmet under central supply assumptions (23 under pessimistic, 7 under optimistic) before any market response. This is a weather replay with judgement-based supply assumptions, not a forecast.
 
 Data note: these update steps failed today: fetch_gie.
 

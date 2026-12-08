@@ -2,7 +2,7 @@
 WARNING: no data for filter=1224 region=DE res=quarterhour
 [smard_forecast_vs_actual_15min.csv] rows=1632 cols=18 min=2026-11-23 00:00:00+01:00 max=2026-12-09 23:45:00+01:00 NaN-share=0.041
 [smard_forecast_vs_actual.csv] rows=408 cols=18 min=2026-11-23 00:00:00+01:00 max=2026-12-09 23:00:00+01:00 NaN-share=0.041
-[smard_generation_hourly.csv] rows=382 cols=19 min=2026-11-23 00:00:00+01:00 max=2026-12-08 21:00:00+01:00 NaN-share=0.054
+[smard_generation_hourly.csv] rows=382 cols=19 min=2026-11-23 00:00:00+01:00 max=2026-12-08 21:00:00+01:00 NaN-share=0.053
 [smard_price_dayahead.csv] rows=408 cols=19 min=2026-11-23 00:00:00+01:00 max=2026-12-09 23:00:00+01:00 NaN-share=0.003
 [smard_price_dayahead_15min.csv] rows=1632 cols=1 min=2026-11-23 00:00:00+01:00 max=2026-12-09 23:45:00+01:00 NaN-share=0.000
 [smard_crossborder.csv] rows=408 cols=72 min=2026-11-23 00:00:00+01:00 max=2026-12-09 23:00:00+01:00 NaN-share=0.040

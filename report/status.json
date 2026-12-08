@@ -1,45 +1,45 @@
 {
-  "started": "2026-12-08T21:18:54+00:00",
+  "started": "2026-12-08T21:54:23+00:00",
   "steps": {
     "fetch_temperature": {
       "script": "scripts/fetch_temperature.py",
       "status": "ok",
-      "seconds": 2.3
+      "seconds": 2.8
     },
     "fetch_temperature_dwd": {
       "script": "scripts/fetch_temperature_dwd.py",
       "status": "ok",
-      "seconds": 16.6
+      "seconds": 10.8
     },
     "fetch_energycharts_power": {
       "script": "scripts/fetch_energycharts_power.py",
       "status": "ok",
-      "seconds": 269.3
+      "seconds": 46.5
     },
     "fetch_energycharts_prices_flows": {
       "script": "scripts/fetch_energycharts_prices_flows.py",
       "status": "ok",
-      "seconds": 438.7
+      "seconds": 40.4
     },
     "fetch_energycharts_frequency": {
       "script": "scripts/fetch_energycharts_frequency.py",
       "status": "ok",
-      "seconds": 319.4
+      "seconds": 35.1
     },
     "fetch_smard": {
       "script": "scripts/fetch_smard.py",
       "status": "ok",
-      "seconds": 90.5
+      "seconds": 11.5
     },
     "fetch_gas_storage": {
       "script": "scripts/fetch_gas_storage.py",
       "status": "ok",
-      "seconds": 19.3
+      "seconds": 22.4
     },
     "fetch_gas_supply": {
       "script": "scripts/fetch_gas_supply.py",
       "status": "ok",
-      "seconds": 780.7
+      "seconds": 918.2
     },
     "fetch_gie": {
       "script": "scripts/fetch_gie.py --no-company",
@@ -58,7 +58,7 @@
     "model_gas": {
       "script": "model/gas_model.py",
       "status": "ok",
-      "seconds": 23.3
+      "seconds": 28.4
     },
     "model_gas_doc": {
       "script": "model/make_gas_doc.py",
@@ -68,26 +68,26 @@
     "model_power": {
       "script": "model/power_model.py",
       "status": "ok",
-      "seconds": 1.6
+      "seconds": 1.8
     },
     "build_site_data": {
       "script": "scripts/build_site_data.py",
       "status": "ok",
-      "seconds": 0.6
+      "seconds": 0.7
     },
     "make_charts": {
       "script": "scripts/make_charts.py",
       "status": "ok",
-      "seconds": 2.1
+      "seconds": 2.8
     },
     "assess": {
       "script": "scripts/assess.py",
       "status": "ok",
-      "seconds": 0.4
+      "seconds": 0.5
     }
   },
-  "finished": "2026-12-08T21:51:40+00:00",
-  "total_seconds": 1965.9,
+  "finished": "2026-12-08T22:13:06+00:00",
+  "total_seconds": 1122.7,
   "all_fetch_failed": false,
   "model_failed": false
 }

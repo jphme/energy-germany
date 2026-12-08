@@ -93,67 +93,67 @@
    "days": 16,
    "from": "2026-12-08",
    "to": "2026-12-23",
-   "mean_c": 4.1,
-   "min_c": 1.5,
-   "anomaly_c": 1.5
+   "mean_c": 4.2,
+   "min_c": 1.6,
+   "anomaly_c": 1.6
   }
  },
  "scenarios_gas": {
   "basis": "weather replay of past winters, trend-adjusted; winters_with_shortfall = replayed winters with any unmet demand",
   "cases": {
    "pessimistisch": {
-    "winters_with_shortfall": 28,
+    "winters_with_shortfall": 27,
     "of": 76,
-    "share": 0.368,
-    "winters_with_min_fill_below_10pct": 37,
-    "fill_1apr_median_pct": 12.8,
-    "fill_1apr_p10_pct": 3.2,
-    "winters_gap_over_1twh": 27
+    "share": 0.355,
+    "winters_with_min_fill_below_10pct": 34,
+    "fill_1apr_median_pct": 13.8,
+    "fill_1apr_p10_pct": 3.3,
+    "winters_gap_over_1twh": 23
    },
    "zentral": {
-    "winters_with_shortfall": 18,
+    "winters_with_shortfall": 16,
     "of": 76,
-    "share": 0.237,
-    "winters_with_min_fill_below_10pct": 24,
-    "fill_1apr_median_pct": 18.3,
-    "fill_1apr_p10_pct": 4.8,
-    "winters_gap_over_1twh": 14
+    "share": 0.211,
+    "winters_with_min_fill_below_10pct": 22,
+    "fill_1apr_median_pct": 19.3,
+    "fill_1apr_p10_pct": 5.2,
+    "winters_gap_over_1twh": 11
    },
    "optimistisch": {
     "winters_with_shortfall": 8,
     "of": 76,
     "share": 0.105,
-    "winters_with_min_fill_below_10pct": 11,
-    "fill_1apr_median_pct": 29.4,
-    "fill_1apr_p10_pct": 11.3,
+    "winters_with_min_fill_below_10pct": 8,
+    "fill_1apr_median_pct": 30.4,
+    "fill_1apr_p10_pct": 12.1,
     "winters_gap_over_1twh": 7
    },
    "lng_squeeze": {
-    "winters_with_shortfall": 33,
+    "winters_with_shortfall": 28,
     "of": 76,
-    "share": 0.434,
-    "winters_with_min_fill_below_10pct": 40,
-    "fill_1apr_median_pct": 11.8,
-    "fill_1apr_p10_pct": 3.0,
-    "winters_gap_over_1twh": 28
+    "share": 0.368,
+    "winters_with_min_fill_below_10pct": 38,
+    "fill_1apr_median_pct": 12.6,
+    "fill_1apr_p10_pct": 3.1,
+    "winters_gap_over_1twh": 25
    },
    "norway_outage": {
     "winters_with_shortfall": 27,
     "of": 76,
     "share": 0.355,
-    "winters_with_min_fill_below_10pct": 35,
-    "fill_1apr_median_pct": 14.2,
-    "fill_1apr_p10_pct": 3.6,
-    "winters_gap_over_1twh": 26
+    "winters_with_min_fill_below_10pct": 32,
+    "fill_1apr_median_pct": 15.2,
+    "fill_1apr_p10_pct": 3.7,
+    "winters_gap_over_1twh": 24
    },
    "demand_response": {
     "winters_with_shortfall": 8,
     "of": 76,
     "share": 0.105,
     "winters_with_min_fill_below_10pct": 11,
-    "fill_1apr_median_pct": 25.1,
-    "fill_1apr_p10_pct": 8.4,
-    "winters_gap_over_1twh": 8
+    "fill_1apr_median_pct": 26.1,
+    "fill_1apr_p10_pct": 9.2,
+    "winters_gap_over_1twh": 7
    }
   },
   "model_last_storage_day": "2026-12-06"
