@@ -342,7 +342,7 @@
     }
   ],
   "facts_check": {
-    "peak_load_15min_gw": 78.162,
+    "peak_load_15min_gw": 78.145,
     "peak_load_15min_time": "2026-12-07 17:45:00+01:00",
     "max_residual_load_15min_gw": 71.699,
     "max_residual_time": "2026-12-03 17:45:00+01:00",

@@ -1,11 +1,11 @@
 == fetching window data from 2026-11-23 00:00:00+01:00
 WARNING: no data for filter=1224 region=DE res=quarterhour
-[smard_forecast_vs_actual_15min.csv] rows=1632 cols=18 min=2026-11-23 00:00:00+01:00 max=2026-12-09 23:45:00+01:00 NaN-share=0.063
-[smard_forecast_vs_actual.csv] rows=408 cols=18 min=2026-11-23 00:00:00+01:00 max=2026-12-09 23:00:00+01:00 NaN-share=0.064
-[smard_generation_hourly.csv] rows=374 cols=19 min=2026-11-23 00:00:00+01:00 max=2026-12-08 13:00:00+01:00 NaN-share=0.053
-[smard_price_dayahead.csv] rows=408 cols=19 min=2026-11-23 00:00:00+01:00 max=2026-12-09 23:00:00+01:00 NaN-share=0.004
+[smard_forecast_vs_actual_15min.csv] rows=1632 cols=18 min=2026-11-23 00:00:00+01:00 max=2026-12-09 23:45:00+01:00 NaN-share=0.041
+[smard_forecast_vs_actual.csv] rows=408 cols=18 min=2026-11-23 00:00:00+01:00 max=2026-12-09 23:00:00+01:00 NaN-share=0.041
+[smard_generation_hourly.csv] rows=382 cols=19 min=2026-11-23 00:00:00+01:00 max=2026-12-08 21:00:00+01:00 NaN-share=0.054
+[smard_price_dayahead.csv] rows=408 cols=19 min=2026-11-23 00:00:00+01:00 max=2026-12-09 23:00:00+01:00 NaN-share=0.003
 [smard_price_dayahead_15min.csv] rows=1632 cols=1 min=2026-11-23 00:00:00+01:00 max=2026-12-09 23:45:00+01:00 NaN-share=0.000
-[smard_crossborder.csv] rows=408 cols=72 min=2026-11-23 00:00:00+01:00 max=2026-12-09 23:00:00+01:00 NaN-share=0.067
+[smard_crossborder.csv] rows=408 cols=72 min=2026-11-23 00:00:00+01:00 max=2026-12-09 23:00:00+01:00 NaN-share=0.040
 Forecast errors (hourly, day-ahead forecast vs actual):
           period        series                 window  hours  mae_mw  bias_forecast_minus_actual_mw  rmse_mw  mean_actual_mw  mae_pct_of_mean_actual  max_abs_error_mw
 last_7_full_days          load 2026-12-01..2026-12-07    168 3633.35                       -3633.35  3947.24        64302.50                    5.65           7674.17

@@ -1,6 +1,55 @@
 {
-  "started": "2026-12-08T15:03:24+00:00",
+  "started": "2026-12-08T21:18:54+00:00",
   "steps": {
+    "fetch_temperature": {
+      "script": "scripts/fetch_temperature.py",
+      "status": "ok",
+      "seconds": 2.3
+    },
+    "fetch_temperature_dwd": {
+      "script": "scripts/fetch_temperature_dwd.py",
+      "status": "ok",
+      "seconds": 16.6
+    },
+    "fetch_energycharts_power": {
+      "script": "scripts/fetch_energycharts_power.py",
+      "status": "ok",
+      "seconds": 269.3
+    },
+    "fetch_energycharts_prices_flows": {
+      "script": "scripts/fetch_energycharts_prices_flows.py",
+      "status": "ok",
+      "seconds": 438.7
+    },
+    "fetch_energycharts_frequency": {
+      "script": "scripts/fetch_energycharts_frequency.py",
+      "status": "ok",
+      "seconds": 319.4
+    },
+    "fetch_smard": {
+      "script": "scripts/fetch_smard.py",
+      "status": "ok",
+      "seconds": 90.5
+    },
+    "fetch_gas_storage": {
+      "script": "scripts/fetch_gas_storage.py",
+      "status": "ok",
+      "seconds": 19.3
+    },
+    "fetch_gas_supply": {
+      "script": "scripts/fetch_gas_supply.py",
+      "status": "ok",
+      "seconds": 780.7
+    },
+    "fetch_gie": {
+      "script": "scripts/fetch_gie.py --no-company",
+      "status": "failed",
+      "returncode": 2,
+      "seconds": 0.4,
+      "log_tail": [
+        "ERROR: AGSI_API_KEY not set (run with uv run --env-file .env)"
+      ]
+    },
     "analyze_lng": {
       "script": "scripts/analyze_lng.py",
       "status": "ok",
@@ -9,7 +58,7 @@
     "model_gas": {
       "script": "model/gas_model.py",
       "status": "ok",
-      "seconds": 10.3
+      "seconds": 23.3
     },
     "model_gas_doc": {
       "script": "model/make_gas_doc.py",
@@ -19,26 +68,26 @@
     "model_power": {
       "script": "model/power_model.py",
       "status": "ok",
-      "seconds": 1.5
+      "seconds": 1.6
     },
     "build_site_data": {
       "script": "scripts/build_site_data.py",
       "status": "ok",
-      "seconds": 0.5
+      "seconds": 0.6
     },
     "make_charts": {
       "script": "scripts/make_charts.py",
       "status": "ok",
-      "seconds": 8.7
+      "seconds": 2.1
     },
     "assess": {
       "script": "scripts/assess.py",
       "status": "ok",
-      "seconds": 0.2
+      "seconds": 0.4
     }
   },
-  "finished": "2026-12-08T15:03:46+00:00",
-  "total_seconds": 21.8,
+  "finished": "2026-12-08T21:51:40+00:00",
+  "total_seconds": 1965.9,
   "all_fetch_failed": false,
   "model_failed": false
 }

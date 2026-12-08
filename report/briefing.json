@@ -58,9 +58,9 @@
    "prev_week_max_eur_mwh": 426.3
   },
   "peak_load_gw_7d": {
-   "max": 78.2,
+   "max": 78.1,
    "prev_week_max": 76.4,
-   "latest_day_peak": 78.2,
+   "latest_day_peak": 78.1,
    "latest_day": "2026-12-07"
   },
   "net_power_imports_gwh_d": {
@@ -93,9 +93,9 @@
    "days": 16,
    "from": "2026-12-08",
    "to": "2026-12-23",
-   "mean_c": 4.4,
-   "min_c": 1.1,
-   "anomaly_c": 1.8
+   "mean_c": 4.1,
+   "min_c": 1.5,
+   "anomaly_c": 1.5
   }
  },
  "scenarios_gas": {
@@ -105,45 +105,45 @@
     "winters_with_shortfall": 28,
     "of": 76,
     "share": 0.368,
-    "winters_with_min_fill_below_10pct": 36,
-    "fill_1apr_median_pct": 13.4,
+    "winters_with_min_fill_below_10pct": 37,
+    "fill_1apr_median_pct": 12.8,
     "fill_1apr_p10_pct": 3.2,
-    "winters_gap_over_1twh": 23
+    "winters_gap_over_1twh": 27
    },
    "zentral": {
-    "winters_with_shortfall": 17,
+    "winters_with_shortfall": 18,
     "of": 76,
-    "share": 0.224,
+    "share": 0.237,
     "winters_with_min_fill_below_10pct": 24,
-    "fill_1apr_median_pct": 19.0,
-    "fill_1apr_p10_pct": 5.1,
-    "winters_gap_over_1twh": 12
+    "fill_1apr_median_pct": 18.3,
+    "fill_1apr_p10_pct": 4.8,
+    "winters_gap_over_1twh": 14
    },
    "optimistisch": {
     "winters_with_shortfall": 8,
     "of": 76,
     "share": 0.105,
-    "winters_with_min_fill_below_10pct": 9,
-    "fill_1apr_median_pct": 30.0,
-    "fill_1apr_p10_pct": 11.8,
+    "winters_with_min_fill_below_10pct": 11,
+    "fill_1apr_median_pct": 29.4,
+    "fill_1apr_p10_pct": 11.3,
     "winters_gap_over_1twh": 7
    },
    "lng_squeeze": {
-    "winters_with_shortfall": 31,
+    "winters_with_shortfall": 33,
     "of": 76,
-    "share": 0.408,
-    "winters_with_min_fill_below_10pct": 38,
-    "fill_1apr_median_pct": 12.2,
+    "share": 0.434,
+    "winters_with_min_fill_below_10pct": 40,
+    "fill_1apr_median_pct": 11.8,
     "fill_1apr_p10_pct": 3.0,
-    "winters_gap_over_1twh": 27
+    "winters_gap_over_1twh": 28
    },
    "norway_outage": {
     "winters_with_shortfall": 27,
     "of": 76,
     "share": 0.355,
-    "winters_with_min_fill_below_10pct": 32,
-    "fill_1apr_median_pct": 14.8,
-    "fill_1apr_p10_pct": 3.7,
+    "winters_with_min_fill_below_10pct": 35,
+    "fill_1apr_median_pct": 14.2,
+    "fill_1apr_p10_pct": 3.6,
     "winters_gap_over_1twh": 26
    },
    "demand_response": {
@@ -151,8 +151,8 @@
     "of": 76,
     "share": 0.105,
     "winters_with_min_fill_below_10pct": 11,
-    "fill_1apr_median_pct": 25.8,
-    "fill_1apr_p10_pct": 8.9,
+    "fill_1apr_median_pct": 25.1,
+    "fill_1apr_p10_pct": 8.4,
     "winters_gap_over_1twh": 8
    }
   },
@@ -240,5 +240,7 @@
    "verdict": "load shedding needed"
   }
  },
- "data_issues": []
+ "data_issues": [
+  "fetch_gie"
+ ]
 }

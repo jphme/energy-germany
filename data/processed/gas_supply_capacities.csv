@@ -37,8 +37,8 @@ NO | Dornum GASPOOL | entry,firm_available,78.9,GWh/d,mean of 2026-12-02..2026-1
 CZ | VIP Brandov | entry,firm_available,204.8,GWh/d,mean of 2026-12-02..2026-12-08,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
 CZ | VIP Brandov | exit,firm_booked,185.0,GWh/d,mean of 2026-12-02..2026-12-08,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
 CZ | VIP Brandov | exit,firm_available,167.3,GWh/d,mean of 2026-12-02..2026-12-08,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
-AT | VIP Oberkappel | exit,firm_booked,128.7,GWh/d,mean of 2026-12-02..2026-12-08,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
-AT | VIP Oberkappel | exit,firm_available,85.8,GWh/d,mean of 2026-12-02..2026-12-08,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
+AT | VIP Oberkappel | exit,firm_booked,128.9,GWh/d,mean of 2026-12-02..2026-12-08,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
+AT | VIP Oberkappel | exit,firm_available,85.6,GWh/d,mean of 2026-12-02..2026-12-08,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
 FR | VIP France - Germany | entry,firm_booked,15.3,GWh/d,mean of 2026-12-02..2026-12-08,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
 FR | VIP France - Germany | entry,firm_available,165.8,GWh/d,mean of 2026-12-02..2026-12-08,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
 FR | VIP France - Germany | exit,firm_booked,0.0,GWh/d,mean of 2026-12-02..2026-12-08,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
@@ -47,8 +47,8 @@ CH | VIP Germany-CH | exit,firm_technical,316.6,GWh/d,mean of 2026-12-02..2026-1
 CH | VIP Germany-CH | exit,firm_booked,273.2,GWh/d,mean of 2026-12-02..2026-12-08,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
 CH | VIP Germany-CH | exit,firm_available,125.8,GWh/d,mean of 2026-12-02..2026-12-08,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
 BE | VIP THE-ZTP | entry,firm_technical,615.2,GWh/d,mean of 2026-12-02..2026-12-08,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
-BE | VIP THE-ZTP | entry,firm_booked,596.7,GWh/d,mean of 2026-12-02..2026-12-08,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
-BE | VIP THE-ZTP | entry,firm_available,18.4,GWh/d,mean of 2026-12-02..2026-12-08,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
+BE | VIP THE-ZTP | entry,firm_booked,597.9,GWh/d,mean of 2026-12-02..2026-12-08,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
+BE | VIP THE-ZTP | entry,firm_available,17.3,GWh/d,mean of 2026-12-02..2026-12-08,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
 BE | VIP THE-ZTP | exit,firm_booked,4.1,GWh/d,mean of 2026-12-02..2026-12-08,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
 BE | VIP THE-ZTP | exit,firm_available,296.8,GWh/d,mean of 2026-12-02..2026-12-08,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
 NL | VIP TTF-THE-L | entry,firm_booked,184.8,GWh/d,mean of 2026-12-02..2026-12-08,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
