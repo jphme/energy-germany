@@ -1,0 +1,97 @@
+fact,value,unit,date,source_url
+DE storage fill level (BNetzA),47.4,pct,2026-12-08,https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/aktuelle_gasversorgung/HintergrundFAQ/Gas_Szenarien.html
+DE storage fill level (BNetzA),117.3,TWh,2026-12-08,https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/aktuelle_gasversorgung/HintergrundFAQ/Gas_Szenarien.html
+DE pipeline imports week 30 Nov-6 Dec,19.6,TWh,2026-12-06,https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/aktuelle_gasversorgung/HintergrundFAQ/Gas_Szenarien.html
+DE LNG terminal sendout week 30 Nov-6 Dec,3.1,TWh,2026-12-06,https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/aktuelle_gasversorgung/HintergrundFAQ/Gas_Szenarien.html
+DE LNG terminal avg utilization same week,54.3,pct,2026-12-06,https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/aktuelle_gasversorgung/HintergrundFAQ/Gas_Szenarien.html
+Emergency plan level currently in force,Fruehwarnstufe (since 2025-07-01); Alarmstufe of 2022-06-23 lifted,text,2026-12-08,https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/aktuelle_gasversorgung/HintergrundFAQ/Gas_Szenarien.html
+BNetzA assessment,Risk of tight gas supply rated low; supply secure; low end-of-winter storage considered likely,text,2026-12-08,https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/aktuelle_gasversorgung/HintergrundFAQ/Gas_Szenarien.html
+BNetzA: 1 Feb fill target not mandatory for supply security,stated,text,2026-12-08,https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/aktuelle_gasversorgung/HintergrundFAQ/Gas_Szenarien.html
+DE storage fill level 1 Nov 2026 (statutory date),61.0,pct,2026-11-01,https://www.cleanthinking.de/?p=1075770
+DE storage fill level 1 Nov 2025,75.0,pct,2025-11-01,https://www.cleanthinking.de/?p=1075770
+DE storage fill level 1 Nov 2024,98,pct,2024-11-01,https://www.cleanthinking.de/?p=1075770
+DE storage fill level 1 Nov 2021 (record start 2011),72.7,pct,2021-11-01,https://de.euronews.com/2026/11/10/deutschlands-gasspeicher-auf-historischem-tiefstand
+DE storage fill level 1 Nov 2021 (alt. figure BMWK-cited),68,pct,2021-11-01,web search snippet citing BMWK; source page not fetched
+DE storage 1 Nov 2026 is lowest since records began 2011,true,text,2026-11-10,https://de.euronews.com/2026/11/10/deutschlands-gasspeicher-auf-historischem-tiefstand
+DE storage peak 2026 injection season,61.8,pct,2026-10-27,https://www.cleanthinking.de/gasreserve-gasspeicher-2026/
+DE storage 7 Nov 2026,59.2,pct,2026-11-07,https://www.cleanthinking.de/gasreserve-gasspeicher-2026/
+DE storage 7 Nov 2026,146.5,TWh,2026-11-07,https://www.cleanthinking.de/gasreserve-gasspeicher-2026/
+DE storage 1 Sep 2026 (lowest in 15y of records for date),53.4,pct,2026-09-01,https://www.cleanthinking.de/?p=1072269
+DE storage 1 Jul 2026,41,pct,2026-07-01,https://www.cleanthinking.de/?p=1072269
+DE storage 1 Apr 2026,22,pct,2026-04-01,https://www.cleanthinking.de/?p=1072269
+DE storage low Feb 2026 (DIHK),20,pct,2026-02-13,web search snippet citing DIHK; page not fetched
+DE storage 1 Feb 2026,31.9,pct,2026-02-01,https://www.cleanthinking.de/gasreserve-gasspeicher-2026/
+DE storage 1 Nov 2025 to end Jan 2026 drop,39,pct-points,2026-01-31,https://www.cleanthinking.de/?p=1072269
+Legal target 1 Nov 2026 per facility,80,pct,2026-11-01,https://www.cleanthinking.de/gasreserve-gasspeicher-2026/
+Legal target 1 Nov 2026 six named sites incl. Rehden,45,pct,2026-11-01,https://www.cleanthinking.de/gasreserve-gasspeicher-2026/
+Legal target 1 Nov 2026 aggregate equivalent,70,pct,2026-11-01,https://www.cleanthinking.de/gasreserve-gasspeicher-2026/
+Legal target 1 Feb 2027 per facility,30,pct,2027-02-01,https://www.cleanthinking.de/gasreserve-gasspeicher-2026/
+Legal target 1 Feb 2027 four Bavarian sites,40,pct,2027-02-01,https://www.cleanthinking.de/gasreserve-gasspeicher-2026/
+Fill-level rules expire,31 March 2027,date,2027-03-31,https://www.cleanthinking.de/gasreserve-gasspeicher-2026/
+INES Nov update: normal/warm winter -> storage 1 Apr 2027 approx,28,pct,2027-04-01,https://www.cleanthinking.de/?p=1075770
+INES Nov update cold (weather year 2010) shortfall January 2027,6.6,TWh,2027-01,https://www.cleanthinking.de/?p=1075770
+INES Nov update cold shortfall February 2027,6.2,TWh,2027-02,https://www.cleanthinking.de/?p=1075770
+INES Nov update cold shortfall March 2027,5.9,TWh,2027-03,https://www.cleanthinking.de/?p=1075770
+INES Nov update max single-day shortfall in cold case,1.7,TWh/day,2027-01,https://www.cleanthinking.de/?p=1075770
+INES assumption: pipeline imports in winter,2.5-3,TWh/day,2026-11-10,https://www.cleanthinking.de/?p=1075770
+INES assumption: LNG terminal max send-out,0.8,TWh/day,2026-11-10,https://www.cleanthinking.de/?p=1075770
+INES assumption: normal winter day consumption,4,TWh/day,2026-11-10,https://www.cleanthinking.de/?p=1075770
+Share of gas consumption from storage Jan 2026,38,pct,2026-01,https://www.cleanthinking.de/?p=1075770
+INES Sep update (77% start) cold shortfall Jan 2027 (superseded),2.3,TWh,2026-09-08,https://www.cleanthinking.de/?p=1072269
+INES Sep update normal winter storage 1 Apr 2027 (77% start; superseded),38,pct,2026-09-08,https://www.cleanthinking.de/?p=1072269
+INES May 2026 cold-winter gap Jan-Mar (earlier model),20,TWh,2026-05-12,https://www.zfk.de/unternehmen/beschaffung/fehlende-marktanreize-gefaehrden-gasspeicherbefuellung
+INES next scenario update,2027-01-12,date,2026-11-10,https://www.cleanthinking.de/?p=1075770
+INES recommended strategic reserve size,78,TWh,2026-03,https://www.cleanthinking.de/gasreserve-gasspeicher-2026/
+Planned state gas reserve (draft),24,TWh,2026-10-13,https://www.zfk.de/politik/deutschland/von-beschaffung-bis-umlage-wie-reiche-die-gasreserve-aufbauen-will
+Gas reserve: new levy starts,2027-10-01,date,2026-10-13,https://www.zfk.de/politik/deutschland/von-beschaffung-bis-umlage-wie-reiche-die-gasreserve-aufbauen-will
+Gas reserve levy cost per household,3.77-7.20,EUR/year,2026-10-13,https://www.zfk.de/politik/deutschland/von-beschaffung-bis-umlage-wie-reiche-die-gasreserve-aufbauen-will
+Gas reserve draft sent to Bundesrat as urgent,2026-11-12,date,2026-11-12,web search snippet (Bundestag Drucksache brd/2026/0652-26); not fetched
+"Order to Sefe to inject ~8 TWh by mid-Dec (UNVERIFIED, single source)",8,TWh,2026-09-30,https://www.cleanthinking.de/gasreserve-gasspeicher-2026/
+Summer-winter spread: INES loss from storing (Sep 2026),-3.14,EUR/MWh,2026-09-07,https://www.cleanthinking.de/?p=1072269
+Summer-winter spread Q3 over Q1 (EWI),4.7,EUR/MWh,2026-07-28,https://www.ewi.uni-koeln.de/cms/wp-content/uploads/2026/07/20260729_EWI_Gasbilanzanalyse.pdf (via search snippet; PDF not read)
+"Winter forward Q4-2026 (EWI, July)",55,EUR/MWh,2026-07-28,"same EWI link, via snippet"
+"Winter forward Q1-2027 (EWI, July)",51,EUR/MWh,2026-07-28,"same EWI link, via snippet"
+TTF before Iran war,32,EUR/MWh,2026-02,cleanthinking https://www.cleanthinking.de/gasreserve-gasspeicher-2026/ (as '<32')
+TTF front-month 7 Sep 2026,74,EUR/MWh,2026-09-07,https://www.cleanthinking.de/?p=1072269
+TTF at ENTSOG outlook publication,80,EUR/MWh,2026-10-08,https://www.euronews.com/2026/10/08/eu-faces-gas-shortfall-of-up-to-15-if-severe-winter-hits-report-warns
+TTF above 100 EUR/MWh first time since 2022,reported (headline only),text,2026-10-28,https://de.euronews.com/2026/11/10/deutschlands-gasspeicher-auf-historischem-tiefstand
+Iran war / Hormuz effectively closed from,"late Feb / 2 Mar 2026 (QatarEnergy halts Ras Laffan, Mesaieed)",text,2026-03-02,https://www.cleanthinking.de/?p=1072269
+Global LNG supply 2026 change (IEA),-3,pct (~20 bcm),2026-11-03,https://www.iea.org/news/low-storage-buffers-in-europe-could-prolong-global-gas-market-tightness-well-into-2027
+Qatar+UAE LNG loadings lost Mar-Oct 2026 (IEA),60,bcm (more than),2026-11-03,https://www.iea.org/news/low-storage-buffers-in-europe-could-prolong-global-gas-market-tightness-well-into-2027
+EU storage entering winter: lowest since 2013,stated,text,2026-11-03,https://www.iea.org/news/low-storage-buffers-in-europe-could-prolong-global-gas-market-tightness-well-into-2027
+EU storage 1 Oct 2026 (ENTSOG),72,pct,2026-10-01,https://www.euronews.com/2026/10/08/eu-faces-gas-shortfall-of-up-to-15-if-severe-winter-hits-report-warns
+EU storage 1 Oct 2025,83,pct,2025-10-01,https://www.euronews.com/2026/10/08/eu-faces-gas-shortfall-of-up-to-15-if-severe-winter-hits-report-warns
+EU storage 5 Nov 2026,74,pct,2026-11-05,https://de.euronews.com/2026/11/10/deutschlands-gasspeicher-auf-historischem-tiefstand
+ENTSOG WSO 2026/27 severe-cold shortfall (no Russian pipeline gas),12-15,pct of demand,2026-10-08,https://www.euronews.com/2026/10/08/eu-faces-gas-shortfall-of-up-to-15-if-severe-winter-hits-report-warns
+"ENTSOG: EU storage by Mar 2027 with LNG squeeze, normal winter",13,pct,2026-10-08,https://www.euronews.com/2026/10/08/eu-faces-gas-shortfall-of-up-to-15-if-severe-winter-hits-report-warns
+EU fill target flexibility: 75-80% by 1 Nov instead of 90%,stated,text,2026-10-08,https://www.euronews.com/2026/10/08/eu-faces-gas-shortfall-of-up-to-15-if-severe-winter-hits-report-warns
+Gasspeicherumlage abolished (law in force 28 Nov 2025; levy gone from 1 Jan 2026),true,text,2025-11-28,https://www.bundesregierung.de/breg-de/aktuelles/abschaffung-gasspeicherumlage-2375074
+Gasspeicherumlage saving per household (20000 kWh/y),58,EUR/year,2025-11-28,https://www.verbraucherzentrale-niedersachsen.de/themen/energie-wohnen/energiepreise-anbieterwechsel/gasspeicherumlage-faellt-2026-weg-was-bedeutet-das-fuer-verbraucherinnen-verbraucher
+DE gas consumption 2025 (BNetzA),864,TWh,2026-01-09,https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20260109_JahresRueckblickGAS.html
+DE gas consumption 2024 (BNetzA),845,TWh,2026-01-09,https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20260109_JahresRueckblickGAS.html
+DE gas consumption 2025 vs avg 2018-2021,-13.5,pct,2026-01-09,https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20260109_JahresRueckblickGAS.html
+DE gas consumption 2025 industry share,60,pct,2026-01-09,https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20260109_JahresRueckblickGAS.html
+DE gas consumption 2025 households+commerce share,40,pct,2026-01-09,https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20260109_JahresRueckblickGAS.html
+"DE gas consumption 2025 (alt. definition, cleanthinking/zfk, +6.9% vs 2024)",910,TWh,2026-05-12,https://www.zfk.de/unternehmen/beschaffung/fehlende-marktanreize-gefaehrden-gasspeicherbefuellung
+DE LNG imports 2025,106,TWh (10.3% of imports),2026-01-09,https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20260109_JahresRueckblickGAS.html
+Norway share of DE gas imports 2025,44,pct,2026-01-09,https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20260109_JahresRueckblickGAS.html
+DE annual mean temperature 2025 equals 2018-2021 avg,10.0,degC,2026-01-09,https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20260109_JahresRueckblickGAS.html
+End of winter DE storage 2017/18 (early Apr 2018),14-15,pct,2018-04-01,https://www.zfk.de/energie/gas/deutschland-gasspeicher-rehden-tiefstand (via 2022 article: ~15%); web search snippet: 14%
+End of winter DE storage 2019/20 (late Mar 2020),72,pct,2020-03-28,https://www.zfk.de/energie/gas/deutschland-gasspeicher-rehden-tiefstand
+End of winter DE storage 2020/21 (late Mar 2021),26,pct,2021-03-26,"https://www.zfk.de/energie/gas/deutschland-gasspeicher-rehden-tiefstand (as printed; not cross-checked, verify with GIE AGSI+)"
+End of winter DE storage 2021/22 (26-28 Mar 2022),26,pct,2022-03-26,https://www.zfk.de/energie/gas/deutschland-gasspeicher-rehden-tiefstand
+Rehden fill level 28 Mar 2022,0.5,pct,2022-03-28,https://www.zfk.de/energie/gas/deutschland-gasspeicher-rehden-tiefstand
+End of winter DE storage 2022/23 (21 Mar 2023),64,pct,2023-03-21,BNetzA via web search snippet; see https://www.argusmedia.com/en/news/2435784-german-gas-stocks-end-winter-above-average
+End of winter DE storage 2023/24 (31 Mar 2024),64.4,pct,2024-03-31,https://statista.com/statistics/1319521/gas-storage-levels-germany (snippet)
+End of winter DE storage 2024/25,under 30,pct,2025-04-01,FNB Gas Winterrueckblick 2024/25 https://fnb-gas.de/wp-content/uploads/2025/05/2025-05-28_FNB-Gas_Winterrueckblick-2024-2025-1.pdf; DVGW/ZFK: 33% on 30 Apr 2025
+Summer-winter spread Nov 2024-spring 2025 (FNB Gas),-2 to -3 (short: below -4),EUR/MWh,2025-04,FNB Gas Winterrueckblick 2024/25 (link above)
+End of winter DE storage 2025/26 (early Mar to 1 Apr 2026),21-22,pct,2026-04-01,https://www.cleanthinking.de/?p=1072269
+EU end-of-winter storage 1 Apr 2025,34,pct,2025-04-01,https://energy.ec.europa.eu/news/commission-welcomes-new-entsog-report-confirming-importance-storage-last-winter-and-need-start-2025-04-10_en (via snippet)
+EU storage 1 Apr 2026 (ENTSOG summer outlook),28,pct,2026-04-01,https://www.entsog.eu/sites/default/files/2026-04/SO0069-26_Summer%20Supply%20Outlook%202026.pdf (via snippet)
+Alarmstufe declared,2022-06-23,date,2022-06-23,https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/aktuelle_gasversorgung/HintergrundFAQ/Gas_Szenarien.html
+Alarmstufe lifted / Fruehwarnstufe,2025-07-01,date,2025-07-01,https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/aktuelle_gasversorgung/HintergrundFAQ/Gas_Szenarien.html
+BNetzA: spot price winter 2025/26 at times below 30 EUR/MWh,stated,text,2026,https://www.bundesnetzagentur.de/DE/Allgemeines/DieBundesnetzagentur/Insight/Texte/BNetzA/VersorgungssicherheitWinter25.html
+BNetzA: Versorgungssicherheit winter 2025/26 never endangered,stated,text,2026,https://www.bundesnetzagentur.de/DE/Allgemeines/DieBundesnetzagentur/Insight/Texte/BNetzA/VersorgungssicherheitWinter25.html
+"BNetzA/S&P 24 Nov 2026: low supply risk, forecasts slightly warmer than year earlier",reported (S&P 403 on fetch; via search summary only),text,2026-11-24,https://www.spglobal.com/energy/en/news-research/latest-news/natural-gas/112426-germany-gas-supply-risk-low-amid-mild-weather-forecast-bnetza
+Seasonal forecast Dec-Feb: ECMWF milder than normal; DWD wetter,"stated, high uncertainty",text,2026-09-08,https://www.cleanthinking.de/?p=1072269
+Norway Nyhamna outage 2026 (summer),4 Jul - 24 Sep 2026,text,2026,capital.com via search snippet; no Dec 2026 outage notice found

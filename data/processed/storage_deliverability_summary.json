@@ -1,0 +1,428 @@
+{
+  "rows": 5819,
+  "period": [
+    "2011-01-01",
+    "2026-12-06"
+  ],
+  "model_default_days_observed_exceeds_curve": 9,
+  "model_default_largest_exceedance": {
+    "date": "2018-02-27",
+    "fill_pct": 28.1,
+    "observed_gwh_d": 3809,
+    "curve_gwh_d": 2629,
+    "gap_gwh_d": 1180
+  },
+  "model_default_exceedance_days_by_winter": {
+    "2017": 8,
+    "2024": 1
+  },
+  "model_optimistic_days_observed_exceeds_curve": 5,
+  "model_optimistic_largest_exceedance": {
+    "date": "2018-03-02",
+    "fill_pct": 23.92,
+    "observed_gwh_d": 3431,
+    "curve_gwh_d": 2892,
+    "gap_gwh_d": 539
+  },
+  "model_optimistic_exceedance_days_by_winter": {
+    "2017": 5
+  },
+  "model_high_days_observed_exceeds_curve": 0,
+  "top10_withdrawal_days": [
+    {
+      "date": "2014-03-13",
+      "fill_pct": 61.61,
+      "withdrawal_gwh_d": 3995,
+      "published_capacity_gwh_d": 4668
+    },
+    {
+      "date": "2018-02-27",
+      "fill_pct": 28.1,
+      "withdrawal_gwh_d": 3809,
+      "published_capacity_gwh_d": 6630
+    },
+    {
+      "date": "2025-01-21",
+      "fill_pct": 61.05,
+      "withdrawal_gwh_d": 3688,
+      "published_capacity_gwh_d": 6809
+    },
+    {
+      "date": "2018-02-28",
+      "fill_pct": 26.6,
+      "withdrawal_gwh_d": 3608,
+      "published_capacity_gwh_d": 6630
+    },
+    {
+      "date": "2018-03-01",
+      "fill_pct": 25.28,
+      "withdrawal_gwh_d": 3517,
+      "published_capacity_gwh_d": 6601
+    },
+    {
+      "date": "2018-02-26",
+      "fill_pct": 29.59,
+      "withdrawal_gwh_d": 3498,
+      "published_capacity_gwh_d": 6630
+    },
+    {
+      "date": "2021-01-15",
+      "fill_pct": 58.26,
+      "withdrawal_gwh_d": 3485,
+      "published_capacity_gwh_d": 6621
+    },
+    {
+      "date": "2018-03-02",
+      "fill_pct": 23.92,
+      "withdrawal_gwh_d": 3431,
+      "published_capacity_gwh_d": 6601
+    },
+    {
+      "date": "2026-01-07",
+      "fill_pct": 50.48,
+      "withdrawal_gwh_d": 3426,
+      "published_capacity_gwh_d": 7087
+    },
+    {
+      "date": "2025-01-20",
+      "fill_pct": 62.51,
+      "withdrawal_gwh_d": 3391,
+      "published_capacity_gwh_d": 6809
+    }
+  ],
+  "max_withdrawal_ever_gwh_d": 3995,
+  "published_capacity_latest_gwh_d": 7068,
+  "published_capacity_is_fill_dependent": false,
+  "lowest_fill_pct_ever_observed": 14.13,
+  "days_below_20pct": 65,
+  "days_below_10pct": 0,
+  "company_published_capacity_rel_std_since_2020": {
+    "BES": NaN,
+    "EDF Gas Deutschland": 0.002,
+    "EKB": 1.631,
+    "EWE Gasspeicher": 0.061,
+    "EnBW Etzel Speicher": 0.002,
+    "Eneco Gasspeicher": 0.0,
+    "Energiespeicher Kraak": 0.0,
+    "Enovos Storage": 0.003,
+    "Equinor Storage Deutschland": 0.003,
+    "Erdgasspeicher Peissen": 0.012,
+    "HanseWerk": 0.137,
+    "MET Epe Speicher": 0.0,
+    "MET Speicher": 0.016,
+    "MND Energy Storage Germany": 0.032,
+    "NAFTA Speicher Inzenham": 0.179,
+    "NUON Epe Gasspeicher": 0.0,
+    "OMV Gas Storage Germany": 0.048,
+    "RWE Gas Storage West": 0.009,
+    "SEFE Storage (Germany)": 0.049,
+    "SWKiel Speicher": 0.0,
+    "Storengy Deutschland": 0.007,
+    "TEP": 0.912,
+    "Trianel Gasspeicher Epe": 0.006,
+    "Uniper Energy Storage": 0.045,
+    "VNG Gasspeicher GmbH (6)": 0.124,
+    "bayernugs": 0.323,
+    "enercity": 0.922
+  },
+  "company_withdrawal_maxima_since_2016_17": [
+    {
+      "company": "BES",
+      "max_gwh_d": 23,
+      "max_at_fill_lt30_gwh_d": 8,
+      "max_at_fill_lt20_gwh_d": 4,
+      "max_at_fill_gt60_gwh_d": 23,
+      "published_capacity_latest_gwh_d": 60
+    },
+    {
+      "company": "EDF Gas Deutschland",
+      "max_gwh_d": 94,
+      "max_at_fill_lt30_gwh_d": 81,
+      "max_at_fill_lt20_gwh_d": 80,
+      "max_at_fill_gt60_gwh_d": 94,
+      "published_capacity_latest_gwh_d": 94
+    },
+    {
+      "company": "EKB",
+      "max_gwh_d": 199,
+      "max_at_fill_lt30_gwh_d": 138,
+      "max_at_fill_lt20_gwh_d": null,
+      "max_at_fill_gt60_gwh_d": 199,
+      "published_capacity_latest_gwh_d": 217
+    },
+    {
+      "company": "EWE Gasspeicher",
+      "max_gwh_d": 327,
+      "max_at_fill_lt30_gwh_d": 286,
+      "max_at_fill_lt20_gwh_d": 159,
+      "max_at_fill_gt60_gwh_d": 314,
+      "published_capacity_latest_gwh_d": 435
+    },
+    {
+      "company": "EnBW Etzel Speicher",
+      "max_gwh_d": 106,
+      "max_at_fill_lt30_gwh_d": 80,
+      "max_at_fill_lt20_gwh_d": 59,
+      "max_at_fill_gt60_gwh_d": 106,
+      "published_capacity_latest_gwh_d": 94
+    },
+    {
+      "company": "Eneco Gasspeicher",
+      "max_gwh_d": 71,
+      "max_at_fill_lt30_gwh_d": 36,
+      "max_at_fill_lt20_gwh_d": 29,
+      "max_at_fill_gt60_gwh_d": 71,
+      "published_capacity_latest_gwh_d": 94
+    },
+    {
+      "company": "Energiespeicher Kraak",
+      "max_gwh_d": 38,
+      "max_at_fill_lt30_gwh_d": null,
+      "max_at_fill_lt20_gwh_d": null,
+      "max_at_fill_gt60_gwh_d": 38,
+      "published_capacity_latest_gwh_d": 81
+    },
+    {
+      "company": "Enovos Storage",
+      "max_gwh_d": 16,
+      "max_at_fill_lt30_gwh_d": 8,
+      "max_at_fill_lt20_gwh_d": 8,
+      "max_at_fill_gt60_gwh_d": 16,
+      "published_capacity_latest_gwh_d": 16
+    },
+    {
+      "company": "Equinor Storage Deutschland",
+      "max_gwh_d": 204,
+      "max_at_fill_lt30_gwh_d": 44,
+      "max_at_fill_lt20_gwh_d": 32,
+      "max_at_fill_gt60_gwh_d": 204,
+      "published_capacity_latest_gwh_d": 361
+    },
+    {
+      "company": "Erdgasspeicher Peissen",
+      "max_gwh_d": 270,
+      "max_at_fill_lt30_gwh_d": 108,
+      "max_at_fill_lt20_gwh_d": 70,
+      "max_at_fill_gt60_gwh_d": 270,
+      "published_capacity_latest_gwh_d": 276
+    },
+    {
+      "company": "HanseWerk",
+      "max_gwh_d": 101,
+      "max_at_fill_lt30_gwh_d": 36,
+      "max_at_fill_lt20_gwh_d": 24,
+      "max_at_fill_gt60_gwh_d": 101,
+      "published_capacity_latest_gwh_d": 81
+    },
+    {
+      "company": "MET Epe Speicher",
+      "max_gwh_d": 109,
+      "max_at_fill_lt30_gwh_d": 109,
+      "max_at_fill_lt20_gwh_d": 109,
+      "max_at_fill_gt60_gwh_d": 74,
+      "published_capacity_latest_gwh_d": 109
+    },
+    {
+      "company": "MET Speicher",
+      "max_gwh_d": 88,
+      "max_at_fill_lt30_gwh_d": 72,
+      "max_at_fill_lt20_gwh_d": 72,
+      "max_at_fill_gt60_gwh_d": 88,
+      "published_capacity_latest_gwh_d": 97
+    },
+    {
+      "company": "MND Energy Storage Germany",
+      "max_gwh_d": 55,
+      "max_at_fill_lt30_gwh_d": 42,
+      "max_at_fill_lt20_gwh_d": 36,
+      "max_at_fill_gt60_gwh_d": 55,
+      "published_capacity_latest_gwh_d": 50
+    },
+    {
+      "company": "NAFTA Speicher Inzenham",
+      "max_gwh_d": 85,
+      "max_at_fill_lt30_gwh_d": 49,
+      "max_at_fill_lt20_gwh_d": 37,
+      "max_at_fill_gt60_gwh_d": 85,
+      "published_capacity_latest_gwh_d": 61
+    },
+    {
+      "company": "NUON Epe Gasspeicher",
+      "max_gwh_d": 101,
+      "max_at_fill_lt30_gwh_d": 68,
+      "max_at_fill_lt20_gwh_d": 68,
+      "max_at_fill_gt60_gwh_d": 101,
+      "published_capacity_latest_gwh_d": 142
+    },
+    {
+      "company": "OMV Gas Storage Germany",
+      "max_gwh_d": 585,
+      "max_at_fill_lt30_gwh_d": 95,
+      "max_at_fill_lt20_gwh_d": 95,
+      "max_at_fill_gt60_gwh_d": 585,
+      "published_capacity_latest_gwh_d": 118
+    },
+    {
+      "company": "RWE Gas Storage West",
+      "max_gwh_d": 470,
+      "max_at_fill_lt30_gwh_d": 421,
+      "max_at_fill_lt20_gwh_d": 224,
+      "max_at_fill_gt60_gwh_d": 470,
+      "published_capacity_latest_gwh_d": 740
+    },
+    {
+      "company": "SEFE Storage (Germany)",
+      "max_gwh_d": 692,
+      "max_at_fill_lt30_gwh_d": 472,
+      "max_at_fill_lt20_gwh_d": 376,
+      "max_at_fill_gt60_gwh_d": 669,
+      "published_capacity_latest_gwh_d": 846
+    },
+    {
+      "company": "SWKiel Speicher",
+      "max_gwh_d": 18,
+      "max_at_fill_lt30_gwh_d": 7,
+      "max_at_fill_lt20_gwh_d": 6,
+      "max_at_fill_gt60_gwh_d": 18,
+      "published_capacity_latest_gwh_d": 27
+    },
+    {
+      "company": "Storengy Deutschland",
+      "max_gwh_d": 399,
+      "max_at_fill_lt30_gwh_d": 399,
+      "max_at_fill_lt20_gwh_d": 388,
+      "max_at_fill_gt60_gwh_d": 311,
+      "published_capacity_latest_gwh_d": 528
+    },
+    {
+      "company": "TEP",
+      "max_gwh_d": 12,
+      "max_at_fill_lt30_gwh_d": 10,
+      "max_at_fill_lt20_gwh_d": 8,
+      "max_at_fill_gt60_gwh_d": 12,
+      "published_capacity_latest_gwh_d": 13
+    },
+    {
+      "company": "Trianel Gasspeicher Epe",
+      "max_gwh_d": 106,
+      "max_at_fill_lt30_gwh_d": 106,
+      "max_at_fill_lt20_gwh_d": 74,
+      "max_at_fill_gt60_gwh_d": 96,
+      "published_capacity_latest_gwh_d": 167
+    },
+    {
+      "company": "Uniper Energy Storage",
+      "max_gwh_d": 2354,
+      "max_at_fill_lt30_gwh_d": 643,
+      "max_at_fill_lt20_gwh_d": 115,
+      "max_at_fill_gt60_gwh_d": 1197,
+      "published_capacity_latest_gwh_d": 1771
+    },
+    {
+      "company": "VNG Gasspeicher GmbH (6)",
+      "max_gwh_d": 463,
+      "max_at_fill_lt30_gwh_d": 369,
+      "max_at_fill_lt20_gwh_d": 336,
+      "max_at_fill_gt60_gwh_d": 463,
+      "published_capacity_latest_gwh_d": 832
+    },
+    {
+      "company": "bayernugs",
+      "max_gwh_d": 68,
+      "max_at_fill_lt30_gwh_d": 38,
+      "max_at_fill_lt20_gwh_d": 20,
+      "max_at_fill_gt60_gwh_d": 68,
+      "published_capacity_latest_gwh_d": 65
+    },
+    {
+      "company": "enercity",
+      "max_gwh_d": 45,
+      "max_at_fill_lt30_gwh_d": 2,
+      "max_at_fill_lt20_gwh_d": 2,
+      "max_at_fill_gt60_gwh_d": 45,
+      "published_capacity_latest_gwh_d": 108
+    }
+  ],
+  "bottom_up_sum_of_operator_maxima": [
+    {
+      "fill_bin_lo_pct": 0.0,
+      "fill_bin_hi_pct": 10.0,
+      "n_operators_with_data": 15,
+      "sum_of_operator_maxima_gwh_d": 1130,
+      "published_capacity_of_those_operators_gwh_d": 3514,
+      "ratio": 0.322
+    },
+    {
+      "fill_bin_lo_pct": 10.0,
+      "fill_bin_hi_pct": 20.0,
+      "n_operators_with_data": 24,
+      "sum_of_operator_maxima_gwh_d": 2426,
+      "published_capacity_of_those_operators_gwh_d": 7079,
+      "ratio": 0.343
+    },
+    {
+      "fill_bin_lo_pct": 20.0,
+      "fill_bin_hi_pct": 30.0,
+      "n_operators_with_data": 25,
+      "sum_of_operator_maxima_gwh_d": 3660,
+      "published_capacity_of_those_operators_gwh_d": 7296,
+      "ratio": 0.502
+    },
+    {
+      "fill_bin_lo_pct": 30.0,
+      "fill_bin_hi_pct": 40.0,
+      "n_operators_with_data": 26,
+      "sum_of_operator_maxima_gwh_d": 5551,
+      "published_capacity_of_those_operators_gwh_d": 7404,
+      "ratio": 0.75
+    },
+    {
+      "fill_bin_lo_pct": 40.0,
+      "fill_bin_hi_pct": 50.0,
+      "n_operators_with_data": 26,
+      "sum_of_operator_maxima_gwh_d": 4928,
+      "published_capacity_of_those_operators_gwh_d": 7404,
+      "ratio": 0.666
+    },
+    {
+      "fill_bin_lo_pct": 50.0,
+      "fill_bin_hi_pct": 60.0,
+      "n_operators_with_data": 26,
+      "sum_of_operator_maxima_gwh_d": 5326,
+      "published_capacity_of_those_operators_gwh_d": 7404,
+      "ratio": 0.719
+    },
+    {
+      "fill_bin_lo_pct": 60.0,
+      "fill_bin_hi_pct": 70.0,
+      "n_operators_with_data": 26,
+      "sum_of_operator_maxima_gwh_d": 5291,
+      "published_capacity_of_those_operators_gwh_d": 7404,
+      "ratio": 0.715
+    },
+    {
+      "fill_bin_lo_pct": 70.0,
+      "fill_bin_hi_pct": 80.0,
+      "n_operators_with_data": 27,
+      "sum_of_operator_maxima_gwh_d": 4800,
+      "published_capacity_of_those_operators_gwh_d": 7485,
+      "ratio": 0.641
+    },
+    {
+      "fill_bin_lo_pct": 80.0,
+      "fill_bin_hi_pct": 90.0,
+      "n_operators_with_data": 27,
+      "sum_of_operator_maxima_gwh_d": 4906,
+      "published_capacity_of_those_operators_gwh_d": 7485,
+      "ratio": 0.655
+    },
+    {
+      "fill_bin_lo_pct": 90.0,
+      "fill_bin_hi_pct": 100.0,
+      "n_operators_with_data": 27,
+      "sum_of_operator_maxima_gwh_d": 3821,
+      "published_capacity_of_those_operators_gwh_d": 7485,
+      "ratio": 0.511
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+ "date": "2026-12-08",
+ "metrics": {
+  "storage_fill_pct": {
+   "date": "2026-12-06",
+   "value": 47.4,
+   "prev_day": 48.0,
+   "d_prev_day": -0.5,
+   "week_ago": 52.1,
+   "d_week_ago": -4.6
+  },
+  "storage_twh": {
+   "date": "2026-12-06",
+   "value": 117.3,
+   "prev_day": 118.6,
+   "d_prev_day": -1.3,
+   "week_ago": 128.8,
+   "d_week_ago": -11.5
+  },
+  "net_withdrawal_7d_mean_gwh_d": {
+   "date": "2026-12-06",
+   "value": 1536.0,
+   "prev_day": 1511.0,
+   "d_prev_day": 24.0,
+   "week_ago": 1562.0,
+   "d_week_ago": -27.0
+  },
+  "lng_sendout_gwh_d": {
+   "date": "2026-12-06",
+   "value": 429.0,
+   "prev_day": 392.0,
+   "d_prev_day": 37.0,
+   "week_ago": 303.0,
+   "d_week_ago": 125.0,
+   "note": "German terminals, GIE ALSI, 7-day mean"
+  },
+  "norway_flow_gwh_d": {
+   "date": "2026-12-07",
+   "value": 1465.0,
+   "prev_day": 1484.0,
+   "d_prev_day": -19.0,
+   "week_ago": 1508.0,
+   "d_week_ago": -43.0
+  },
+  "norway_days_below_1200_last7": 0,
+  "the_gas_price_eur_mwh": {
+   "date": "2026-12-08",
+   "value": 79.3,
+   "prev_day": 82.8,
+   "d_prev_day": -3.5,
+   "week_ago": 87.3,
+   "d_week_ago": -8.0
+  },
+  "dayahead_price_7d": {
+   "mean_eur_mwh": 347.7,
+   "max_eur_mwh": 994.2,
+   "prev_week_mean_eur_mwh": 241.6,
+   "prev_week_max_eur_mwh": 426.3
+  },
+  "peak_load_gw_7d": {
+   "max": 78.2,
+   "prev_week_max": 76.4,
+   "latest_day_peak": 78.2,
+   "latest_day": "2026-12-07"
+  },
+  "net_power_imports_gwh_d": {
+   "latest_day": {
+    "date": "2026-12-07",
+    "value": 197.0,
+    "prev_day": 240.0,
+    "d_prev_day": -42.0,
+    "week_ago": 151.0,
+    "d_week_ago": 46.0
+   },
+   "mean_7d": {
+    "date": "2026-12-07",
+    "value": 159.0,
+    "prev_day": 153.0,
+    "d_prev_day": 7.0,
+    "week_ago": 6.0,
+    "d_week_ago": 154.0
+   },
+   "note": "positive = net import"
+  },
+  "temperature": {
+   "date": "2026-12-07",
+   "t_mean_c": 0.1,
+   "climatology_c": 3.5,
+   "anomaly_c": -3.4,
+   "last_7d_anomaly_c": -1.9
+  },
+  "temperature_outlook": {
+   "days": 16,
+   "from": "2026-12-08",
+   "to": "2026-12-23",
+   "mean_c": 4.4,
+   "min_c": 1.1,
+   "anomaly_c": 1.8
+  }
+ },
+ "scenarios_gas": {
+  "basis": "weather replay of past winters, trend-adjusted; winters_with_shortfall = replayed winters with any unmet demand",
+  "cases": {
+   "pessimistisch": {
+    "winters_with_shortfall": 28,
+    "of": 76,
+    "share": 0.368,
+    "winters_with_min_fill_below_10pct": 36,
+    "fill_1apr_median_pct": 13.4,
+    "fill_1apr_p10_pct": 3.2,
+    "winters_gap_over_1twh": 23
+   },
+   "zentral": {
+    "winters_with_shortfall": 17,
+    "of": 76,
+    "share": 0.224,
+    "winters_with_min_fill_below_10pct": 24,
+    "fill_1apr_median_pct": 19.0,
+    "fill_1apr_p10_pct": 5.1,
+    "winters_gap_over_1twh": 12
+   },
+   "optimistisch": {
+    "winters_with_shortfall": 8,
+    "of": 76,
+    "share": 0.105,
+    "winters_with_min_fill_below_10pct": 9,
+    "fill_1apr_median_pct": 30.0,
+    "fill_1apr_p10_pct": 11.8,
+    "winters_gap_over_1twh": 7
+   },
+   "lng_squeeze": {
+    "winters_with_shortfall": 31,
+    "of": 76,
+    "share": 0.408,
+    "winters_with_min_fill_below_10pct": 38,
+    "fill_1apr_median_pct": 12.2,
+    "fill_1apr_p10_pct": 3.0,
+    "winters_gap_over_1twh": 27
+   },
+   "norway_outage": {
+    "winters_with_shortfall": 27,
+    "of": 76,
+    "share": 0.355,
+    "winters_with_min_fill_below_10pct": 32,
+    "fill_1apr_median_pct": 14.8,
+    "fill_1apr_p10_pct": 3.7,
+    "winters_gap_over_1twh": 26
+   },
+   "demand_response": {
+    "winters_with_shortfall": 8,
+    "of": 76,
+    "share": 0.105,
+    "winters_with_min_fill_below_10pct": 11,
+    "fill_1apr_median_pct": 25.8,
+    "fill_1apr_p10_pct": 8.9,
+    "winters_gap_over_1twh": 8
+   }
+  },
+  "model_last_storage_day": "2026-12-06"
+ },
+ "gas_watch": {
+  "thresholds": {
+   "baseline_model_run": "2026-12-06",
+   "storage": {
+    "2027-01-01": {
+     "warning_below_pct": 37.75,
+     "central_pct": 39.74
+    },
+    "2027-01-15": {
+     "warning_below_pct": 30.74,
+     "central_pct": 33.91
+    },
+    "2027-02-01": {
+     "warning_below_pct": 23.25,
+     "central_pct": 28.48
+    },
+    "2027-03-01": {
+     "warning_below_pct": 13.49,
+     "central_pct": 19.32
+    },
+    "2027-04-01": {
+     "warning_below_pct": 11.24,
+     "central_pct": 18.96
+    }
+   },
+   "lng_sendout_warning_below_gwh_d": 350,
+   "lng_sendout_supportive_above_gwh_d": 650,
+   "norway_warning_below_gwh_d": 1200,
+   "norway_warning_days": 5,
+   "the_price_warning_above_eur_mwh": 120
+  },
+  "breached": [],
+  "ok": [
+   "LNG send-out 7-day mean 429 GWh/day vs warning level 350",
+   "Norway flow below 1,200 GWh/day on 0 of the last 7 days",
+   "THE gas price 79.3 EUR/MWh vs warning level 120"
+  ],
+  "next_checkpoint": {
+   "date": "2027-01-01",
+   "central_pct": 39.74,
+   "warning_below_pct": 37.75,
+   "current_pct": 47.4
+  }
+ },
+ "scenarios_power": {
+  "S1": {
+   "label": "3 Dec 2026 17:00 as observed (+4 C)",
+   "margin_with_reserve_gw": 5.971,
+   "margin_with_reserve_p90_load_gw": 5.971,
+   "verdict": "no shedding"
+  },
+  "S2": {
+   "label": "Cold Dunkelflaute, -5 C daily mean",
+   "margin_with_reserve_gw": 9.093,
+   "margin_with_reserve_p90_load_gw": 6.047,
+   "verdict": "no shedding"
+  },
+  "S3": {
+   "label": "Extreme cold -10 C (Feb 2012) + Dunkelflaute",
+   "margin_with_reserve_gw": 5.09,
+   "margin_with_reserve_p90_load_gw": 2.029,
+   "verdict": "no shedding"
+  },
+  "S4": {
+   "label": "S3 + imports limited to 5 GW",
+   "margin_with_reserve_gw": -5.513,
+   "margin_with_reserve_p90_load_gw": -8.574,
+   "verdict": "load shedding needed"
+  },
+  "S5": {
+   "label": "S3 + gas shortage",
+   "margin_with_reserve_gw": -8.771,
+   "margin_with_reserve_p90_load_gw": -11.832,
+   "verdict": "load shedding needed"
+  },
+  "S6": {
+   "label": "S5 + imports limited to 5 GW",
+   "margin_with_reserve_gw": -19.373,
+   "margin_with_reserve_p90_load_gw": -22.434,
+   "verdict": "load shedding needed"
+  }
+ },
+ "data_issues": []
+}

@@ -1,0 +1,44 @@
+{
+  "started": "2026-12-08T15:03:24+00:00",
+  "steps": {
+    "analyze_lng": {
+      "script": "scripts/analyze_lng.py",
+      "status": "ok",
+      "seconds": 0.5
+    },
+    "model_gas": {
+      "script": "model/gas_model.py",
+      "status": "ok",
+      "seconds": 10.3
+    },
+    "model_gas_doc": {
+      "script": "model/make_gas_doc.py",
+      "status": "ok",
+      "seconds": 0.0
+    },
+    "model_power": {
+      "script": "model/power_model.py",
+      "status": "ok",
+      "seconds": 1.5
+    },
+    "build_site_data": {
+      "script": "scripts/build_site_data.py",
+      "status": "ok",
+      "seconds": 0.5
+    },
+    "make_charts": {
+      "script": "scripts/make_charts.py",
+      "status": "ok",
+      "seconds": 8.7
+    },
+    "assess": {
+      "script": "scripts/assess.py",
+      "status": "ok",
+      "seconds": 0.2
+    }
+  },
+  "finished": "2026-12-08T15:03:46+00:00",
+  "total_seconds": 21.8,
+  "all_fetch_failed": false,
+  "model_failed": false
+}

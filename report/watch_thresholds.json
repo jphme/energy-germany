@@ -1,0 +1,30 @@
+{
+ "baseline_model_run": "2026-12-06",
+ "storage": {
+  "2027-01-01": {
+   "warning_below_pct": 37.75,
+   "central_pct": 39.74
+  },
+  "2027-01-15": {
+   "warning_below_pct": 30.74,
+   "central_pct": 33.91
+  },
+  "2027-02-01": {
+   "warning_below_pct": 23.25,
+   "central_pct": 28.48
+  },
+  "2027-03-01": {
+   "warning_below_pct": 13.49,
+   "central_pct": 19.32
+  },
+  "2027-04-01": {
+   "warning_below_pct": 11.24,
+   "central_pct": 18.96
+  }
+ },
+ "lng_sendout_warning_below_gwh_d": 350,
+ "lng_sendout_supportive_above_gwh_d": 650,
+ "norway_warning_below_gwh_d": 1200,
+ "norway_warning_days": 5,
+ "the_price_warning_above_eur_mwh": 120
+}

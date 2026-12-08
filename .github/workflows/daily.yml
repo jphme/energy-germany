@@ -1,0 +1,57 @@
+name: Daily update
+
+on:
+  schedule:
+    - cron: "30 6 * * *" # daily at 06:30 UTC
+  workflow_dispatch:
+
+concurrency:
+  group: daily-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+
+      # Raw downloads (closed periods are cached by the fetchers) so history is not refetched every day.
+      - name: Restore raw data cache
+        uses: actions/cache@v4
+        with:
+          path: data/raw
+          key: raw-${{ github.run_id }}
+          restore-keys: |
+            raw-
+
+      - name: Install dependencies
+        run: uv sync --frozen
+
+      # Fetch steps are non-blocking inside the pipeline; it only fails if every fetch failed or a model step failed.
+      - name: Run pipeline
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          AGSI_API_KEY: ${{ secrets.AGSI_API_KEY }}
+        run: uv run --frozen python pipeline/update.py
+
+      - name: Show step status
+        if: always()
+        run: cat report/status.json || true
+
+      # --- Single commit with all changes ---
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/processed model/out charts report site/data README.md
+          git diff --staged --quiet || git commit -m "daily data update $(date -u +%Y-%m-%d)"
+          git checkout -- .
+          git pull --rebase -X theirs
+          git push

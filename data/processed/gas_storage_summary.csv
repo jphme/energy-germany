@@ -1,0 +1,42 @@
+metric,value,unit,note
+as_of_date,2026-12-06,date,last BNetzA daily value
+fill_pct,47.43,pct,
+storage_twh,117.37,TWh,"derived, WGV~247.5 TWh"
+bnetza_text_anchor,47.4% = 117.3 TWh,text,assessment 2026-12-08
+net_withdrawal_last_7d_avg,1637.0,GWh/d,-4.63 pp over 7 d
+fill_change_last_7d,-4.63,pp,
+net_withdrawal_last_14d_avg,1598.0,GWh/d,-9.04 pp over 14 d
+fill_change_last_14d,-9.04,pp,
+net_withdrawal_last_30d_avg,999.0,GWh/d,-12.11 pp over 30 d
+fill_change_last_30d,-12.11,pp,
+fill_pct_same_date_2025,64.38,pct,2025-12-06; diff -16.95 pp
+fill_pct_2026-11-30,51.42,pct,
+twh_2026-11-30_derived,127.2,TWh,
+eurostat_stock_end_nov_2015,188.26,TWh,
+eurostat_stock_end_nov_2016,199.17,TWh,
+eurostat_stock_end_nov_2017,193.68,TWh,
+eurostat_stock_end_nov_2018,192.15,TWh,
+eurostat_stock_end_nov_2019,260.4,TWh,
+eurostat_stock_end_nov_2020,236.3,TWh,
+eurostat_stock_end_nov_2021,168.33,TWh,
+eurostat_stock_end_nov_2022,260.31,TWh,
+eurostat_stock_end_nov_2023,238.4,TWh,
+eurostat_stock_end_nov_2024,226.3,TWh,
+eurostat_stock_end_nov_2025,165.44,TWh,
+eurostat_stock_end_sep_2015,180.97,TWh,
+eurostat_stock_end_sep_2016,221.89,TWh,
+eurostat_stock_end_sep_2017,196.53,TWh,
+eurostat_stock_end_sep_2018,186.45,TWh,
+eurostat_stock_end_sep_2019,258.47,TWh,
+eurostat_stock_end_sep_2020,252.98,TWh,
+eurostat_stock_end_sep_2021,178.97,TWh,
+eurostat_stock_end_sep_2022,240.98,TWh,
+eurostat_stock_end_sep_2023,235.49,TWh,
+eurostat_stock_end_sep_2024,233.86,TWh,
+eurostat_stock_end_sep_2025,187.73,TWh,
+eurostat_stock_end_sep_2026,139.73,TWh,
+fill_pct_2025-09-30,76.68,pct,BNetzA
+fill_pct_2025-11-01,75.13,pct,BNetzA
+fill_pct_2025-11-30,67.13,pct,BNetzA
+fill_pct_2026-02-01,31.9,pct,BNetzA
+fill_pct_2026-03-31,22.21,pct,BNetzA

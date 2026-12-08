@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Germany Energy Winter 2026/27</title>
+<meta name="claude:search" content="Situation report and scenario model for Germany's energy supply in winter 2026/27. It estimates how often a gas supply gap or power shortfall occurs across replayed historical weather years and supply cases, and shows the current power mix, prices, cross-border flows, LNG deliveries, gas storage and temperatures. Laid out like a grid control room with a storage fan chart, scenario explorer and status strips.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* VOICE work: a control-room situation report for people who decide, calm and exact
+   IDEA the grid operator's control room: one dominant readout (the gas storage), thin status strips beside it
+   PICTURE storage level of this winter against earlier winters, with the scenario fan to April
+   COLOUR steel panel #d5dbe0, black ink, white, alarm red #e8251a for this winter and trouble; fuel colours for the mix
+   TYPE Inter Tight 600 for titles and figures, Inter for text
+   LAYOUT laptop: title across, readout chart 60% left, strips 40% right; phone: title, chart, strips stacked */
+:root{color-scheme:light dark;
+--bg:light-dark(#eef1f3,#101315);--panel:light-dark(#d5dbe0,#1c2125);--card:light-dark(#ffffff,#181c1f);
+--ink:light-dark(#0e1113,#eef1f3);--ink2:light-dark(#4b555d,#a2adb5);--line:light-dark(#c3cbd1,#323a40);--grid:light-dark(#e3e8ec,#262d32);
+--alarm:#e8251a;--alarm-soft:light-dark(#fde3e1,#3a1816);--ok:light-dark(#137a3a,#4cc274);--warn:light-dark(#9a6400,#f0b429);
+--past:light-dark(#9aa6af,#5d6870);--past2:light-dark(#c4ccd2,#3b444b);
+--c-bio:light-dark(#1f9e7a,#1fae88);--c-lignite:light-dark(#9a5b22,#b06a2a);--c-coal:light-dark(#5a5fc0,#8a8ee0);--c-gas:light-dark(#e8731c,#e8731c);
+--c-woff:light-dark(#1c5fa8,#2f6cc0);--c-won:light-dark(#58a9e6,#55a2dc);--c-solar:light-dark(#e0a800,#bd8c00);--c-import:light-dark(#c0569a,#d368ad)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3,.fig-num{font-family:"Inter Tight",Inter,system-ui,sans-serif;letter-spacing:-.02em}
+h1{font-size:clamp(28px,3.6vw,42px);line-height:1.05;margin:0 0 12px;font-weight:700;text-wrap:balance;max-width:30ch}
+h2{font-size:clamp(24px,2.8vw,32px);line-height:1.1;margin:0 0 8px;font-weight:700;text-wrap:balance}
+h3{font-size:18px;line-height:1.25;margin:0 0 4px;font-weight:600}
+p{margin:0 0 12px;max-width:72ch}
+a{color:inherit;text-underline-offset:2px}
+.band{padding:clamp(28px,4vw,56px) max(4vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.top{background:var(--panel);border-bottom:3px solid var(--ink)}
+.lede{font-size:17px;color:var(--ink);max-width:80ch}
+.meta{font-size:13px;color:var(--ink2);margin-top:6px}
+.first{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:20px;margin-top:22px;align-items:stretch}
+#hero{display:flex;flex-direction:column}#hero .fig{flex:1}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:16px}
+.panel h3 small,.cap{font-weight:400;color:var(--ink2);font-size:13px}
+.strips{display:grid;gap:10px;grid-auto-rows:1fr}
+.strip{display:grid;grid-template-columns:minmax(0,1fr) 96px;gap:4px 12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:10px 14px}
+.strip .k{font-size:13px;color:var(--ink2)}
+.strip .v{font-family:"Inter Tight",Inter,sans-serif;font-weight:600;font-size:clamp(24px,2.6vw,30px);line-height:1.05;white-space:nowrap}
+.strip .d{font-size:13px;color:var(--ink2)}
+.strip .d b{font-weight:600}
+.strip svg{grid-row:1/4;grid-column:2;width:96px;height:44px}
+.strip.alarm{border-left:5px solid var(--alarm)}
+.up{color:var(--alarm)}.good{color:var(--ok)}
+nav.scroll{display:flex;gap:6px 18px;flex-wrap:wrap;font-size:14px;padding:10px max(4vw,16px);background:var(--card);border-bottom:1px solid var(--line)}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:5}}
+nav.scroll a{text-decoration:none;color:var(--ink2);padding:6px 0;white-space:nowrap}
+nav.scroll a:hover,nav.scroll a:focus-visible{color:var(--ink);text-decoration:underline}
+section.band:nth-of-type(even){background:var(--card)}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.fig{position:relative;min-height:320px}
+.fig.tall{min-height:400px}.fig.short{min-height:200px}.fig.mini{min-height:150px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+svg text{font:13px Inter,system-ui,sans-serif;fill:var(--ink2)}
+svg .lbl{fill:var(--ink);font-weight:600}
+svg text.halo{paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round}
+.axis path,.axis line{stroke:var(--line)}
+.gridl line{stroke:var(--grid)}.gridl path{display:none}
+.legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--ink2);margin:6px 0 4px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.legend i.ln{height:3px;border-radius:2px;vertical-align:3px;width:16px}
+.tip{position:absolute;pointer-events:none;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:8px 10px;font-size:13px;line-height:1.4;box-shadow:0 4px 14px rgb(0 0 0/.12);z-index:4;min-width:150px;max-width:260px;display:none}
+.tip b{font-weight:600}.tip .r{display:flex;justify-content:space-between;gap:12px}.tip .r span:last-child{font-variant-numeric:tabular-nums;white-space:nowrap}
+.note{font-size:14px;color:var(--ink2);max-width:76ch}
+.callout{border-left:4px solid var(--alarm);background:var(--alarm-soft);padding:12px 16px;border-radius:0 6px 6px 0;margin:14px 0;max-width:80ch}
+.callout.calm{border-color:var(--ink2);background:var(--panel)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-weight:600;color:var(--ink2);font-size:13px}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.scrollx{overflow-x:auto}
+.rows{display:grid;gap:6px}
+.row{display:grid;grid-template-columns:88px minmax(0,1fr) 64px;gap:10px;align-items:center;font-size:13px}
+.row .bar{height:14px;background:var(--past2);border-radius:0 4px 4px 0}
+.row.cur .bar{background:var(--alarm)}
+.row .val{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.row.cur{font-weight:600}
+.div{display:grid;grid-template-columns:110px minmax(0,1fr) minmax(0,1fr) 58px;gap:0 8px;align-items:center;font-size:13px;margin:3px 0}
+.div .neg{display:flex;justify-content:flex-end}.div .neg span{height:14px;background:var(--c-coal);border-radius:4px 0 0 4px}
+.div .pos span{display:block;height:14px;background:var(--c-import);border-radius:0 4px 4px 0}
+.div .v{text-align:right;font-variant-numeric:tabular-nums}
+.controls{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:end;margin:8px 0 12px}
+.controls label{display:grid;gap:4px;font-size:13px;color:var(--ink2)}
+select{font:16px Inter,system-ui,sans-serif;min-height:44px;padding:8px 10px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);max-width:100%}
+select:focus-visible,a:focus-visible{outline:3px solid var(--c-woff);outline-offset:2px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:10px;margin:8px 0 14px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:10px 12px}
+.kpi .v{font-family:"Inter Tight",Inter,sans-serif;font-weight:600;font-size:24px;line-height:1.1;white-space:nowrap}
+.kpi .k{font-size:13px;color:var(--ink2)}
+.kpi.bad .v{color:var(--alarm)}.kpi.ok .v{color:var(--ok)}
+.badge{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:10px;white-space:nowrap}
+.b-ok{background:light-dark(#dff3e6,#14301f);color:var(--ok)}.b-warn{background:light-dark(#fff1d6,#33270f);color:var(--warn)}.b-bad{background:var(--alarm-soft);color:var(--alarm)}
+details{margin-top:10px}summary{cursor:pointer;font-weight:600;padding:8px 0}
+.stairs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0}
+.stair{border:1px solid var(--line);border-radius:6px;padding:12px;background:var(--card)}
+.stair.on{border:2px solid var(--warn)}
+.stair h3{font-size:16px}
+.loading{color:var(--ink2);font-size:14px;padding:20px 0}
+ul{padding-left:20px;margin:6px 0 12px}li{margin:3px 0;max-width:76ch}
+footer{font-size:13px;color:var(--ink2)}
+@media(max-width:900px){.first{grid-template-columns:minmax(0,1fr)}.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}.strips{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.grid2,.grid3,.strips,.stairs{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:70px minmax(0,1fr) 56px}.div{grid-template-columns:84px minmax(0,1fr) minmax(0,1fr) 50px}table{font-size:13px}th,td{padding:6px 4px}}
+@media(prefers-reduced-motion:no-preference){.fan-in{animation:fade .8s ease-out}@keyframes fade{from{opacity:0}to{opacity:1}}}
+.lead-fig{min-height:300px}
+.strip.nos{grid-template-columns:minmax(0,1fr)}
+.hero-cap{font-size:13px;color:var(--ink2);margin-top:6px}
+.strip .v.small{font-size:clamp(20px,2.2vw,26px)}
+</style>
+</head>
+<body>
+<header class="band top">
+ <div class="wrap">
+  <h1 id="title">Germany has enough gas for a normal winter, but no buffer for a cold February or March</h1>
+  <p class="lede" id="lede"></p>
+  <p class="meta" id="meta"></p>
+  <div class="first">
+   <div class="panel" id="hero">
+    <h3>German gas storage, TWh <small>· 1 Oct to 30 Apr, earlier winters for comparison, scenario fan to April</small></h3>
+    <div class="legend" id="hero-legend"></div>
+    <div class="fig tall" id="fig-hero"><svg></svg></div>
+    <p class="hero-cap" id="hero-cap"></p>
+   </div>
+   <div class="strips" id="strips"></div>
+  </div>
+ </div>
+</header>
+<nav class="scroll" aria-label="Sections">
+ <a href="#gas-scenarios">Gas scenarios</a><a href="#assessment">How likely is a shortage</a><a href="#power-scenarios">Power scenarios</a><a href="#lng">LNG</a><a href="#power">Power now</a><a href="#plants">Plants</a><a href="#prices">Prices &amp; trade</a><a href="#forecasts">Forecasts</a><a href="#gas">Gas now</a><a href="#temperature">Temperature</a><a href="#method">Method</a>
+</nav>
+
+<section class="band" id="gas-scenarios"><div class="wrap">
+ <h2 id="sg-h">Gas scenarios</h2>
+ <div id="sg-intro"></div>
+ <h3 style="margin-top:18px">Every historical weather year, replayed <small class="cap" id="replay-cap"></small></h3>
+ <div class="legend" id="replay-legend"></div>
+ <div class="fig" id="fig-replay"><svg></svg></div>
+ <h3 style="margin-top:22px">Explore one scenario</h3>
+ <div class="controls">
+  <label for="sel-temp">Weather like winter …<select id="sel-temp"></select></label>
+  <label for="sel-supply">Supply case<select id="sel-supply"></select></label>
+ </div>
+ <div class="kpis" id="sg-kpis"></div>
+ <div class="grid2">
+  <div><h3>Storage level <small class="cap">· % of working gas volume</small></h3><div class="legend" id="sg-legend"></div><div class="fig" id="fig-sg"><svg></svg></div></div>
+  <div><h3>Daily gas balance <small class="cap">· GWh per day</small></h3><div class="legend" id="sg2-legend"></div><div class="fig" id="fig-sg2"><svg></svg></div></div>
+ </div>
+ <h3 style="margin-top:22px">Named scenarios <small class="cap">· storage on 1 April 2027 and total supply gap to 30 April</small></h3>
+ <div class="scrollx"><table id="sg-table"></table></div>
+ <div id="sg-backtest"></div>
+</div></section>
+
+<section class="band" id="assessment"><div class="wrap">
+ <h2>How likely is a gas shortage?</h2>
+ <div id="assess"></div>
+ <h3 style="margin-top:18px">The three levels of Germany's gas emergency plan</h3>
+ <div class="stairs">
+  <div class="stair on"><h3>Early warning <span class="badge b-warn">in force since 1 Jul 2025</span></h3><p class="note">Concrete signs that supply could worsen. The market handles it; the regulator monitors more closely. No intervention in deliveries.</p></div>
+  <div class="stair"><h3>Alert</h3><p class="note">A disruption or exceptionally high demand that the market can still handle. In force June 2022 to 2025.</p></div>
+  <div class="stair"><h3>Emergency</h3><p class="note">The market is no longer enough. The Federal Network Agency allocates gas. Households, hospitals and district heating for households are protected; industry is cut first.</p></div>
+ </div>
+ <h3 style="margin-top:18px">What to watch in the coming weeks</h3>
+ <ul id="watch"></ul>
+</div></section>
+
+<section class="band" id="power-scenarios"><div class="wrap">
+ <h2 id="ss-h">Power scenarios: what happens in a cold, windless week?</h2>
+ <div id="ss-intro"></div>
+ <div class="legend" id="ss-legend"></div>
+ <div id="ss-bars"></div>
+ <div class="grid2" style="margin-top:20px">
+  <div><h3>Peak load and temperature <small class="cap">· weekdays Nov–Feb, GW</small></h3><div class="legend" id="peak-legend"></div><div class="fig" id="fig-peak"><svg></svg></div></div>
+  <div><h3>Highest residual load per winter <small class="cap">· GW (load minus wind and solar)</small></h3><div class="rows" id="resload"></div></div>
+ </div>
+ <div id="ss-notes"></div>
+</div></section>
+
+<section class="band" id="lng"><div class="wrap">
+ <h2 id="lng-h">LNG: deliveries and spare capacity</h2>
+ <div id="lng-body"><p class="loading">LNG data are not available yet.</p></div>
+</div></section>
+
+<section class="band" id="power"><div class="wrap">
+ <h2 id="power-h">Two weeks of power: the wind lull of 30 November to 6 December</h2>
+ <p id="power-p"></p>
+ <div class="legend" id="mix-legend"></div>
+ <div class="fig tall" id="fig-mix"><svg></svg></div>
+ <h3 style="margin-top:14px">Day-ahead price DE-LU <small class="cap">· €/MWh, quarter hours; shaded: wind + solar below 10 GW</small></h3>
+ <div class="fig short" id="fig-price"><svg></svg></div>
+ <h3 style="margin-top:22px">Generation by week</h3>
+ <div class="scrollx"><table id="week-table"></table></div>
+ <p class="note">Net public generation, excluding industrial self-generation (so load is about 7 % higher than generation plus imports). "This week" covers only the days published so far.</p>
+</div></section>
+
+<section class="band" id="plants"><div class="wrap">
+ <h2>When which plants ran</h2>
+ <p>Each cell is one hour (rows: hour of day, columns: days). The stronger the colour, the closer the plant type ran to its maximum in these weeks. Lignite runs almost flat out; hard coal and above all gas ramp up for the evening peaks and fill the gap when the wind drops.</p>
+ <div class="grid3" id="heatmaps"></div>
+ <h3 style="margin-top:22px">Same period in earlier winters <small class="cap">· mean 23 Nov to 7 Dec, GWh per day</small></h3>
+ <div class="grid3" id="same-window"></div>
+</div></section>
+
+<section class="band" id="prices"><div class="wrap">
+ <h2 id="prices-h">Power is as expensive as in the 2022 energy crisis</h2>
+ <p id="prices-p"></p>
+ <div class="grid2">
+  <div><h3>Monthly mean day-ahead price by winter <small class="cap">· €/MWh</small></h3><div class="legend" id="pm-legend"></div><div class="fig" id="fig-pmonth"><svg></svg></div></div>
+  <div><h3>Physical power flows last week <small class="cap">· mean GW, 30 Nov–6 Dec</small></h3>
+   <div class="legend"><span><i style="background:var(--c-import)"></i>import into Germany</span><span><i style="background:var(--c-coal)"></i>export</span></div>
+   <div id="cb-bars"></div>
+   <h3 style="margin-top:16px">Net import, 23 Nov–8 Dec <small class="cap">· mean GWh per day</small></h3>
+   <div class="rows" id="cb-hist"></div></div>
+ </div>
+ <p class="note">Intraday prices (continuous trading, ID1/ID3) are not freely available as data and are missing here; SMARD and Energy-Charts publish only the day-ahead price.</p>
+</div></section>
+
+<section class="band" id="forecasts"><div class="wrap">
+ <h2>Forecasts for the coming days</h2>
+ <p id="fc-p"></p>
+ <div class="grid2">
+  <div><h3>Grid load: forecast and actual <small class="cap">· GW, hourly</small></h3><div class="legend"><span><i class="ln" style="background:var(--ink)"></i>actual</span><span><i class="ln" style="background:var(--c-woff)"></i>day-ahead forecast</span></div><div class="fig" id="fig-fload"><svg></svg></div></div>
+  <div><h3>Wind + solar: forecast and actual <small class="cap">· GW, hourly</small></h3><div class="legend"><span><i class="ln" style="background:var(--ink)"></i>actual</span><span><i class="ln" style="background:var(--c-solar)"></i>day-ahead forecast</span></div><div class="fig" id="fig-fws"><svg></svg></div></div>
+ </div>
+ <h3 style="margin-top:18px">Temperature for the next 16 days <small class="cap">· population-weighted daily mean for Germany, ECMWF ensemble</small></h3>
+ <div class="legend" id="tfc-legend"></div>
+ <div class="fig" id="fig-tfc"><svg></svg></div>
+</div></section>
+
+<section class="band" id="gas"><div class="wrap">
+ <h2 id="gas-h">Gas now: imports are steady, storage is falling</h2>
+ <p id="gas-p"></p>
+ <div class="kpis" id="gas-kpis"></div>
+ <div class="grid2">
+  <div><h3>Gas flows into Germany <small class="cap">· GWh per day</small></h3><div class="legend" id="gf-legend"></div><div class="fig" id="fig-gflows"><svg></svg></div></div>
+  <div><h3>Gas consumption and temperature <small class="cap">· GWh per day, daily mean °C, Oct–Mar</small></h3><div class="legend" id="gc-legend"></div><div class="fig" id="fig-gcons"><svg></svg></div><p class="cap">The preliminary value for 4 Dec 2026 (5.1 TWh) is left out; it does not match that day's storage withdrawal and will probably be revised.</p></div>
+ </div>
+ <div class="grid2" style="margin-top:20px">
+  <div><h3>THE day-ahead gas price <small class="cap">· €/MWh, since October 2021</small></h3><div class="fig short" id="fig-gprice"><svg></svg></div></div>
+  <div><h3>Storage at the start of December <small class="cap">· TWh</small></h3><div class="rows" id="st-nov"></div></div>
+ </div>
+</div></section>
+
+<section class="band" id="temperature"><div class="wrap">
+ <h2 id="temp-h">The winter started colder than most recent ones</h2>
+ <p id="temp-p"></p>
+ <div class="grid2">
+  <div><h3>Daily mean temperature since 1 October <small class="cap">· °C</small></h3><div class="legend" id="temp-legend"></div><div class="fig" id="fig-temp"><svg></svg></div></div>
+  <div><h3>Heating degree days per winter (Oct–Mar) <small class="cap" id="hdd-sub"></small></h3><div class="fig" id="fig-hdd"><svg></svg></div><p class="cap" id="hdd-cap"></p></div>
+ </div>
+</div></section>
+
+<section class="band" id="method"><div class="wrap">
+ <h2>Method, assumptions and data gaps</h2>
+ <div id="method-body"></div>
+ <details><summary>Sources</summary><ul id="sources"></ul></details>
+ <footer><p style="margin-top:16px">All times are German local time. Data, fetch scripts and models are in the project repository and can be re-run. Not an official forecast.</p></footer>
+</div></section>
+
+<div class="tip" id="tip" role="status"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="app.js?v=20261208b"></script>
+<script src="model.js?v=20261208b"></script>
+<script src="lng.js?v=20261208b"></script>
+</body>
+</html>

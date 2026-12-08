@@ -1,0 +1,6530 @@
+{
+  "meta": {
+    "as_of": "2026-12-06",
+    "winter": "2026/27",
+    "last_storage_day": "2026-12-06",
+    "last_temperature_day": "2026-12-07",
+    "forecast_last_day": "2026-12-22",
+    "replay_start": "2026-12-23",
+    "sim_end": "2027-04-30",
+    "long_temperature_history_used": true,
+    "temperature_source": "DWD station-based, population-weighted daily mean",
+    "forecast_bias_correction": {
+      "method": "monthly mean DWD - Open-Meteo archive",
+      "constant_k": 0.46,
+      "by_month_k": {
+        "1": 0.36,
+        "2": 0.39,
+        "3": 0.42,
+        "4": 0.24,
+        "5": -0.0,
+        "6": -0.01,
+        "7": -0.06,
+        "8": -0.07,
+        "9": 0.04,
+        "10": 0.01,
+        "11": 0.17,
+        "12": 0.25
+      },
+      "snapshot": "temp_de_daily_openmeteo_snapshot_2026-12-08.csv",
+      "since": "2023-01-01",
+      "applied_to_forecast_k": {
+        "2026-12-08": 0.25
+      },
+      "mean_applied_k": 0.25
+    },
+    "params": {
+      "fit_first_winter": 2023,
+      "outlier_sigma": 4.0,
+      "search_lags": true,
+      "lag_weights_default": [
+        0.5,
+        0.3,
+        0.2
+      ],
+      "heat_base_default": 15.0,
+      "heat_base_grid": [
+        13.0,
+        14.0,
+        15.0,
+        16.0,
+        17.0
+      ],
+      "use_cold_kink": false,
+      "cold_kink_degc": 0.0,
+      "cold_kink_mode": "pre_crisis_fixed",
+      "cold_fixed_slope": null,
+      "pre_crisis_check": [
+        2016,
+        2021
+      ],
+      "level_window_days": 42,
+      "rlm_share_window_days": 28,
+      "forecast_bias_fallback_k": 0.46,
+      "forecast_bias_since": "2023-01-01",
+      "forecast_bias_min_days": 60,
+      "supply_anchor_days": 14,
+      "export_cap_quantile": 0.99,
+      "balance_offset_window_days": 42,
+      "cushion_pct": 2.0,
+      "injection_cap_gwh": 3000.0,
+      "w_default": [
+        [
+          2.0,
+          0.0
+        ],
+        [
+          8.0,
+          1.1
+        ],
+        [
+          15.0,
+          2.2
+        ],
+        [
+          25.0,
+          3.7
+        ],
+        [
+          35.0,
+          5.5
+        ],
+        [
+          100.0,
+          5.5
+        ]
+      ],
+      "w_cautious": [
+        [
+          2.0,
+          0.0
+        ],
+        [
+          10.0,
+          1.0
+        ],
+        [
+          60.0,
+          5.5
+        ],
+        [
+          100.0,
+          5.5
+        ]
+      ],
+      "w_bottom_up_cap_twh": 5.5,
+      "lng_squeeze_factor": 0.5,
+      "lng_squeeze_start": "01-01",
+      "lng_extra_gwh": 300.0,
+      "lng_extra_start": "01-01",
+      "norway_outage_gwh": 500.0,
+      "norway_outage_start": "01-15",
+      "norway_outage_days": 21,
+      "demand_response_share": 0.1,
+      "demand_response_start": "01-01",
+      "detrend_ref_winter": null,
+      "trend_fallback_c_per_decade": 0.35,
+      "trend_min_years": 40,
+      "cold_snap_src": [
+        "2012-01-30",
+        "2012-02-12"
+      ],
+      "cold_snap_dst": "02-01",
+      "since_first_winter": 1991,
+      "recent_first_winter": 2010,
+      "cold_ref_winter": 2009,
+      "supply_uplift_gwh": null,
+      "uplift_round": 5.0,
+      "sens_uplift_delta_gwh": 80.0,
+      "first_backtest_winter": 2023,
+      "unmet_any_twh": 0.05,
+      "ines_normal_fill_1apr": 28.0,
+      "ines_cold2010_shortfall_twh": [
+        6.6,
+        6.2,
+        5.9
+      ],
+      "ines_max_daily_shortfall_gwh": 1700.0
+    }
+  },
+  "demand_fit": {
+    "n_days": 705,
+    "r2": 0.965,
+    "resid_sd_gwh": 165.3,
+    "mean_sample_demand_gwh": 3016.0,
+    "first_winter": 2023,
+    "lag_weights": [
+      0.7,
+      0.0,
+      0.3
+    ],
+    "heating_base_degc": 14.0,
+    "coefficients_gwh": {
+      "const": 1708.56,
+      "hdd": 177.95,
+      "wd1": 1.88,
+      "wd2": 24.53,
+      "wd3": 7.1,
+      "wd4": -79.93,
+      "wd5": -330.52,
+      "wd6": -334.98,
+      "hol": -280.89,
+      "xmas": -494.15,
+      "seas": 247.66
+    },
+    "std_errors_gwh": {
+      "const": 19.71,
+      "hdd": 1.71,
+      "wd1": 23.29,
+      "wd2": 23.32,
+      "wd3": 23.29,
+      "wd4": 23.33,
+      "wd5": 23.35,
+      "wd6": 23.32,
+      "hol": 53.72,
+      "xmas": 33.27,
+      "seas": 16.84
+    },
+    "excluded_outlier_dates": [],
+    "n_preliminary_days": 38,
+    "mean_resid_by_winter_gwh": {
+      "2023": -18.7,
+      "2024": 36.5,
+      "2025": -2.3,
+      "2026": -48.2
+    },
+    "current_winter_resid_by_month_gwh": {
+      "10": -96.0,
+      "11": -41.0,
+      "12": 135.0
+    },
+    "current_winter_mean_resid_gwh": -48.2,
+    "last_days_mean_resid_gwh": 130.0,
+    "last_days_n": 6,
+    "level_correction_gwh_used": -7.4,
+    "level_correction_window_days": 42,
+    "level_correction_pct_of_mean_demand": -0.25,
+    "cold_kink_test": {
+      "kink_0": {
+        "extra_slope_gwh_per_degc": -47.7,
+        "t_stat": -3.67
+      },
+      "kink_-2": {
+        "extra_slope_gwh_per_degc": -71.7,
+        "t_stat": -2.29
+      },
+      "pre_crisis": {
+        "winters": "2016/17-2021/22",
+        "hdd_slope": 184.9,
+        "extra_slope_gwh_per_degc": -17.3,
+        "t_stat": -2.6,
+        "min_t_eff": -8.0
+      },
+      "post_crisis_min_t_eff": -4.9
+    },
+    "cold_kink": {
+      "mode": "pre_crisis_fixed",
+      "extra_slope_gwh_per_degc": -17.3,
+      "below_t_eff_degc": 0.0,
+      "source": "magnitude estimated on the pre-crisis winters 2016/17-2021/22, applied on top of the post-crisis fit",
+      "hdd_slope_linear_fit": 176.7,
+      "hdd_slope_with_kink": 178.0,
+      "resid_sd_linear": 166.3,
+      "resid_sd_with_kink": 165.3
+    },
+    "default_lags_resid_sd_gwh": 178.0,
+    "default_lags_r2": 0.9595,
+    "default_lags": [
+      0.5,
+      0.3,
+      0.2
+    ],
+    "default_base_degc": 15.0
+  },
+  "supply_params": {
+    "imp_pipe": 2736.79,
+    "lng_base": 371.86,
+    "prod": 105.0,
+    "exp_e0": 357.02,
+    "exp_e1": 10.39,
+    "exp_cap": 1097.89,
+    "bias": -7.42,
+    "balance_offset": 2.91,
+    "rlm_share": 0.54,
+    "window": [
+      "2026-11-23",
+      "2026-12-06"
+    ],
+    "uplift": 0.0,
+    "export_slope_t_stat": 3.79,
+    "export_slope_winter": "2025/26",
+    "central_uplift_gwh": 120.0
+  },
+  "current_state": {
+    "date": "2026-12-06",
+    "storage_twh": 117.33,
+    "fill_pct": 47.43,
+    "wgv_twh": 247.356,
+    "net_withdrawal_last7d_gwh": 1536.0,
+    "imports_last7d_gwh": 3239.0,
+    "exports_last7d_gwh": 707.0,
+    "lng_last7d_gwh": 440.0,
+    "lng_max_7d_mean_ever_gwh": 539.0,
+    "lng_max_day_ever_gwh": 544.0,
+    "demand_last_days_gwh": 4089.0
+  },
+  "withdrawal_curve": {
+    "n_days_with_withdrawal": 5745,
+    "period": [
+      "2011-01-01",
+      "2026-12-06"
+    ],
+    "lowest_fill_pct_observed": 14.1,
+    "max_withdrawal_gwh": 3995.0,
+    "max_withdrawal_date": "2014-03-13",
+    "max_withdrawal_fill_pct": 61.6,
+    "curves": {
+      "default": {
+        "days_observed_above_curve": 0,
+        "largest_exceedance_gwh": -107.0,
+        "largest_exceedance_date": "2018-03-02",
+        "largest_exceedance_fill_pct": 23.9
+      },
+      "cautious": {
+        "days_observed_above_curve": 9,
+        "largest_exceedance_gwh": 1180.0,
+        "largest_exceedance_date": "2018-02-27",
+        "largest_exceedance_fill_pct": 28.1
+      },
+      "bottom_up": {
+        "days_observed_above_curve": 0,
+        "largest_exceedance_gwh": -96.0,
+        "largest_exceedance_date": "2018-03-02",
+        "largest_exceedance_fill_pct": 23.9
+      }
+    },
+    "bins": [
+      {
+        "fill_bin": "(10, 20]",
+        "n_days": 66,
+        "observed_max_gwh": 1845.0,
+        "observed_max_fill_pct": 17.2,
+        "W_default_at_bin_mid_gwh": 2200.0,
+        "W_cautious_at_bin_mid_gwh": 1450.0,
+        "W_bottom_up_at_bin_mid_gwh": 2426.0
+      },
+      {
+        "fill_bin": "(20, 30]",
+        "n_days": 409,
+        "observed_max_gwh": 3809.0,
+        "observed_max_fill_pct": 28.1,
+        "W_default_at_bin_mid_gwh": 3700.0,
+        "W_cautious_at_bin_mid_gwh": 2350.0,
+        "W_bottom_up_at_bin_mid_gwh": 3660.0
+      },
+      {
+        "fill_bin": "(30, 40]",
+        "n_days": 495,
+        "observed_max_gwh": 3340.0,
+        "observed_max_fill_pct": 33.9,
+        "W_default_at_bin_mid_gwh": 5500.0,
+        "W_cautious_at_bin_mid_gwh": 3250.0,
+        "W_bottom_up_at_bin_mid_gwh": 5500.0
+      },
+      {
+        "fill_bin": "(40, 50]",
+        "n_days": 390,
+        "observed_max_gwh": 3344.0,
+        "observed_max_fill_pct": 40.6,
+        "W_default_at_bin_mid_gwh": 5500.0,
+        "W_cautious_at_bin_mid_gwh": 4150.0,
+        "W_bottom_up_at_bin_mid_gwh": 5500.0
+      },
+      {
+        "fill_bin": "(50, 60]",
+        "n_days": 711,
+        "observed_max_gwh": 3485.0,
+        "observed_max_fill_pct": 58.3,
+        "W_default_at_bin_mid_gwh": 5500.0,
+        "W_cautious_at_bin_mid_gwh": 5050.0,
+        "W_bottom_up_at_bin_mid_gwh": 5500.0
+      },
+      {
+        "fill_bin": "(60, 70]",
+        "n_days": 810,
+        "observed_max_gwh": 3995.0,
+        "observed_max_fill_pct": 61.6,
+        "W_default_at_bin_mid_gwh": 5500.0,
+        "W_cautious_at_bin_mid_gwh": 5500.0,
+        "W_bottom_up_at_bin_mid_gwh": 5500.0
+      },
+      {
+        "fill_bin": "(70, 100]",
+        "n_days": 2845,
+        "observed_max_gwh": 3018.0,
+        "observed_max_fill_pct": 70.9,
+        "W_default_at_bin_mid_gwh": 5500.0,
+        "W_cautious_at_bin_mid_gwh": 5500.0,
+        "W_bottom_up_at_bin_mid_gwh": 5500.0
+      }
+    ]
+  },
+  "withdrawal_curve_source": "The model assumes that Germany's storages can deliver at most 5.5 TWh/d while they are at least 35 % full, falling to 3.7 TWh/d at 25 %, 2.2 at 15 %, 1.1 at 8 % and zero at 2 %. Evidence: the highest national withdrawal ever recorded is 4.00 TWh/d at 62 % fill (2014-03-13); between 20 and 30 % fill the record is 3.81 TWh/d and between 10 and 20 % fill 1.84 TWh/d; storage has never been emptier than 14 %, so the curve below that level is an extrapolation. Gas from caverns holds up as storages empty, gas from pore stores falls off, which is why capacity declines at low fill. Adding up the highest withdrawal each storage operator has ever reached gives about 5.6 TWh/d at 30-40 % fill, 3.7 at 20-30 %, 2.4 at 10-20 % and 1.1 below 10 %; those peaks did not happen on the same day, so this is an upper bound. The published technical withdrawal capacity (7.1 TWh/d) is far above anything observed and is not used. The curve lies above every observed daily withdrawal. Because observed withdrawals were limited by demand, the true capacity may be higher; a more cautious curve (decline from 60 % fill) and the bottom-up sums are run as sensitivities.",
+  "withdrawal_curves_knots_twh": {
+    "default": [
+      [
+        2.0,
+        0.0
+      ],
+      [
+        8.0,
+        1.1
+      ],
+      [
+        15.0,
+        2.2
+      ],
+      [
+        25.0,
+        3.7
+      ],
+      [
+        35.0,
+        5.5
+      ],
+      [
+        100.0,
+        5.5
+      ]
+    ],
+    "cautious": [
+      [
+        2.0,
+        0.0
+      ],
+      [
+        10.0,
+        1.0
+      ],
+      [
+        60.0,
+        5.5
+      ],
+      [
+        100.0,
+        5.5
+      ]
+    ],
+    "bottom_up": [
+      [
+        2.0,
+        0.0
+      ],
+      [
+        5.0,
+        1.13
+      ],
+      [
+        15.0,
+        2.426
+      ],
+      [
+        25.0,
+        3.66
+      ],
+      [
+        35.0,
+        5.5
+      ],
+      [
+        100.0,
+        5.5
+      ]
+    ]
+  },
+  "backtest": {
+    "bt_2023_24": {
+      "pessimistisch_anchored": {
+        "start": "2023-12-01",
+        "end": "2024-03-31",
+        "n_days": 122,
+        "used_for_uplift_fit": false,
+        "demand_fit": "full-sample fit (in-sample)",
+        "start_fill_pct": 96.32,
+        "rmse_fill_pp": 6.69,
+        "rmse_twh": 17.05,
+        "end_error_pp": 15.55,
+        "end_error_twh": 39.64,
+        "actual_end_fill_pct": 62.78,
+        "sim_end_fill_pct": 80.81,
+        "sim_unmet_twh": 0.0,
+        "demand_bias_gwh": -120.7,
+        "balance_offset_gwh": -15.0,
+        "uplift_gwh": 0.0,
+        "demand_mean_error_gwh": -134.0,
+        "withdrawal_mean_error_gwh": -325.0,
+        "anchor_window": [
+          "2023-11-17",
+          "2023-11-30"
+        ]
+      },
+      "zentral_anchored": {
+        "start": "2023-12-01",
+        "end": "2024-03-31",
+        "n_days": 122,
+        "used_for_uplift_fit": false,
+        "demand_fit": "full-sample fit (in-sample)",
+        "start_fill_pct": 96.32,
+        "rmse_fill_pp": 9.86,
+        "rmse_twh": 25.13,
+        "end_error_pp": 21.29,
+        "end_error_twh": 54.28,
+        "actual_end_fill_pct": 62.78,
+        "sim_end_fill_pct": 86.56,
+        "sim_unmet_twh": 0.0,
+        "demand_bias_gwh": -120.7,
+        "balance_offset_gwh": -15.0,
+        "uplift_gwh": 120.0,
+        "demand_mean_error_gwh": -134.0,
+        "withdrawal_mean_error_gwh": -445.0,
+        "anchor_window": [
+          "2023-11-17",
+          "2023-11-30"
+        ]
+      },
+      "oracle_levels": {
+        "start": "2023-12-01",
+        "end": "2024-03-31",
+        "n_days": 122,
+        "used_for_uplift_fit": false,
+        "demand_fit": "full-sample fit (in-sample)",
+        "start_fill_pct": 96.32,
+        "rmse_fill_pp": 3.73,
+        "rmse_twh": 9.52,
+        "end_error_pp": 0.14,
+        "end_error_twh": 0.35,
+        "actual_end_fill_pct": 62.78,
+        "sim_end_fill_pct": 65.41,
+        "sim_unmet_twh": 0.0,
+        "demand_bias_gwh": 13.6,
+        "balance_offset_gwh": -8.3,
+        "uplift_gwh": 0.0,
+        "demand_mean_error_gwh": 0.0,
+        "withdrawal_mean_error_gwh": -3.0,
+        "anchor_window": [
+          "2023-12-01",
+          "2024-03-31"
+        ]
+      }
+    },
+    "bt_2024_25": {
+      "pessimistisch_anchored": {
+        "start": "2024-12-01",
+        "end": "2025-03-31",
+        "n_days": 121,
+        "used_for_uplift_fit": false,
+        "demand_fit": "full-sample fit (in-sample)",
+        "start_fill_pct": 90.91,
+        "rmse_fill_pp": 10.53,
+        "rmse_twh": 26.47,
+        "end_error_pp": 17.7,
+        "end_error_twh": 44.53,
+        "actual_end_fill_pct": 28.69,
+        "sim_end_fill_pct": 46.11,
+        "sim_unmet_twh": 0.0,
+        "demand_bias_gwh": 12.7,
+        "balance_offset_gwh": 38.4,
+        "uplift_gwh": 0.0,
+        "demand_mean_error_gwh": -58.0,
+        "withdrawal_mean_error_gwh": -368.0,
+        "anchor_window": [
+          "2024-11-17",
+          "2024-11-30"
+        ]
+      },
+      "zentral_anchored": {
+        "start": "2024-12-01",
+        "end": "2025-03-31",
+        "n_days": 121,
+        "used_for_uplift_fit": false,
+        "demand_fit": "full-sample fit (in-sample)",
+        "start_fill_pct": 90.91,
+        "rmse_fill_pp": 13.8,
+        "rmse_twh": 34.71,
+        "end_error_pp": 23.48,
+        "end_error_twh": 59.05,
+        "actual_end_fill_pct": 28.69,
+        "sim_end_fill_pct": 51.88,
+        "sim_unmet_twh": 0.0,
+        "demand_bias_gwh": 12.7,
+        "balance_offset_gwh": 38.4,
+        "uplift_gwh": 120.0,
+        "demand_mean_error_gwh": -58.0,
+        "withdrawal_mean_error_gwh": -488.0,
+        "anchor_window": [
+          "2024-11-17",
+          "2024-11-30"
+        ]
+      },
+      "oracle_levels": {
+        "start": "2024-12-01",
+        "end": "2025-03-31",
+        "n_days": 121,
+        "used_for_uplift_fit": false,
+        "demand_fit": "full-sample fit (in-sample)",
+        "start_fill_pct": 90.91,
+        "rmse_fill_pp": 2.64,
+        "rmse_twh": 6.65,
+        "end_error_pp": 0.85,
+        "end_error_twh": 2.13,
+        "actual_end_fill_pct": 28.69,
+        "sim_end_fill_pct": 29.25,
+        "sim_unmet_twh": 0.0,
+        "demand_bias_gwh": 70.6,
+        "balance_offset_gwh": 93.6,
+        "uplift_gwh": 0.0,
+        "demand_mean_error_gwh": -0.0,
+        "withdrawal_mean_error_gwh": -18.0,
+        "anchor_window": [
+          "2024-12-01",
+          "2025-03-31"
+        ]
+      }
+    },
+    "bt_2025_26": {
+      "pessimistisch_anchored": {
+        "start": "2025-12-01",
+        "end": "2026-03-31",
+        "n_days": 121,
+        "used_for_uplift_fit": true,
+        "demand_fit": "refitted on data before the start",
+        "start_fill_pct": 67.13,
+        "rmse_fill_pp": 1.31,
+        "rmse_twh": 3.3,
+        "end_error_pp": -4.03,
+        "end_error_twh": -10.12,
+        "actual_end_fill_pct": 22.21,
+        "sim_end_fill_pct": 17.42,
+        "sim_unmet_twh": 0.0,
+        "demand_bias_gwh": -24.8,
+        "balance_offset_gwh": 83.8,
+        "uplift_gwh": 0.0,
+        "demand_mean_error_gwh": -40.0,
+        "withdrawal_mean_error_gwh": 84.0,
+        "anchor_window": [
+          "2025-11-17",
+          "2025-11-30"
+        ]
+      },
+      "zentral_anchored": {
+        "start": "2025-12-01",
+        "end": "2026-03-31",
+        "n_days": 121,
+        "used_for_uplift_fit": true,
+        "demand_fit": "refitted on data before the start",
+        "start_fill_pct": 67.13,
+        "rmse_fill_pp": 3.02,
+        "rmse_twh": 7.58,
+        "end_error_pp": 1.75,
+        "end_error_twh": 4.4,
+        "actual_end_fill_pct": 22.21,
+        "sim_end_fill_pct": 23.2,
+        "sim_unmet_twh": 0.0,
+        "demand_bias_gwh": -24.8,
+        "balance_offset_gwh": 83.8,
+        "uplift_gwh": 120.0,
+        "demand_mean_error_gwh": -40.0,
+        "withdrawal_mean_error_gwh": -36.0,
+        "anchor_window": [
+          "2025-11-17",
+          "2025-11-30"
+        ]
+      },
+      "oracle_levels": {
+        "start": "2025-12-01",
+        "end": "2026-03-31",
+        "n_days": 121,
+        "used_for_uplift_fit": true,
+        "demand_fit": "refitted on data before the start",
+        "start_fill_pct": 67.13,
+        "rmse_fill_pp": 1.95,
+        "rmse_twh": 4.89,
+        "end_error_pp": -0.03,
+        "end_error_twh": -0.07,
+        "actual_end_fill_pct": 22.21,
+        "sim_end_fill_pct": 21.42,
+        "sim_unmet_twh": 0.0,
+        "demand_bias_gwh": 20.9,
+        "balance_offset_gwh": 88.2,
+        "uplift_gwh": 0.0,
+        "demand_mean_error_gwh": -0.0,
+        "withdrawal_mean_error_gwh": 1.0,
+        "anchor_window": [
+          "2025-12-01",
+          "2026-03-31"
+        ]
+      }
+    },
+    "bt_2026_27": {
+      "pessimistisch_anchored": {
+        "start": "2026-11-01",
+        "end": "2026-12-06",
+        "n_days": 36,
+        "used_for_uplift_fit": true,
+        "demand_fit": "refitted on data before the start",
+        "start_fill_pct": 61.0,
+        "rmse_fill_pp": 2.23,
+        "rmse_twh": 5.5,
+        "end_error_pp": -3.65,
+        "end_error_twh": -9.04,
+        "actual_end_fill_pct": 47.43,
+        "sim_end_fill_pct": 43.91,
+        "sim_unmet_twh": 0.0,
+        "demand_bias_gwh": -120.6,
+        "balance_offset_gwh": 33.4,
+        "uplift_gwh": 0.0,
+        "demand_mean_error_gwh": -107.0,
+        "withdrawal_mean_error_gwh": 251.0,
+        "anchor_window": [
+          "2026-10-18",
+          "2026-10-31"
+        ]
+      },
+      "zentral_anchored": {
+        "start": "2026-11-01",
+        "end": "2026-12-06",
+        "n_days": 36,
+        "used_for_uplift_fit": true,
+        "demand_fit": "refitted on data before the start",
+        "start_fill_pct": 61.0,
+        "rmse_fill_pp": 1.24,
+        "rmse_twh": 3.06,
+        "end_error_pp": -1.91,
+        "end_error_twh": -4.72,
+        "actual_end_fill_pct": 47.43,
+        "sim_end_fill_pct": 45.66,
+        "sim_unmet_twh": 0.0,
+        "demand_bias_gwh": -120.6,
+        "balance_offset_gwh": 33.4,
+        "uplift_gwh": 120.0,
+        "demand_mean_error_gwh": -107.0,
+        "withdrawal_mean_error_gwh": 131.0,
+        "anchor_window": [
+          "2026-10-18",
+          "2026-10-31"
+        ]
+      },
+      "oracle_levels": {
+        "start": "2026-11-01",
+        "end": "2026-12-06",
+        "n_days": 36,
+        "used_for_uplift_fit": true,
+        "demand_fit": "refitted on data before the start",
+        "start_fill_pct": 61.0,
+        "rmse_fill_pp": 0.47,
+        "rmse_twh": 1.16,
+        "end_error_pp": 0.02,
+        "end_error_twh": 0.05,
+        "actual_end_fill_pct": 47.43,
+        "sim_end_fill_pct": 47.59,
+        "sim_unmet_twh": 0.0,
+        "demand_bias_gwh": -12.9,
+        "balance_offset_gwh": -12.9,
+        "uplift_gwh": 0.0,
+        "demand_mean_error_gwh": -0.0,
+        "withdrawal_mean_error_gwh": -2.0,
+        "anchor_window": [
+          "2026-11-01",
+          "2026-12-06"
+        ]
+      }
+    },
+    "mean_end_error_pp": {
+      "pessimistisch_anchored": -3.84,
+      "zentral_anchored": -0.08,
+      "oracle_levels": -0.0
+    },
+    "mean_end_error_pp_all_windows": {
+      "pessimistisch_anchored": 6.39,
+      "zentral_anchored": 11.15,
+      "oracle_levels": 0.24
+    },
+    "calibration_windows": [
+      "bt_2025_26",
+      "bt_2026_27"
+    ],
+    "windows": [
+      "bt_2023_24",
+      "bt_2024_25",
+      "bt_2025_26",
+      "bt_2026_27"
+    ],
+    "central_uplift_gwh": 120.0,
+    "uplift_fits_unrounded_gwh": {
+      "calibration_windows_mean_zero": 122.5,
+      "bt_2025_26_only": 83.6,
+      "bt_2026_27_only": 251.0
+    }
+  },
+  "climate_trend": {
+    "n_winters": 76,
+    "first_winter": 1950,
+    "last_winter": 2025,
+    "slope_c_per_year": 0.0375,
+    "slope_se": 0.008,
+    "used": "ols",
+    "note": "OLS slope of the Dec-Mar mean temperature on winter start year",
+    "slope_used_c_per_year": 0.0375,
+    "slope_used_c_per_decade": 0.375,
+    "ols_c_per_decade": 0.375,
+    "ols_se_c_per_decade": 0.08
+  },
+  "fan_watch_thresholds_zentral": {
+    "full_detrended": {
+      "2026-12-22": {
+        "p5": 41.19,
+        "p25": 41.19,
+        "p50": 41.19,
+        "p75": 41.19,
+        "p95": 41.19
+      },
+      "2027-01-01": {
+        "p5": 35.39,
+        "p25": 37.75,
+        "p50": 39.74,
+        "p75": 40.96,
+        "p95": 42.75
+      },
+      "2027-01-15": {
+        "p5": 25.24,
+        "p25": 30.74,
+        "p50": 33.91,
+        "p75": 37.58,
+        "p95": 40.8
+      },
+      "2027-02-01": {
+        "p5": 14.59,
+        "p25": 23.25,
+        "p50": 28.48,
+        "p75": 31.62,
+        "p95": 36.61
+      },
+      "2027-03-01": {
+        "p5": 4.68,
+        "p25": 13.49,
+        "p50": 19.32,
+        "p75": 25.14,
+        "p95": 32.5
+      },
+      "2027-04-01": {
+        "p5": 3.82,
+        "p25": 11.24,
+        "p50": 18.96,
+        "p75": 25.88,
+        "p95": 35.15
+      }
+    },
+    "since_1991_detrended": {
+      "2026-12-22": {
+        "p5": 41.19,
+        "p25": 41.19,
+        "p50": 41.19,
+        "p75": 41.19,
+        "p95": 41.19
+      },
+      "2027-01-01": {
+        "p5": 35.69,
+        "p25": 37.92,
+        "p50": 39.74,
+        "p75": 40.63,
+        "p95": 42.49
+      },
+      "2027-01-15": {
+        "p5": 26.8,
+        "p25": 31.07,
+        "p50": 34.77,
+        "p75": 37.65,
+        "p95": 40.81
+      },
+      "2027-02-01": {
+        "p5": 15.2,
+        "p25": 24.66,
+        "p50": 28.48,
+        "p75": 30.9,
+        "p95": 34.44
+      },
+      "2027-03-01": {
+        "p5": 5.14,
+        "p25": 13.43,
+        "p50": 17.77,
+        "p75": 26.35,
+        "p95": 31.29
+      },
+      "2027-04-01": {
+        "p5": 4.7,
+        "p25": 12.49,
+        "p50": 17.6,
+        "p75": 25.9,
+        "p95": 33.78
+      }
+    },
+    "recent_raw": {
+      "2026-12-22": {
+        "p5": 41.19,
+        "p25": 41.19,
+        "p50": 41.19,
+        "p75": 41.19,
+        "p95": 41.19
+      },
+      "2027-01-01": {
+        "p5": 36.2,
+        "p25": 39.16,
+        "p50": 40.13,
+        "p75": 41.49,
+        "p95": 42.65
+      },
+      "2027-01-15": {
+        "p5": 29.24,
+        "p25": 32.09,
+        "p50": 35.21,
+        "p75": 36.81,
+        "p95": 40.02
+      },
+      "2027-02-01": {
+        "p5": 19.12,
+        "p25": 25.37,
+        "p50": 27.87,
+        "p75": 29.88,
+        "p95": 33.45
+      },
+      "2027-03-01": {
+        "p5": 9.58,
+        "p25": 11.41,
+        "p50": 15.62,
+        "p75": 25.3,
+        "p95": 29.6
+      },
+      "2027-04-01": {
+        "p5": 6.41,
+        "p25": 12.13,
+        "p50": 15.83,
+        "p75": 25.31,
+        "p95": 29.73
+      }
+    },
+    "full_raw": {
+      "2026-12-22": {
+        "p5": 41.19,
+        "p25": 41.19,
+        "p50": 41.19,
+        "p75": 41.19,
+        "p95": 41.19
+      },
+      "2027-01-01": {
+        "p5": 34.17,
+        "p25": 36.75,
+        "p50": 38.66,
+        "p75": 39.92,
+        "p95": 42.01
+      },
+      "2027-01-15": {
+        "p5": 23.15,
+        "p25": 27.77,
+        "p50": 31.05,
+        "p75": 35.56,
+        "p95": 38.98
+      },
+      "2027-02-01": {
+        "p5": 11.19,
+        "p25": 19.4,
+        "p50": 23.34,
+        "p75": 28.55,
+        "p95": 33.02
+      },
+      "2027-03-01": {
+        "p5": 3.19,
+        "p25": 6.49,
+        "p50": 10.94,
+        "p75": 17.88,
+        "p95": 27.43
+      },
+      "2027-04-01": {
+        "p5": 2.3,
+        "p25": 3.72,
+        "p50": 8.69,
+        "p75": 16.32,
+        "p95": 28.1
+      }
+    }
+  },
+  "replay_shares": {
+    "full_detrended": {
+      "winters": "1950/51..2025/26",
+      "n": 76,
+      "by_supply_case": {
+        "pessimistisch": {
+          "share_any_unmet": 0.368,
+          "share_min_fill_below_10pct": 0.474,
+          "share_unmet_over_5_twh": 0.211,
+          "median_unmet_twh": 0.0,
+          "p90_unmet_twh": 24.06,
+          "median_fill_1apr_pct": 13.4,
+          "p10_fill_1apr_pct": 3.2,
+          "p90_fill_1apr_pct": 27.7
+        },
+        "zentral": {
+          "share_any_unmet": 0.224,
+          "share_min_fill_below_10pct": 0.316,
+          "share_unmet_over_5_twh": 0.145,
+          "median_unmet_twh": 0.0,
+          "p90_unmet_twh": 10.41,
+          "median_fill_1apr_pct": 19.0,
+          "p10_fill_1apr_pct": 5.1,
+          "p90_fill_1apr_pct": 33.3
+        },
+        "optimistisch": {
+          "share_any_unmet": 0.105,
+          "share_min_fill_below_10pct": 0.118,
+          "share_unmet_over_5_twh": 0.053,
+          "median_unmet_twh": 0.0,
+          "p90_unmet_twh": 0.1,
+          "median_fill_1apr_pct": 30.0,
+          "p10_fill_1apr_pct": 11.8,
+          "p90_fill_1apr_pct": 44.4
+        },
+        "lng_squeeze": {
+          "share_any_unmet": 0.408,
+          "share_min_fill_below_10pct": 0.5,
+          "share_unmet_over_5_twh": 0.25,
+          "median_unmet_twh": 0.0,
+          "p90_unmet_twh": 27.63,
+          "median_fill_1apr_pct": 12.2,
+          "p10_fill_1apr_pct": 3.0,
+          "p90_fill_1apr_pct": 26.5
+        },
+        "norway_outage": {
+          "share_any_unmet": 0.355,
+          "share_min_fill_below_10pct": 0.421,
+          "share_unmet_over_5_twh": 0.184,
+          "median_unmet_twh": 0.0,
+          "p90_unmet_twh": 19.77,
+          "median_fill_1apr_pct": 14.8,
+          "p10_fill_1apr_pct": 3.7,
+          "p90_fill_1apr_pct": 29.1
+        },
+        "demand_response": {
+          "share_any_unmet": 0.105,
+          "share_min_fill_below_10pct": 0.145,
+          "share_unmet_over_5_twh": 0.066,
+          "median_unmet_twh": 0.0,
+          "p90_unmet_twh": 0.5,
+          "median_fill_1apr_pct": 25.8,
+          "p10_fill_1apr_pct": 8.9,
+          "p90_fill_1apr_pct": 39.4
+        }
+      }
+    },
+    "since_1991_detrended": {
+      "winters": "1991/92..2025/26",
+      "n": 35,
+      "by_supply_case": {
+        "pessimistisch": {
+          "share_any_unmet": 0.371,
+          "share_min_fill_below_10pct": 0.514,
+          "share_unmet_over_5_twh": 0.143,
+          "median_unmet_twh": 0.0,
+          "p90_unmet_twh": 18.66,
+          "median_fill_1apr_pct": 12.2,
+          "p10_fill_1apr_pct": 4.9,
+          "p90_fill_1apr_pct": 25.5
+        },
+        "zentral": {
+          "share_any_unmet": 0.2,
+          "share_min_fill_below_10pct": 0.314,
+          "share_unmet_over_5_twh": 0.114,
+          "median_unmet_twh": 0.0,
+          "p90_unmet_twh": 7.24,
+          "median_fill_1apr_pct": 17.6,
+          "p10_fill_1apr_pct": 6.1,
+          "p90_fill_1apr_pct": 31.2
+        },
+        "optimistisch": {
+          "share_any_unmet": 0.086,
+          "share_min_fill_below_10pct": 0.086,
+          "share_unmet_over_5_twh": 0.029,
+          "median_unmet_twh": 0.0,
+          "p90_unmet_twh": 0.0,
+          "median_fill_1apr_pct": 28.6,
+          "p10_fill_1apr_pct": 13.6,
+          "p90_fill_1apr_pct": 42.2
+        },
+        "lng_squeeze": {
+          "share_any_unmet": 0.4,
+          "share_min_fill_below_10pct": 0.543,
+          "share_unmet_over_5_twh": 0.2,
+          "median_unmet_twh": 0.0,
+          "p90_unmet_twh": 21.68,
+          "median_fill_1apr_pct": 11.0,
+          "p10_fill_1apr_pct": 4.5,
+          "p90_fill_1apr_pct": 24.3
+        },
+        "norway_outage": {
+          "share_any_unmet": 0.371,
+          "share_min_fill_below_10pct": 0.457,
+          "share_unmet_over_5_twh": 0.143,
+          "median_unmet_twh": 0.0,
+          "p90_unmet_twh": 15.21,
+          "median_fill_1apr_pct": 13.6,
+          "p10_fill_1apr_pct": 5.4,
+          "p90_fill_1apr_pct": 26.9
+        },
+        "demand_response": {
+          "share_any_unmet": 0.086,
+          "share_min_fill_below_10pct": 0.114,
+          "share_unmet_over_5_twh": 0.057,
+          "median_unmet_twh": 0.0,
+          "p90_unmet_twh": 0.0,
+          "median_fill_1apr_pct": 24.6,
+          "p10_fill_1apr_pct": 10.8,
+          "p90_fill_1apr_pct": 37.4
+        }
+      }
+    },
+    "recent_raw": {
+      "winters": "2010/11..2025/26",
+      "n": 16,
+      "by_supply_case": {
+        "pessimistisch": {
+          "share_any_unmet": 0.438,
+          "share_min_fill_below_10pct": 0.562,
+          "share_unmet_over_5_twh": 0.188,
+          "median_unmet_twh": 0.0,
+          "p90_unmet_twh": 7.51,
+          "median_fill_1apr_pct": 10.2,
+          "p10_fill_1apr_pct": 4.7,
+          "p90_fill_1apr_pct": 22.5
+        },
+        "zentral": {
+          "share_any_unmet": 0.312,
+          "share_min_fill_below_10pct": 0.375,
+          "share_unmet_over_5_twh": 0.062,
+          "median_unmet_twh": 0.0,
+          "p90_unmet_twh": 0.93,
+          "median_fill_1apr_pct": 15.8,
+          "p10_fill_1apr_pct": 7.6,
+          "p90_fill_1apr_pct": 28.1
+        },
+        "optimistisch": {
+          "share_any_unmet": 0.0,
+          "share_min_fill_below_10pct": 0.062,
+          "share_unmet_over_5_twh": 0.0,
+          "median_unmet_twh": 0.0,
+          "p90_unmet_twh": 0.0,
+          "median_fill_1apr_pct": 26.9,
+          "p10_fill_1apr_pct": 18.3,
+          "p90_fill_1apr_pct": 39.2
+        },
+        "lng_squeeze": {
+          "share_any_unmet": 0.438,
+          "share_min_fill_below_10pct": 0.625,
+          "share_unmet_over_5_twh": 0.188,
+          "median_unmet_twh": 0.01,
+          "p90_unmet_twh": 9.35,
+          "median_fill_1apr_pct": 9.1,
+          "p10_fill_1apr_pct": 4.2,
+          "p90_fill_1apr_pct": 21.3
+        },
+        "norway_outage": {
+          "share_any_unmet": 0.438,
+          "share_min_fill_below_10pct": 0.562,
+          "share_unmet_over_5_twh": 0.188,
+          "median_unmet_twh": 0.0,
+          "p90_unmet_twh": 6.0,
+          "median_fill_1apr_pct": 11.6,
+          "p10_fill_1apr_pct": 5.5,
+          "p90_fill_1apr_pct": 23.9
+        },
+        "demand_response": {
+          "share_any_unmet": 0.062,
+          "share_min_fill_below_10pct": 0.062,
+          "share_unmet_over_5_twh": 0.0,
+          "median_unmet_twh": 0.0,
+          "p90_unmet_twh": 0.0,
+          "median_fill_1apr_pct": 22.8,
+          "p10_fill_1apr_pct": 14.6,
+          "p90_fill_1apr_pct": 34.5
+        }
+      }
+    },
+    "full_raw": {
+      "winters": "1950/51..2025/26",
+      "n": 76,
+      "by_supply_case": {
+        "pessimistisch": {
+          "share_any_unmet": 0.645,
+          "share_min_fill_below_10pct": 0.763,
+          "share_unmet_over_5_twh": 0.526,
+          "median_unmet_twh": 6.93,
+          "p90_unmet_twh": 51.5,
+          "median_fill_1apr_pct": 5.8,
+          "p10_fill_1apr_pct": 2.5,
+          "p90_fill_1apr_pct": 19.2
+        },
+        "zentral": {
+          "share_any_unmet": 0.553,
+          "share_min_fill_below_10pct": 0.618,
+          "share_unmet_over_5_twh": 0.329,
+          "median_unmet_twh": 0.68,
+          "p90_unmet_twh": 37.17,
+          "median_fill_1apr_pct": 8.7,
+          "p10_fill_1apr_pct": 2.8,
+          "p90_fill_1apr_pct": 24.8
+        },
+        "optimistisch": {
+          "share_any_unmet": 0.237,
+          "share_min_fill_below_10pct": 0.289,
+          "share_unmet_over_5_twh": 0.171,
+          "median_unmet_twh": 0.0,
+          "p90_unmet_twh": 12.16,
+          "median_fill_1apr_pct": 19.1,
+          "p10_fill_1apr_pct": 4.2,
+          "p90_fill_1apr_pct": 35.9
+        },
+        "lng_squeeze": {
+          "share_any_unmet": 0.658,
+          "share_min_fill_below_10pct": 0.789,
+          "share_unmet_over_5_twh": 0.566,
+          "median_unmet_twh": 9.25,
+          "p90_unmet_twh": 55.04,
+          "median_fill_1apr_pct": 5.3,
+          "p10_fill_1apr_pct": 2.4,
+          "p90_fill_1apr_pct": 18.0
+        },
+        "norway_outage": {
+          "share_any_unmet": 0.658,
+          "share_min_fill_below_10pct": 0.711,
+          "share_unmet_over_5_twh": 0.513,
+          "median_unmet_twh": 5.21,
+          "p90_unmet_twh": 47.55,
+          "median_fill_1apr_pct": 6.6,
+          "p10_fill_1apr_pct": 2.6,
+          "p90_fill_1apr_pct": 20.6
+        },
+        "demand_response": {
+          "share_any_unmet": 0.263,
+          "share_min_fill_below_10pct": 0.382,
+          "share_unmet_over_5_twh": 0.197,
+          "median_unmet_twh": 0.0,
+          "p90_unmet_twh": 17.58,
+          "median_fill_1apr_pct": 15.5,
+          "p10_fill_1apr_pct": 3.6,
+          "p90_fill_1apr_pct": 31.4
+        }
+      }
+    }
+  },
+  "headline": {
+    "pessimistisch": {
+      "full_detrended": {
+        "n_winters": 76,
+        "k_any_unmet": 28,
+        "k_min_fill_below_10pct": 36,
+        "share_any_unmet": 0.368,
+        "share_min_fill_below_10pct": 0.474,
+        "fill_1feb_pct": {
+          "median": 25.7,
+          "p10": 14.4,
+          "p90": 31.0
+        },
+        "fill_1apr_pct": {
+          "median": 13.4,
+          "p10": 3.2,
+          "p90": 27.7
+        },
+        "median_unmet_twh_given_unmet": 5.8
+      },
+      "since_1991_detrended": {
+        "n_winters": 35,
+        "k_any_unmet": 13,
+        "k_min_fill_below_10pct": 18,
+        "share_any_unmet": 0.371,
+        "share_min_fill_below_10pct": 0.514,
+        "fill_1feb_pct": {
+          "median": 25.7,
+          "p10": 14.2,
+          "p90": 30.7
+        },
+        "fill_1apr_pct": {
+          "median": 12.2,
+          "p10": 4.9,
+          "p90": 25.5
+        },
+        "median_unmet_twh_given_unmet": 3.61
+      },
+      "recent_raw": {
+        "n_winters": 16,
+        "k_any_unmet": 7,
+        "k_min_fill_below_10pct": 9,
+        "share_any_unmet": 0.438,
+        "share_min_fill_below_10pct": 0.562,
+        "fill_1feb_pct": {
+          "median": 25.1,
+          "p10": 17.6,
+          "p90": 29.7
+        },
+        "fill_1apr_pct": {
+          "median": 10.2,
+          "p10": 4.7,
+          "p90": 22.5
+        },
+        "median_unmet_twh_given_unmet": 3.22
+      },
+      "full_raw": {
+        "n_winters": 76,
+        "k_any_unmet": 49,
+        "k_min_fill_below_10pct": 58,
+        "share_any_unmet": 0.645,
+        "share_min_fill_below_10pct": 0.763,
+        "fill_1feb_pct": {
+          "median": 20.6,
+          "p10": 11.6,
+          "p90": 28.4
+        },
+        "fill_1apr_pct": {
+          "median": 5.8,
+          "p10": 2.5,
+          "p90": 19.2
+        },
+        "median_unmet_twh_given_unmet": 17.64
+      }
+    },
+    "zentral": {
+      "full_detrended": {
+        "n_winters": 76,
+        "k_any_unmet": 17,
+        "k_min_fill_below_10pct": 24,
+        "share_any_unmet": 0.224,
+        "share_min_fill_below_10pct": 0.316,
+        "fill_1feb_pct": {
+          "median": 28.5,
+          "p10": 17.2,
+          "p90": 33.7
+        },
+        "fill_1apr_pct": {
+          "median": 19.0,
+          "p10": 5.1,
+          "p90": 33.3
+        },
+        "median_unmet_twh_given_unmet": 9.18
+      },
+      "since_1991_detrended": {
+        "n_winters": 35,
+        "k_any_unmet": 7,
+        "k_min_fill_below_10pct": 11,
+        "share_any_unmet": 0.2,
+        "share_min_fill_below_10pct": 0.314,
+        "fill_1feb_pct": {
+          "median": 28.5,
+          "p10": 16.9,
+          "p90": 33.5
+        },
+        "fill_1apr_pct": {
+          "median": 17.6,
+          "p10": 6.1,
+          "p90": 31.2
+        },
+        "median_unmet_twh_given_unmet": 11.64
+      },
+      "recent_raw": {
+        "n_winters": 16,
+        "k_any_unmet": 5,
+        "k_min_fill_below_10pct": 6,
+        "share_any_unmet": 0.312,
+        "share_min_fill_below_10pct": 0.375,
+        "fill_1feb_pct": {
+          "median": 27.9,
+          "p10": 20.3,
+          "p90": 32.5
+        },
+        "fill_1apr_pct": {
+          "median": 15.8,
+          "p10": 7.6,
+          "p90": 28.1
+        },
+        "median_unmet_twh_given_unmet": 0.92
+      },
+      "full_raw": {
+        "n_winters": 76,
+        "k_any_unmet": 42,
+        "k_min_fill_below_10pct": 47,
+        "share_any_unmet": 0.553,
+        "share_min_fill_below_10pct": 0.618,
+        "fill_1feb_pct": {
+          "median": 23.3,
+          "p10": 13.9,
+          "p90": 31.2
+        },
+        "fill_1apr_pct": {
+          "median": 8.7,
+          "p10": 2.8,
+          "p90": 24.8
+        },
+        "median_unmet_twh_given_unmet": 9.11
+      }
+    },
+    "optimistisch": {
+      "full_detrended": {
+        "n_winters": 76,
+        "k_any_unmet": 8,
+        "k_min_fill_below_10pct": 9,
+        "share_any_unmet": 0.105,
+        "share_min_fill_below_10pct": 0.118,
+        "fill_1feb_pct": {
+          "median": 32.4,
+          "p10": 21.1,
+          "p90": 37.6
+        },
+        "fill_1apr_pct": {
+          "median": 30.0,
+          "p10": 11.8,
+          "p90": 44.4
+        },
+        "median_unmet_twh_given_unmet": 4.74
+      },
+      "since_1991_detrended": {
+        "n_winters": 35,
+        "k_any_unmet": 3,
+        "k_min_fill_below_10pct": 3,
+        "share_any_unmet": 0.086,
+        "share_min_fill_below_10pct": 0.086,
+        "fill_1feb_pct": {
+          "median": 32.4,
+          "p10": 20.8,
+          "p90": 37.4
+        },
+        "fill_1apr_pct": {
+          "median": 28.6,
+          "p10": 13.6,
+          "p90": 42.2
+        },
+        "median_unmet_twh_given_unmet": 2.81
+      },
+      "recent_raw": {
+        "n_winters": 16,
+        "k_any_unmet": 0,
+        "k_min_fill_below_10pct": 1,
+        "share_any_unmet": 0.0,
+        "share_min_fill_below_10pct": 0.062,
+        "fill_1feb_pct": {
+          "median": 31.8,
+          "p10": 24.2,
+          "p90": 36.4
+        },
+        "fill_1apr_pct": {
+          "median": 26.9,
+          "p10": 18.3,
+          "p90": 39.2
+        },
+        "median_unmet_twh_given_unmet": null
+      },
+      "full_raw": {
+        "n_winters": 76,
+        "k_any_unmet": 18,
+        "k_min_fill_below_10pct": 22,
+        "share_any_unmet": 0.237,
+        "share_min_fill_below_10pct": 0.289,
+        "fill_1feb_pct": {
+          "median": 27.2,
+          "p10": 17.7,
+          "p90": 35.0
+        },
+        "fill_1apr_pct": {
+          "median": 19.1,
+          "p10": 4.2,
+          "p90": 35.9
+        },
+        "median_unmet_twh_given_unmet": 11.45
+      }
+    },
+    "lng_squeeze": {
+      "full_detrended": {
+        "n_winters": 76,
+        "k_any_unmet": 31,
+        "k_min_fill_below_10pct": 38,
+        "share_any_unmet": 0.408,
+        "share_min_fill_below_10pct": 0.5,
+        "fill_1feb_pct": {
+          "median": 26.1,
+          "p10": 14.8,
+          "p90": 31.3
+        },
+        "fill_1apr_pct": {
+          "median": 12.2,
+          "p10": 3.0,
+          "p90": 26.5
+        },
+        "median_unmet_twh_given_unmet": 7.19
+      },
+      "since_1991_detrended": {
+        "n_winters": 35,
+        "k_any_unmet": 14,
+        "k_min_fill_below_10pct": 19,
+        "share_any_unmet": 0.4,
+        "share_min_fill_below_10pct": 0.543,
+        "fill_1feb_pct": {
+          "median": 26.1,
+          "p10": 14.5,
+          "p90": 31.1
+        },
+        "fill_1apr_pct": {
+          "median": 11.0,
+          "p10": 4.5,
+          "p90": 24.3
+        },
+        "median_unmet_twh_given_unmet": 4.58
+      },
+      "recent_raw": {
+        "n_winters": 16,
+        "k_any_unmet": 7,
+        "k_min_fill_below_10pct": 10,
+        "share_any_unmet": 0.438,
+        "share_min_fill_below_10pct": 0.625,
+        "fill_1feb_pct": {
+          "median": 25.5,
+          "p10": 17.9,
+          "p90": 30.1
+        },
+        "fill_1apr_pct": {
+          "median": 9.1,
+          "p10": 4.2,
+          "p90": 21.3
+        },
+        "median_unmet_twh_given_unmet": 4.11
+      },
+      "full_raw": {
+        "n_winters": 76,
+        "k_any_unmet": 50,
+        "k_min_fill_below_10pct": 60,
+        "share_any_unmet": 0.658,
+        "share_min_fill_below_10pct": 0.789,
+        "fill_1feb_pct": {
+          "median": 20.9,
+          "p10": 11.9,
+          "p90": 28.7
+        },
+        "fill_1apr_pct": {
+          "median": 5.3,
+          "p10": 2.4,
+          "p90": 18.0
+        },
+        "median_unmet_twh_given_unmet": 20.2
+      }
+    },
+    "norway_outage": {
+      "full_detrended": {
+        "n_winters": 76,
+        "k_any_unmet": 27,
+        "k_min_fill_below_10pct": 32,
+        "share_any_unmet": 0.355,
+        "share_min_fill_below_10pct": 0.421,
+        "fill_1feb_pct": {
+          "median": 24.8,
+          "p10": 13.6,
+          "p90": 30.1
+        },
+        "fill_1apr_pct": {
+          "median": 14.8,
+          "p10": 3.7,
+          "p90": 29.1
+        },
+        "median_unmet_twh_given_unmet": 5.6
+      },
+      "since_1991_detrended": {
+        "n_winters": 35,
+        "k_any_unmet": 13,
+        "k_min_fill_below_10pct": 16,
+        "share_any_unmet": 0.371,
+        "share_min_fill_below_10pct": 0.457,
+        "fill_1feb_pct": {
+          "median": 24.8,
+          "p10": 13.5,
+          "p90": 29.9
+        },
+        "fill_1apr_pct": {
+          "median": 13.6,
+          "p10": 5.4,
+          "p90": 26.9
+        },
+        "median_unmet_twh_given_unmet": 2.48
+      },
+      "recent_raw": {
+        "n_winters": 16,
+        "k_any_unmet": 7,
+        "k_min_fill_below_10pct": 9,
+        "share_any_unmet": 0.438,
+        "share_min_fill_below_10pct": 0.562,
+        "fill_1feb_pct": {
+          "median": 24.2,
+          "p10": 16.7,
+          "p90": 28.9
+        },
+        "fill_1apr_pct": {
+          "median": 11.6,
+          "p10": 5.5,
+          "p90": 23.9
+        },
+        "median_unmet_twh_given_unmet": 4.11
+      },
+      "full_raw": {
+        "n_winters": 76,
+        "k_any_unmet": 50,
+        "k_min_fill_below_10pct": 54,
+        "share_any_unmet": 0.658,
+        "share_min_fill_below_10pct": 0.711,
+        "fill_1feb_pct": {
+          "median": 19.7,
+          "p10": 11.2,
+          "p90": 27.5
+        },
+        "fill_1apr_pct": {
+          "median": 6.6,
+          "p10": 2.6,
+          "p90": 20.6
+        },
+        "median_unmet_twh_given_unmet": 14.13
+      }
+    },
+    "demand_response": {
+      "full_detrended": {
+        "n_winters": 76,
+        "k_any_unmet": 8,
+        "k_min_fill_below_10pct": 11,
+        "share_any_unmet": 0.105,
+        "share_min_fill_below_10pct": 0.145,
+        "fill_1feb_pct": {
+          "median": 31.1,
+          "p10": 20.3,
+          "p90": 36.1
+        },
+        "fill_1apr_pct": {
+          "median": 25.8,
+          "p10": 8.9,
+          "p90": 39.4
+        },
+        "median_unmet_twh_given_unmet": 8.62
+      },
+      "since_1991_detrended": {
+        "n_winters": 35,
+        "k_any_unmet": 3,
+        "k_min_fill_below_10pct": 4,
+        "share_any_unmet": 0.086,
+        "share_min_fill_below_10pct": 0.114,
+        "fill_1feb_pct": {
+          "median": 31.1,
+          "p10": 20.0,
+          "p90": 35.9
+        },
+        "fill_1apr_pct": {
+          "median": 24.6,
+          "p10": 10.8,
+          "p90": 37.4
+        },
+        "median_unmet_twh_given_unmet": 6.99
+      },
+      "recent_raw": {
+        "n_winters": 16,
+        "k_any_unmet": 1,
+        "k_min_fill_below_10pct": 1,
+        "share_any_unmet": 0.062,
+        "share_min_fill_below_10pct": 0.062,
+        "fill_1feb_pct": {
+          "median": 30.5,
+          "p10": 23.2,
+          "p90": 34.9
+        },
+        "fill_1apr_pct": {
+          "median": 22.8,
+          "p10": 14.6,
+          "p90": 34.5
+        },
+        "median_unmet_twh_given_unmet": 2.72
+      },
+      "full_raw": {
+        "n_winters": 76,
+        "k_any_unmet": 20,
+        "k_min_fill_below_10pct": 29,
+        "share_any_unmet": 0.263,
+        "share_min_fill_below_10pct": 0.382,
+        "fill_1feb_pct": {
+          "median": 26.2,
+          "p10": 17.1,
+          "p90": 33.7
+        },
+        "fill_1apr_pct": {
+          "median": 15.5,
+          "p10": 3.6,
+          "p90": 31.4
+        },
+        "median_unmet_twh_given_unmet": 15.8
+      }
+    }
+  },
+  "counts": {
+    "pessimistisch": {
+      "full_detrended": {
+        "n_winters": 76,
+        "n_unmet_any": 28,
+        "n_unmet_1twh": 23,
+        "n_unmet_5twh": 16,
+        "n_min_fill_below_10": 36
+      },
+      "since_1991_detrended": {
+        "n_winters": 35,
+        "n_unmet_any": 13,
+        "n_unmet_1twh": 10,
+        "n_unmet_5twh": 5,
+        "n_min_fill_below_10": 18
+      },
+      "recent_raw": {
+        "n_winters": 16,
+        "n_unmet_any": 7,
+        "n_unmet_1twh": 6,
+        "n_unmet_5twh": 3,
+        "n_min_fill_below_10": 9
+      },
+      "full_raw": {
+        "n_winters": 76,
+        "n_unmet_any": 49,
+        "n_unmet_1twh": 47,
+        "n_unmet_5twh": 40,
+        "n_min_fill_below_10": 58
+      }
+    },
+    "zentral": {
+      "full_detrended": {
+        "n_winters": 76,
+        "n_unmet_any": 17,
+        "n_unmet_1twh": 12,
+        "n_unmet_5twh": 11,
+        "n_min_fill_below_10": 24
+      },
+      "since_1991_detrended": {
+        "n_winters": 35,
+        "n_unmet_any": 7,
+        "n_unmet_1twh": 4,
+        "n_unmet_5twh": 4,
+        "n_min_fill_below_10": 11
+      },
+      "recent_raw": {
+        "n_winters": 16,
+        "n_unmet_any": 5,
+        "n_unmet_1twh": 1,
+        "n_unmet_5twh": 1,
+        "n_min_fill_below_10": 6
+      },
+      "full_raw": {
+        "n_winters": 76,
+        "n_unmet_any": 42,
+        "n_unmet_1twh": 35,
+        "n_unmet_5twh": 25,
+        "n_min_fill_below_10": 47
+      }
+    },
+    "optimistisch": {
+      "full_detrended": {
+        "n_winters": 76,
+        "n_unmet_any": 8,
+        "n_unmet_1twh": 7,
+        "n_unmet_5twh": 4,
+        "n_min_fill_below_10": 9
+      },
+      "since_1991_detrended": {
+        "n_winters": 35,
+        "n_unmet_any": 3,
+        "n_unmet_1twh": 3,
+        "n_unmet_5twh": 1,
+        "n_min_fill_below_10": 3
+      },
+      "recent_raw": {
+        "n_winters": 16,
+        "n_unmet_any": 0,
+        "n_unmet_1twh": 0,
+        "n_unmet_5twh": 0,
+        "n_min_fill_below_10": 1
+      },
+      "full_raw": {
+        "n_winters": 76,
+        "n_unmet_any": 18,
+        "n_unmet_1twh": 16,
+        "n_unmet_5twh": 13,
+        "n_min_fill_below_10": 22
+      }
+    },
+    "lng_squeeze": {
+      "full_detrended": {
+        "n_winters": 76,
+        "n_unmet_any": 31,
+        "n_unmet_1twh": 27,
+        "n_unmet_5twh": 19,
+        "n_min_fill_below_10": 38
+      },
+      "since_1991_detrended": {
+        "n_winters": 35,
+        "n_unmet_any": 14,
+        "n_unmet_1twh": 13,
+        "n_unmet_5twh": 7,
+        "n_min_fill_below_10": 19
+      },
+      "recent_raw": {
+        "n_winters": 16,
+        "n_unmet_any": 7,
+        "n_unmet_1twh": 6,
+        "n_unmet_5twh": 3,
+        "n_min_fill_below_10": 10
+      },
+      "full_raw": {
+        "n_winters": 76,
+        "n_unmet_any": 50,
+        "n_unmet_1twh": 48,
+        "n_unmet_5twh": 43,
+        "n_min_fill_below_10": 60
+      }
+    },
+    "norway_outage": {
+      "full_detrended": {
+        "n_winters": 76,
+        "n_unmet_any": 27,
+        "n_unmet_1twh": 26,
+        "n_unmet_5twh": 14,
+        "n_min_fill_below_10": 32
+      },
+      "since_1991_detrended": {
+        "n_winters": 35,
+        "n_unmet_any": 13,
+        "n_unmet_1twh": 13,
+        "n_unmet_5twh": 5,
+        "n_min_fill_below_10": 16
+      },
+      "recent_raw": {
+        "n_winters": 16,
+        "n_unmet_any": 7,
+        "n_unmet_1twh": 6,
+        "n_unmet_5twh": 3,
+        "n_min_fill_below_10": 9
+      },
+      "full_raw": {
+        "n_winters": 76,
+        "n_unmet_any": 50,
+        "n_unmet_1twh": 46,
+        "n_unmet_5twh": 39,
+        "n_min_fill_below_10": 54
+      }
+    },
+    "demand_response": {
+      "full_detrended": {
+        "n_winters": 76,
+        "n_unmet_any": 8,
+        "n_unmet_1twh": 8,
+        "n_unmet_5twh": 5,
+        "n_min_fill_below_10": 11
+      },
+      "since_1991_detrended": {
+        "n_winters": 35,
+        "n_unmet_any": 3,
+        "n_unmet_1twh": 3,
+        "n_unmet_5twh": 2,
+        "n_min_fill_below_10": 4
+      },
+      "recent_raw": {
+        "n_winters": 16,
+        "n_unmet_any": 1,
+        "n_unmet_1twh": 1,
+        "n_unmet_5twh": 0,
+        "n_min_fill_below_10": 1
+      },
+      "full_raw": {
+        "n_winters": 76,
+        "n_unmet_any": 20,
+        "n_unmet_1twh": 19,
+        "n_unmet_5twh": 15,
+        "n_min_fill_below_10": 29
+      }
+    }
+  },
+  "headline_note": "supply levels pessimistisch / zentral / optimistisch; lng_squeeze, norway_outage, demand_response are stresses on top of zentral. 'any unmet' = more than 0.05 TWh. Sets: full_detrended (all winters, trend-adjusted; headline), since_1991_detrended, recent_raw (raw temperatures), full_raw. Fan chart (gas_fan.csv) headline = set full_detrended, supply_case zentral.",
+  "withdrawal_curve_sensitivity_replay_zentral": {
+    "default": {
+      "full_detrended": {
+        "n_winters": 76,
+        "n_unmet_any": 17,
+        "n_unmet_5twh": 11,
+        "n_min_fill_below_10": 24,
+        "median_unmet_twh": 0.0
+      },
+      "since_1991_detrended": {
+        "n_winters": 35,
+        "n_unmet_any": 7,
+        "n_unmet_5twh": 4,
+        "n_min_fill_below_10": 11,
+        "median_unmet_twh": 0.0
+      },
+      "recent_raw": {
+        "n_winters": 16,
+        "n_unmet_any": 5,
+        "n_unmet_5twh": 1,
+        "n_min_fill_below_10": 6,
+        "median_unmet_twh": 0.0
+      },
+      "full_raw": {
+        "n_winters": 76,
+        "n_unmet_any": 42,
+        "n_unmet_5twh": 25,
+        "n_min_fill_below_10": 47,
+        "median_unmet_twh": 0.68
+      }
+    },
+    "cautious": {
+      "full_detrended": {
+        "n_winters": 76,
+        "n_unmet_any": 29,
+        "n_unmet_5twh": 13,
+        "n_min_fill_below_10": 21,
+        "median_unmet_twh": 0.0
+      },
+      "since_1991_detrended": {
+        "n_winters": 35,
+        "n_unmet_any": 15,
+        "n_unmet_5twh": 5,
+        "n_min_fill_below_10": 9,
+        "median_unmet_twh": 0.0
+      },
+      "recent_raw": {
+        "n_winters": 16,
+        "n_unmet_any": 8,
+        "n_unmet_5twh": 3,
+        "n_min_fill_below_10": 4,
+        "median_unmet_twh": 0.22
+      },
+      "full_raw": {
+        "n_winters": 76,
+        "n_unmet_any": 53,
+        "n_unmet_5twh": 37,
+        "n_min_fill_below_10": 45,
+        "median_unmet_twh": 4.59
+      }
+    },
+    "bottom_up": {
+      "full_detrended": {
+        "n_winters": 76,
+        "n_unmet_any": 11,
+        "n_unmet_5twh": 11,
+        "n_min_fill_below_10": 24,
+        "median_unmet_twh": 0.0
+      },
+      "since_1991_detrended": {
+        "n_winters": 35,
+        "n_unmet_any": 4,
+        "n_unmet_5twh": 4,
+        "n_min_fill_below_10": 11,
+        "median_unmet_twh": 0.0
+      },
+      "recent_raw": {
+        "n_winters": 16,
+        "n_unmet_any": 4,
+        "n_unmet_5twh": 1,
+        "n_min_fill_below_10": 6,
+        "median_unmet_twh": 0.0
+      },
+      "full_raw": {
+        "n_winters": 76,
+        "n_unmet_any": 36,
+        "n_unmet_5twh": 22,
+        "n_min_fill_below_10": 47,
+        "median_unmet_twh": 0.0
+      }
+    }
+  },
+  "fit_curve": [
+    {
+      "t": -12,
+      "gwh": 6373.0
+    },
+    {
+      "t": -11,
+      "gwh": 6213.0
+    },
+    {
+      "t": -10,
+      "gwh": 6052.0
+    },
+    {
+      "t": -9,
+      "gwh": 5891.0
+    },
+    {
+      "t": -8,
+      "gwh": 5731.0
+    },
+    {
+      "t": -7,
+      "gwh": 5570.0
+    },
+    {
+      "t": -6,
+      "gwh": 5409.0
+    },
+    {
+      "t": -5,
+      "gwh": 5249.0
+    },
+    {
+      "t": -4,
+      "gwh": 5088.0
+    },
+    {
+      "t": -3,
+      "gwh": 4927.0
+    },
+    {
+      "t": -2,
+      "gwh": 4767.0
+    },
+    {
+      "t": -1,
+      "gwh": 4606.0
+    },
+    {
+      "t": 0,
+      "gwh": 4446.0
+    },
+    {
+      "t": 1,
+      "gwh": 4268.0
+    },
+    {
+      "t": 2,
+      "gwh": 4090.0
+    },
+    {
+      "t": 3,
+      "gwh": 3912.0
+    },
+    {
+      "t": 4,
+      "gwh": 3734.0
+    },
+    {
+      "t": 5,
+      "gwh": 3556.0
+    },
+    {
+      "t": 6,
+      "gwh": 3378.0
+    },
+    {
+      "t": 7,
+      "gwh": 3200.0
+    },
+    {
+      "t": 8,
+      "gwh": 3022.0
+    },
+    {
+      "t": 9,
+      "gwh": 2844.0
+    },
+    {
+      "t": 10,
+      "gwh": 2666.0
+    },
+    {
+      "t": 11,
+      "gwh": 2488.0
+    },
+    {
+      "t": 12,
+      "gwh": 2310.0
+    },
+    {
+      "t": 13,
+      "gwh": 2132.0
+    },
+    {
+      "t": 14,
+      "gwh": 1954.0
+    },
+    {
+      "t": 15,
+      "gwh": 1954.0
+    },
+    {
+      "t": 16,
+      "gwh": 1954.0
+    },
+    {
+      "t": 17,
+      "gwh": 1954.0
+    },
+    {
+      "t": 18,
+      "gwh": 1954.0
+    }
+  ],
+  "fit_curve_note": "Wednesday 2027-01-13, T_eff = T, demand model plus level correction -7 GWh/d",
+  "weather_check": {
+    "jan_2010_mean_degc": -3.0,
+    "jan_2011_mean_degc": 1.96,
+    "dec_2010_mean_degc": -2.96,
+    "dec_2009_mean_degc": 1.09,
+    "jan_mar_2010_mean_degc": 0.94,
+    "jan_mar_2011_mean_degc": 3.2
+  },
+  "named_case_definitions": {
+    "mild": {
+      "desc": "warmest decile of replay winters (HDD replay start to 31 Mar, detrended full set)",
+      "year": 1974,
+      "detrended": true,
+      "winter": "1974/75",
+      "hdd_dec23_mar31": 856.0,
+      "shift_degc": 1.95
+    },
+    "normal": {
+      "desc": "median HDD winter (detrended full set)",
+      "year": 1965,
+      "detrended": true,
+      "winter": "1965/66",
+      "hdd_dec23_mar31": 1059.0,
+      "shift_degc": 2.29
+    },
+    "cold_2009_10": {
+      "desc": "kalt wie 2009/10 (INES-Referenz, Wetterjahr 2010 = Jan-Mar 2010; raw temperatures)",
+      "year": 2009,
+      "detrended": false,
+      "winter": "2009/10",
+      "hdd_dec23_mar31": 1384.0,
+      "shift_degc": 0.0
+    },
+    "cold_2010_11": {
+      "desc": "kalt wie 2010/11 (kalter Dezember 2010, mildes Jan-Mar; raw temperatures)",
+      "year": 2010,
+      "detrended": false,
+      "winter": "2010/11",
+      "hdd_dec23_mar31": 1228.0,
+      "shift_degc": 0.0
+    },
+    "very_cold_2012_13": {
+      "desc": "sehr kalt wie 2012/13 (raw temperatures)",
+      "year": 2012,
+      "detrended": false,
+      "winter": "2012/13",
+      "hdd_dec23_mar31": 1367.0,
+      "shift_degc": 0.0
+    },
+    "extreme_coldest": {
+      "desc": "coldest replay winter by HDD (detrended full set)",
+      "year": 1962,
+      "detrended": true,
+      "winter": "1962/63",
+      "hdd_dec23_mar31": 1544.0,
+      "shift_degc": 2.4
+    },
+    "coldsnap_stress": {
+      "desc": "2010/11 with the 30 Jan-12 Feb 2012 cold wave inserted on 1-14 Feb (raw)",
+      "year": 2010,
+      "detrended": false,
+      "insert": {
+        "src": [
+          "2012-01-30",
+          "2012-02-12"
+        ],
+        "dst_start": "02-01"
+      },
+      "winter": "2010/11",
+      "hdd_dec23_mar31": 1228.0,
+      "shift_degc": 0.0
+    }
+  },
+  "sensitivity_definitions": {
+    "uplift_minus": "central supply uplift 80 GWh/d lower (40 instead of 120)",
+    "uplift_plus": "central supply uplift 80 GWh/d higher (200 instead of 120)",
+    "demand_level_no_correction": "demand level correction 0 instead of -7 GWh/d",
+    "linear_demand": "linear demand model without the cold kink (same central uplift)"
+  },
+  "named_cases": {
+    "mild": {
+      "pessimistisch": {
+        "fill_2027_02_01": 39.9,
+        "fill_2027_04_01": 29.4,
+        "min_fill_pct": 28.5,
+        "min_fill_date": "2027-04-12",
+        "unmet_twh": 0.0,
+        "unmet_days": 0,
+        "max_daily_unmet_gwh": 0.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 1709.0,
+        "demand_total_twh_dec23_apr30": 372.1,
+        "mean_demand_jan_mar_gwh": 3120.0,
+        "peak_demand_gwh": 4424.0,
+        "mean_net_supply_jan_mar_gwh": 2778.0
+      },
+      "zentral": {
+        "fill_2027_02_01": 42.6,
+        "fill_2027_04_01": 35.0,
+        "min_fill_pct": 34.5,
+        "min_fill_date": "2027-04-09",
+        "unmet_twh": 0.0,
+        "unmet_days": 0,
+        "max_daily_unmet_gwh": 0.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 1589.0,
+        "demand_total_twh_dec23_apr30": 372.1,
+        "mean_demand_jan_mar_gwh": 3120.0,
+        "peak_demand_gwh": 4424.0,
+        "mean_net_supply_jan_mar_gwh": 2898.0
+      },
+      "optimistisch": {
+        "fill_2027_02_01": 46.5,
+        "fill_2027_04_01": 46.0,
+        "min_fill_pct": 41.0,
+        "min_fill_date": "2026-12-24",
+        "unmet_twh": 0.0,
+        "unmet_days": 0,
+        "max_daily_unmet_gwh": 0.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 1589.0,
+        "demand_total_twh_dec23_apr30": 372.1,
+        "mean_demand_jan_mar_gwh": 3120.0,
+        "peak_demand_gwh": 4424.0,
+        "mean_net_supply_jan_mar_gwh": 3198.0
+      },
+      "lng_squeeze": {
+        "fill_2027_02_01": 40.2,
+        "fill_2027_04_01": 28.2,
+        "min_fill_pct": 27.0,
+        "min_fill_date": "2027-04-12",
+        "unmet_twh": 0.0,
+        "unmet_days": 0,
+        "max_daily_unmet_gwh": 0.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 1589.0,
+        "demand_total_twh_dec23_apr30": 372.1,
+        "mean_demand_jan_mar_gwh": 3120.0,
+        "peak_demand_gwh": 4424.0,
+        "mean_net_supply_jan_mar_gwh": 2712.0
+      },
+      "norway_outage": {
+        "fill_2027_02_01": 39.0,
+        "fill_2027_04_01": 30.7,
+        "min_fill_pct": 30.3,
+        "min_fill_date": "2027-04-09",
+        "unmet_twh": 0.0,
+        "unmet_days": 0,
+        "max_daily_unmet_gwh": 0.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 1589.0,
+        "demand_total_twh_dec23_apr30": 372.1,
+        "mean_demand_jan_mar_gwh": 3120.0,
+        "peak_demand_gwh": 4424.0,
+        "mean_net_supply_jan_mar_gwh": 2781.0
+      },
+      "demand_response": {
+        "fill_2027_02_01": 44.7,
+        "fill_2027_04_01": 41.2,
+        "min_fill_pct": 39.9,
+        "min_fill_date": "2027-03-01",
+        "unmet_twh": 0.0,
+        "unmet_days": 0,
+        "max_daily_unmet_gwh": 0.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 1589.0,
+        "demand_total_twh_dec23_apr30": 353.3,
+        "mean_demand_jan_mar_gwh": 2952.0,
+        "peak_demand_gwh": 4424.0,
+        "mean_net_supply_jan_mar_gwh": 2898.0
+      },
+      "zentral_fc_p10": {
+        "fill_2027_02_01": 39.1,
+        "fill_2027_04_01": 31.4,
+        "min_fill_pct": 30.9,
+        "min_fill_date": "2027-04-09",
+        "unmet_twh": 0.0,
+        "unmet_days": 0,
+        "max_daily_unmet_gwh": 0.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2273.0,
+        "demand_total_twh_dec23_apr30": 372.4,
+        "mean_demand_jan_mar_gwh": 3120.0,
+        "peak_demand_gwh": 5067.0,
+        "mean_net_supply_jan_mar_gwh": 2898.0
+      },
+      "zentral_fc_p90": {
+        "fill_2027_02_01": 45.7,
+        "fill_2027_04_01": 38.0,
+        "min_fill_pct": 37.6,
+        "min_fill_date": "2027-04-09",
+        "unmet_twh": 0.0,
+        "unmet_days": 0,
+        "max_daily_unmet_gwh": 0.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 1589.0,
+        "demand_total_twh_dec23_apr30": 371.6,
+        "mean_demand_jan_mar_gwh": 3120.0,
+        "peak_demand_gwh": 4424.0,
+        "mean_net_supply_jan_mar_gwh": 2898.0
+      },
+      "zentral_uplift_minus": {
+        "fill_2027_02_01": 40.8,
+        "fill_2027_04_01": 31.2,
+        "min_fill_pct": 30.5,
+        "min_fill_date": "2027-04-09",
+        "unmet_twh": 0.0,
+        "unmet_days": 0,
+        "max_daily_unmet_gwh": 0.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 1669.0,
+        "demand_total_twh_dec23_apr30": 372.1,
+        "mean_demand_jan_mar_gwh": 3120.0,
+        "peak_demand_gwh": 4424.0,
+        "mean_net_supply_jan_mar_gwh": 2818.0
+      },
+      "zentral_uplift_plus": {
+        "fill_2027_02_01": 44.5,
+        "fill_2027_04_01": 38.7,
+        "min_fill_pct": 38.5,
+        "min_fill_date": "2027-03-01",
+        "unmet_twh": 0.0,
+        "unmet_days": 0,
+        "max_daily_unmet_gwh": 0.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 1509.0,
+        "demand_total_twh_dec23_apr30": 372.1,
+        "mean_demand_jan_mar_gwh": 3120.0,
+        "peak_demand_gwh": 4424.0,
+        "mean_net_supply_jan_mar_gwh": 2978.0
+      },
+      "zentral_demand_level_no_correction": {
+        "fill_2027_02_01": 42.5,
+        "fill_2027_04_01": 34.6,
+        "min_fill_pct": 34.1,
+        "min_fill_date": "2027-04-09",
+        "unmet_twh": 0.0,
+        "unmet_days": 0,
+        "max_daily_unmet_gwh": 0.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 1596.0,
+        "demand_total_twh_dec23_apr30": 373.1,
+        "mean_demand_jan_mar_gwh": 3127.0,
+        "peak_demand_gwh": 4431.0,
+        "mean_net_supply_jan_mar_gwh": 2898.0
+      },
+      "zentral_linear_demand": {
+        "fill_2027_02_01": 42.6,
+        "fill_2027_04_01": 35.0,
+        "min_fill_pct": 34.5,
+        "min_fill_date": "2027-04-09",
+        "unmet_twh": 0.0,
+        "unmet_days": 0,
+        "max_daily_unmet_gwh": 0.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 1582.0,
+        "demand_total_twh_dec23_apr30": 372.2,
+        "mean_demand_jan_mar_gwh": 3119.0,
+        "peak_demand_gwh": 4416.0,
+        "mean_net_supply_jan_mar_gwh": 2898.0
+      },
+      "pessimistisch_w_cautious": {
+        "fill_2027_02_01": 39.9,
+        "fill_2027_04_01": 29.4,
+        "min_fill_pct": 28.5,
+        "min_fill_date": "2027-04-12",
+        "unmet_twh": 0.0,
+        "unmet_days": 0,
+        "max_daily_unmet_gwh": 0.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 1709.0,
+        "demand_total_twh_dec23_apr30": 372.1,
+        "mean_demand_jan_mar_gwh": 3120.0,
+        "peak_demand_gwh": 4424.0,
+        "mean_net_supply_jan_mar_gwh": 2778.0
+      },
+      "zentral_w_cautious": {
+        "fill_2027_02_01": 42.6,
+        "fill_2027_04_01": 35.0,
+        "min_fill_pct": 34.5,
+        "min_fill_date": "2027-04-09",
+        "unmet_twh": 0.0,
+        "unmet_days": 0,
+        "max_daily_unmet_gwh": 0.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 1589.0,
+        "demand_total_twh_dec23_apr30": 372.1,
+        "mean_demand_jan_mar_gwh": 3120.0,
+        "peak_demand_gwh": 4424.0,
+        "mean_net_supply_jan_mar_gwh": 2898.0
+      },
+      "optimistisch_w_cautious": {
+        "fill_2027_02_01": 46.5,
+        "fill_2027_04_01": 46.0,
+        "min_fill_pct": 41.0,
+        "min_fill_date": "2026-12-24",
+        "unmet_twh": 0.0,
+        "unmet_days": 0,
+        "max_daily_unmet_gwh": 0.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 1589.0,
+        "demand_total_twh_dec23_apr30": 372.1,
+        "mean_demand_jan_mar_gwh": 3120.0,
+        "peak_demand_gwh": 4424.0,
+        "mean_net_supply_jan_mar_gwh": 3198.0
+      },
+      "lng_squeeze_w_cautious": {
+        "fill_2027_02_01": 40.2,
+        "fill_2027_04_01": 28.2,
+        "min_fill_pct": 27.0,
+        "min_fill_date": "2027-04-12",
+        "unmet_twh": 0.0,
+        "unmet_days": 0,
+        "max_daily_unmet_gwh": 0.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 1589.0,
+        "demand_total_twh_dec23_apr30": 372.1,
+        "mean_demand_jan_mar_gwh": 3120.0,
+        "peak_demand_gwh": 4424.0,
+        "mean_net_supply_jan_mar_gwh": 2712.0
+      },
+      "norway_outage_w_cautious": {
+        "fill_2027_02_01": 39.0,
+        "fill_2027_04_01": 30.7,
+        "min_fill_pct": 30.3,
+        "min_fill_date": "2027-04-09",
+        "unmet_twh": 0.0,
+        "unmet_days": 0,
+        "max_daily_unmet_gwh": 0.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 1589.0,
+        "demand_total_twh_dec23_apr30": 372.1,
+        "mean_demand_jan_mar_gwh": 3120.0,
+        "peak_demand_gwh": 4424.0,
+        "mean_net_supply_jan_mar_gwh": 2781.0
+      },
+      "demand_response_w_cautious": {
+        "fill_2027_02_01": 44.7,
+        "fill_2027_04_01": 41.2,
+        "min_fill_pct": 39.9,
+        "min_fill_date": "2027-03-01",
+        "unmet_twh": 0.0,
+        "unmet_days": 0,
+        "max_daily_unmet_gwh": 0.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 1589.0,
+        "demand_total_twh_dec23_apr30": 353.3,
+        "mean_demand_jan_mar_gwh": 2952.0,
+        "peak_demand_gwh": 4424.0,
+        "mean_net_supply_jan_mar_gwh": 2898.0
+      },
+      "pessimistisch_w_bottom_up": {
+        "fill_2027_02_01": 39.9,
+        "fill_2027_04_01": 29.4,
+        "min_fill_pct": 28.5,
+        "min_fill_date": "2027-04-12",
+        "unmet_twh": 0.0,
+        "unmet_days": 0,
+        "max_daily_unmet_gwh": 0.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 1709.0,
+        "demand_total_twh_dec23_apr30": 372.1,
+        "mean_demand_jan_mar_gwh": 3120.0,
+        "peak_demand_gwh": 4424.0,
+        "mean_net_supply_jan_mar_gwh": 2778.0
+      },
+      "zentral_w_bottom_up": {
+        "fill_2027_02_01": 42.6,
+        "fill_2027_04_01": 35.0,
+        "min_fill_pct": 34.5,
+        "min_fill_date": "2027-04-09",
+        "unmet_twh": 0.0,
+        "unmet_days": 0,
+        "max_daily_unmet_gwh": 0.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 1589.0,
+        "demand_total_twh_dec23_apr30": 372.1,
+        "mean_demand_jan_mar_gwh": 3120.0,
+        "peak_demand_gwh": 4424.0,
+        "mean_net_supply_jan_mar_gwh": 2898.0
+      },
+      "optimistisch_w_bottom_up": {
+        "fill_2027_02_01": 46.5,
+        "fill_2027_04_01": 46.0,
+        "min_fill_pct": 41.0,
+        "min_fill_date": "2026-12-24",
+        "unmet_twh": 0.0,
+        "unmet_days": 0,
+        "max_daily_unmet_gwh": 0.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 1589.0,
+        "demand_total_twh_dec23_apr30": 372.1,
+        "mean_demand_jan_mar_gwh": 3120.0,
+        "peak_demand_gwh": 4424.0,
+        "mean_net_supply_jan_mar_gwh": 3198.0
+      },
+      "lng_squeeze_w_bottom_up": {
+        "fill_2027_02_01": 40.2,
+        "fill_2027_04_01": 28.2,
+        "min_fill_pct": 27.0,
+        "min_fill_date": "2027-04-12",
+        "unmet_twh": 0.0,
+        "unmet_days": 0,
+        "max_daily_unmet_gwh": 0.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 1589.0,
+        "demand_total_twh_dec23_apr30": 372.1,
+        "mean_demand_jan_mar_gwh": 3120.0,
+        "peak_demand_gwh": 4424.0,
+        "mean_net_supply_jan_mar_gwh": 2712.0
+      },
+      "norway_outage_w_bottom_up": {
+        "fill_2027_02_01": 39.0,
+        "fill_2027_04_01": 30.7,
+        "min_fill_pct": 30.3,
+        "min_fill_date": "2027-04-09",
+        "unmet_twh": 0.0,
+        "unmet_days": 0,
+        "max_daily_unmet_gwh": 0.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 1589.0,
+        "demand_total_twh_dec23_apr30": 372.1,
+        "mean_demand_jan_mar_gwh": 3120.0,
+        "peak_demand_gwh": 4424.0,
+        "mean_net_supply_jan_mar_gwh": 2781.0
+      },
+      "demand_response_w_bottom_up": {
+        "fill_2027_02_01": 44.7,
+        "fill_2027_04_01": 41.2,
+        "min_fill_pct": 39.9,
+        "min_fill_date": "2027-03-01",
+        "unmet_twh": 0.0,
+        "unmet_days": 0,
+        "max_daily_unmet_gwh": 0.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 1589.0,
+        "demand_total_twh_dec23_apr30": 353.3,
+        "mean_demand_jan_mar_gwh": 2952.0,
+        "peak_demand_gwh": 4424.0,
+        "mean_net_supply_jan_mar_gwh": 2898.0
+      }
+    },
+    "normal": {
+      "pessimistisch": {
+        "fill_2027_02_01": 20.5,
+        "fill_2027_04_01": 14.5,
+        "min_fill_pct": 14.4,
+        "min_fill_date": "2027-03-31",
+        "unmet_twh": 0.0,
+        "unmet_days": 0,
+        "max_daily_unmet_gwh": 0.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2815.0,
+        "demand_total_twh_dec23_apr30": 397.2,
+        "mean_demand_jan_mar_gwh": 3437.0,
+        "peak_demand_gwh": 5462.0,
+        "mean_net_supply_jan_mar_gwh": 2758.0
+      },
+      "zentral": {
+        "fill_2027_02_01": 23.3,
+        "fill_2027_04_01": 20.1,
+        "min_fill_pct": 18.3,
+        "min_fill_date": "2027-02-19",
+        "unmet_twh": 0.0,
+        "unmet_days": 0,
+        "max_daily_unmet_gwh": 0.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2695.0,
+        "demand_total_twh_dec23_apr30": 397.2,
+        "mean_demand_jan_mar_gwh": 3437.0,
+        "peak_demand_gwh": 5462.0,
+        "mean_net_supply_jan_mar_gwh": 2878.0
+      },
+      "optimistisch": {
+        "fill_2027_02_01": 27.2,
+        "fill_2027_04_01": 31.1,
+        "min_fill_pct": 24.4,
+        "min_fill_date": "2027-02-19",
+        "unmet_twh": 0.0,
+        "unmet_days": 0,
+        "max_daily_unmet_gwh": 0.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2395.0,
+        "demand_total_twh_dec23_apr30": 397.2,
+        "mean_demand_jan_mar_gwh": 3437.0,
+        "peak_demand_gwh": 5462.0,
+        "mean_net_supply_jan_mar_gwh": 3178.0
+      },
+      "lng_squeeze": {
+        "fill_2027_02_01": 20.9,
+        "fill_2027_04_01": 13.2,
+        "min_fill_pct": 13.2,
+        "min_fill_date": "2027-03-31",
+        "unmet_twh": 0.0,
+        "unmet_days": 0,
+        "max_daily_unmet_gwh": 0.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2881.0,
+        "demand_total_twh_dec23_apr30": 397.2,
+        "mean_demand_jan_mar_gwh": 3437.0,
+        "peak_demand_gwh": 5462.0,
+        "mean_net_supply_jan_mar_gwh": 2692.0
+      },
+      "norway_outage": {
+        "fill_2027_02_01": 19.6,
+        "fill_2027_04_01": 15.8,
+        "min_fill_pct": 14.1,
+        "min_fill_date": "2027-02-19",
+        "unmet_twh": 0.0,
+        "unmet_days": 0,
+        "max_daily_unmet_gwh": 0.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 3195.0,
+        "demand_total_twh_dec23_apr30": 397.2,
+        "mean_demand_jan_mar_gwh": 3437.0,
+        "peak_demand_gwh": 5462.0,
+        "mean_net_supply_jan_mar_gwh": 2762.0
+      },
+      "demand_response": {
+        "fill_2027_02_01": 26.2,
+        "fill_2027_04_01": 26.9,
+        "min_fill_pct": 22.6,
+        "min_fill_date": "2027-02-19",
+        "unmet_twh": 0.0,
+        "unmet_days": 0,
+        "max_daily_unmet_gwh": 0.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2402.0,
+        "demand_total_twh_dec23_apr30": 377.4,
+        "mean_demand_jan_mar_gwh": 3253.0,
+        "peak_demand_gwh": 5169.0,
+        "mean_net_supply_jan_mar_gwh": 2878.0
+      },
+      "zentral_fc_p10": {
+        "fill_2027_02_01": 19.7,
+        "fill_2027_04_01": 16.5,
+        "min_fill_pct": 14.8,
+        "min_fill_date": "2027-02-19",
+        "unmet_twh": 0.0,
+        "unmet_days": 0,
+        "max_daily_unmet_gwh": 0.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2695.0,
+        "demand_total_twh_dec23_apr30": 397.5,
+        "mean_demand_jan_mar_gwh": 3437.0,
+        "peak_demand_gwh": 5462.0,
+        "mean_net_supply_jan_mar_gwh": 2878.0
+      },
+      "zentral_fc_p90": {
+        "fill_2027_02_01": 26.3,
+        "fill_2027_04_01": 23.1,
+        "min_fill_pct": 21.4,
+        "min_fill_date": "2027-02-19",
+        "unmet_twh": 0.0,
+        "unmet_days": 0,
+        "max_daily_unmet_gwh": 0.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2695.0,
+        "demand_total_twh_dec23_apr30": 396.7,
+        "mean_demand_jan_mar_gwh": 3437.0,
+        "peak_demand_gwh": 5462.0,
+        "mean_net_supply_jan_mar_gwh": 2878.0
+      },
+      "zentral_uplift_minus": {
+        "fill_2027_02_01": 21.4,
+        "fill_2027_04_01": 16.3,
+        "min_fill_pct": 15.9,
+        "min_fill_date": "2027-02-19",
+        "unmet_twh": 0.0,
+        "unmet_days": 0,
+        "max_daily_unmet_gwh": 0.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2775.0,
+        "demand_total_twh_dec23_apr30": 397.2,
+        "mean_demand_jan_mar_gwh": 3437.0,
+        "peak_demand_gwh": 5462.0,
+        "mean_net_supply_jan_mar_gwh": 2798.0
+      },
+      "zentral_uplift_plus": {
+        "fill_2027_02_01": 25.1,
+        "fill_2027_04_01": 23.8,
+        "min_fill_pct": 20.8,
+        "min_fill_date": "2027-02-19",
+        "unmet_twh": 0.0,
+        "unmet_days": 0,
+        "max_daily_unmet_gwh": 0.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2615.0,
+        "demand_total_twh_dec23_apr30": 397.2,
+        "mean_demand_jan_mar_gwh": 3437.0,
+        "peak_demand_gwh": 5462.0,
+        "mean_net_supply_jan_mar_gwh": 2958.0
+      },
+      "zentral_demand_level_no_correction": {
+        "fill_2027_02_01": 23.1,
+        "fill_2027_04_01": 19.7,
+        "min_fill_pct": 18.1,
+        "min_fill_date": "2027-02-19",
+        "unmet_twh": 0.0,
+        "unmet_days": 0,
+        "max_daily_unmet_gwh": 0.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2703.0,
+        "demand_total_twh_dec23_apr30": 398.2,
+        "mean_demand_jan_mar_gwh": 3445.0,
+        "peak_demand_gwh": 5469.0,
+        "mean_net_supply_jan_mar_gwh": 2878.0
+      },
+      "zentral_linear_demand": {
+        "fill_2027_02_01": 23.0,
+        "fill_2027_04_01": 19.8,
+        "min_fill_pct": 18.1,
+        "min_fill_date": "2027-02-19",
+        "unmet_twh": 0.0,
+        "unmet_days": 0,
+        "max_daily_unmet_gwh": 0.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2793.0,
+        "demand_total_twh_dec23_apr30": 398.0,
+        "mean_demand_jan_mar_gwh": 3445.0,
+        "peak_demand_gwh": 5559.0,
+        "mean_net_supply_jan_mar_gwh": 2878.0
+      },
+      "pessimistisch_w_cautious": {
+        "fill_2027_02_01": 20.7,
+        "fill_2027_04_01": 14.7,
+        "min_fill_pct": 14.6,
+        "min_fill_date": "2027-03-31",
+        "unmet_twh": 0.53,
+        "unmet_days": 3,
+        "max_daily_unmet_gwh": 209.0,
+        "unmet_jan_mar_twh": 0.53,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.53,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2606.0,
+        "demand_total_twh_dec23_apr30": 397.2,
+        "mean_demand_jan_mar_gwh": 3437.0,
+        "peak_demand_gwh": 5462.0,
+        "mean_net_supply_jan_mar_gwh": 2758.0
+      },
+      "zentral_w_cautious": {
+        "fill_2027_02_01": 23.3,
+        "fill_2027_04_01": 20.1,
+        "min_fill_pct": 18.3,
+        "min_fill_date": "2027-02-19",
+        "unmet_twh": 0.0,
+        "unmet_days": 0,
+        "max_daily_unmet_gwh": 0.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2695.0,
+        "demand_total_twh_dec23_apr30": 397.2,
+        "mean_demand_jan_mar_gwh": 3437.0,
+        "peak_demand_gwh": 5462.0,
+        "mean_net_supply_jan_mar_gwh": 2878.0
+      },
+      "optimistisch_w_cautious": {
+        "fill_2027_02_01": 27.2,
+        "fill_2027_04_01": 31.1,
+        "min_fill_pct": 24.4,
+        "min_fill_date": "2027-02-19",
+        "unmet_twh": 0.0,
+        "unmet_days": 0,
+        "max_daily_unmet_gwh": 0.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2395.0,
+        "demand_total_twh_dec23_apr30": 397.2,
+        "mean_demand_jan_mar_gwh": 3437.0,
+        "peak_demand_gwh": 5462.0,
+        "mean_net_supply_jan_mar_gwh": 3178.0
+      },
+      "lng_squeeze_w_cautious": {
+        "fill_2027_02_01": 21.1,
+        "fill_2027_04_01": 13.5,
+        "min_fill_pct": 13.4,
+        "min_fill_date": "2027-03-31",
+        "unmet_twh": 0.56,
+        "unmet_days": 4,
+        "max_daily_unmet_gwh": 212.0,
+        "unmet_jan_mar_twh": 0.56,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.53,
+          "feb": 0.03,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2675.0,
+        "demand_total_twh_dec23_apr30": 397.2,
+        "mean_demand_jan_mar_gwh": 3437.0,
+        "peak_demand_gwh": 5462.0,
+        "mean_net_supply_jan_mar_gwh": 2692.0
+      },
+      "norway_outage_w_cautious": {
+        "fill_2027_02_01": 20.2,
+        "fill_2027_04_01": 16.4,
+        "min_fill_pct": 14.6,
+        "min_fill_date": "2027-02-19",
+        "unmet_twh": 1.39,
+        "unmet_days": 5,
+        "max_daily_unmet_gwh": 469.0,
+        "unmet_jan_mar_twh": 1.39,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 1.39,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2839.0,
+        "demand_total_twh_dec23_apr30": 397.2,
+        "mean_demand_jan_mar_gwh": 3437.0,
+        "peak_demand_gwh": 5462.0,
+        "mean_net_supply_jan_mar_gwh": 2762.0
+      },
+      "demand_response_w_cautious": {
+        "fill_2027_02_01": 26.2,
+        "fill_2027_04_01": 26.9,
+        "min_fill_pct": 22.6,
+        "min_fill_date": "2027-02-19",
+        "unmet_twh": 0.0,
+        "unmet_days": 0,
+        "max_daily_unmet_gwh": 0.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2402.0,
+        "demand_total_twh_dec23_apr30": 377.4,
+        "mean_demand_jan_mar_gwh": 3253.0,
+        "peak_demand_gwh": 5169.0,
+        "mean_net_supply_jan_mar_gwh": 2878.0
+      },
+      "pessimistisch_w_bottom_up": {
+        "fill_2027_02_01": 20.5,
+        "fill_2027_04_01": 14.5,
+        "min_fill_pct": 14.4,
+        "min_fill_date": "2027-03-31",
+        "unmet_twh": 0.0,
+        "unmet_days": 0,
+        "max_daily_unmet_gwh": 0.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2815.0,
+        "demand_total_twh_dec23_apr30": 397.2,
+        "mean_demand_jan_mar_gwh": 3437.0,
+        "peak_demand_gwh": 5462.0,
+        "mean_net_supply_jan_mar_gwh": 2758.0
+      },
+      "zentral_w_bottom_up": {
+        "fill_2027_02_01": 23.3,
+        "fill_2027_04_01": 20.1,
+        "min_fill_pct": 18.3,
+        "min_fill_date": "2027-02-19",
+        "unmet_twh": 0.0,
+        "unmet_days": 0,
+        "max_daily_unmet_gwh": 0.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2695.0,
+        "demand_total_twh_dec23_apr30": 397.2,
+        "mean_demand_jan_mar_gwh": 3437.0,
+        "peak_demand_gwh": 5462.0,
+        "mean_net_supply_jan_mar_gwh": 2878.0
+      },
+      "optimistisch_w_bottom_up": {
+        "fill_2027_02_01": 27.2,
+        "fill_2027_04_01": 31.1,
+        "min_fill_pct": 24.4,
+        "min_fill_date": "2027-02-19",
+        "unmet_twh": 0.0,
+        "unmet_days": 0,
+        "max_daily_unmet_gwh": 0.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2395.0,
+        "demand_total_twh_dec23_apr30": 397.2,
+        "mean_demand_jan_mar_gwh": 3437.0,
+        "peak_demand_gwh": 5462.0,
+        "mean_net_supply_jan_mar_gwh": 3178.0
+      },
+      "lng_squeeze_w_bottom_up": {
+        "fill_2027_02_01": 20.9,
+        "fill_2027_04_01": 13.2,
+        "min_fill_pct": 13.2,
+        "min_fill_date": "2027-03-31",
+        "unmet_twh": 0.0,
+        "unmet_days": 0,
+        "max_daily_unmet_gwh": 0.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2881.0,
+        "demand_total_twh_dec23_apr30": 397.2,
+        "mean_demand_jan_mar_gwh": 3437.0,
+        "peak_demand_gwh": 5462.0,
+        "mean_net_supply_jan_mar_gwh": 2692.0
+      },
+      "norway_outage_w_bottom_up": {
+        "fill_2027_02_01": 19.6,
+        "fill_2027_04_01": 15.8,
+        "min_fill_pct": 14.1,
+        "min_fill_date": "2027-02-19",
+        "unmet_twh": 0.0,
+        "unmet_days": 0,
+        "max_daily_unmet_gwh": 0.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 3195.0,
+        "demand_total_twh_dec23_apr30": 397.2,
+        "mean_demand_jan_mar_gwh": 3437.0,
+        "peak_demand_gwh": 5462.0,
+        "mean_net_supply_jan_mar_gwh": 2762.0
+      },
+      "demand_response_w_bottom_up": {
+        "fill_2027_02_01": 26.2,
+        "fill_2027_04_01": 26.9,
+        "min_fill_pct": 22.6,
+        "min_fill_date": "2027-02-19",
+        "unmet_twh": 0.0,
+        "unmet_days": 0,
+        "max_daily_unmet_gwh": 0.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2402.0,
+        "demand_total_twh_dec23_apr30": 377.4,
+        "mean_demand_jan_mar_gwh": 3253.0,
+        "peak_demand_gwh": 5169.0,
+        "mean_net_supply_jan_mar_gwh": 2878.0
+      }
+    },
+    "cold_2009_10": {
+      "pessimistisch": {
+        "fill_2027_02_01": 11.3,
+        "fill_2027_04_01": 5.9,
+        "min_fill_pct": 2.4,
+        "min_fill_date": "2027-03-17",
+        "unmet_twh": 39.02,
+        "unmet_days": 44,
+        "max_daily_unmet_gwh": 1876.0,
+        "unmet_jan_mar_twh": 39.02,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 1.26,
+          "feb": 19.24,
+          "mar": 18.51,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2728.0,
+        "demand_total_twh_dec23_apr30": 464.0,
+        "mean_demand_jan_mar_gwh": 4021.0,
+        "peak_demand_gwh": 5718.0,
+        "mean_net_supply_jan_mar_gwh": 2723.0
+      },
+      "zentral": {
+        "fill_2027_02_01": 13.5,
+        "fill_2027_04_01": 6.8,
+        "min_fill_pct": 2.6,
+        "min_fill_date": "2027-03-17",
+        "unmet_twh": 27.41,
+        "unmet_days": 36,
+        "max_daily_unmet_gwh": 1680.0,
+        "unmet_jan_mar_twh": 27.41,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.27,
+          "feb": 12.05,
+          "mar": 15.09,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2829.0,
+        "demand_total_twh_dec23_apr30": 464.0,
+        "mean_demand_jan_mar_gwh": 4021.0,
+        "peak_demand_gwh": 5718.0,
+        "mean_net_supply_jan_mar_gwh": 2843.0
+      },
+      "optimistisch": {
+        "fill_2027_02_01": 17.3,
+        "fill_2027_04_01": 9.7,
+        "min_fill_pct": 3.7,
+        "min_fill_date": "2027-03-17",
+        "unmet_twh": 7.33,
+        "unmet_days": 17,
+        "max_daily_unmet_gwh": 1042.0,
+        "unmet_jan_mar_twh": 7.33,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 1.4,
+          "mar": 5.93,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2670.0,
+        "demand_total_twh_dec23_apr30": 464.0,
+        "mean_demand_jan_mar_gwh": 4021.0,
+        "peak_demand_gwh": 5718.0,
+        "mean_net_supply_jan_mar_gwh": 3143.0
+      },
+      "lng_squeeze": {
+        "fill_2027_02_01": 11.6,
+        "fill_2027_04_01": 5.5,
+        "min_fill_pct": 2.4,
+        "min_fill_date": "2027-03-18",
+        "unmet_twh": 41.03,
+        "unmet_days": 44,
+        "max_daily_unmet_gwh": 1942.0,
+        "unmet_jan_mar_twh": 41.03,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 1.22,
+          "feb": 20.17,
+          "mar": 19.63,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2794.0,
+        "demand_total_twh_dec23_apr30": 464.0,
+        "mean_demand_jan_mar_gwh": 4021.0,
+        "peak_demand_gwh": 5718.0,
+        "mean_net_supply_jan_mar_gwh": 2657.0
+      },
+      "norway_outage": {
+        "fill_2027_02_01": 11.2,
+        "fill_2027_04_01": 6.6,
+        "min_fill_pct": 2.4,
+        "min_fill_date": "2027-03-17",
+        "unmet_twh": 37.49,
+        "unmet_days": 47,
+        "max_daily_unmet_gwh": 1743.0,
+        "unmet_jan_mar_twh": 37.49,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 2.86,
+          "feb": 18.39,
+          "mar": 16.23,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2681.0,
+        "demand_total_twh_dec23_apr30": 464.0,
+        "mean_demand_jan_mar_gwh": 4021.0,
+        "peak_demand_gwh": 5718.0,
+        "mean_net_supply_jan_mar_gwh": 2727.0
+      },
+      "demand_response": {
+        "fill_2027_02_01": 16.7,
+        "fill_2027_04_01": 8.1,
+        "min_fill_pct": 3.2,
+        "min_fill_date": "2027-03-17",
+        "unmet_twh": 11.02,
+        "unmet_days": 23,
+        "max_daily_unmet_gwh": 1228.0,
+        "unmet_jan_mar_twh": 11.02,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 2.43,
+          "mar": 8.59,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2663.0,
+        "demand_total_twh_dec23_apr30": 440.8,
+        "mean_demand_jan_mar_gwh": 3805.0,
+        "peak_demand_gwh": 5411.0,
+        "mean_net_supply_jan_mar_gwh": 2843.0
+      },
+      "zentral_fc_p10": {
+        "fill_2027_02_01": 10.5,
+        "fill_2027_04_01": 6.6,
+        "min_fill_pct": 2.4,
+        "min_fill_date": "2027-03-17",
+        "unmet_twh": 35.73,
+        "unmet_days": 43,
+        "max_daily_unmet_gwh": 1756.0,
+        "unmet_jan_mar_twh": 35.73,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 1.41,
+          "feb": 17.85,
+          "mar": 16.47,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2608.0,
+        "demand_total_twh_dec23_apr30": 464.3,
+        "mean_demand_jan_mar_gwh": 4021.0,
+        "peak_demand_gwh": 5718.0,
+        "mean_net_supply_jan_mar_gwh": 2843.0
+      },
+      "zentral_fc_p90": {
+        "fill_2027_02_01": 16.5,
+        "fill_2027_04_01": 7.0,
+        "min_fill_pct": 2.8,
+        "min_fill_date": "2027-03-17",
+        "unmet_twh": 20.48,
+        "unmet_days": 32,
+        "max_daily_unmet_gwh": 1589.0,
+        "unmet_jan_mar_twh": 20.48,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 6.93,
+          "mar": 13.56,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2970.0,
+        "demand_total_twh_dec23_apr30": 463.4,
+        "mean_demand_jan_mar_gwh": 4021.0,
+        "peak_demand_gwh": 5718.0,
+        "mean_net_supply_jan_mar_gwh": 2843.0
+      },
+      "zentral_uplift_minus": {
+        "fill_2027_02_01": 12.0,
+        "fill_2027_04_01": 6.2,
+        "min_fill_pct": 2.4,
+        "min_fill_date": "2027-03-17",
+        "unmet_twh": 35.1,
+        "unmet_days": 40,
+        "max_daily_unmet_gwh": 1817.0,
+        "unmet_jan_mar_twh": 35.1,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.9,
+          "feb": 16.72,
+          "mar": 17.49,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2688.0,
+        "demand_total_twh_dec23_apr30": 464.0,
+        "mean_demand_jan_mar_gwh": 4021.0,
+        "peak_demand_gwh": 5718.0,
+        "mean_net_supply_jan_mar_gwh": 2763.0
+      },
+      "zentral_uplift_plus": {
+        "fill_2027_02_01": 15.3,
+        "fill_2027_04_01": 7.5,
+        "min_fill_pct": 2.8,
+        "min_fill_date": "2027-03-17",
+        "unmet_twh": 19.84,
+        "unmet_days": 32,
+        "max_daily_unmet_gwh": 1524.0,
+        "unmet_jan_mar_twh": 19.84,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 7.33,
+          "mar": 12.52,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2890.0,
+        "demand_total_twh_dec23_apr30": 464.0,
+        "mean_demand_jan_mar_gwh": 4021.0,
+        "peak_demand_gwh": 5718.0,
+        "mean_net_supply_jan_mar_gwh": 2923.0
+      },
+      "zentral_demand_level_no_correction": {
+        "fill_2027_02_01": 13.4,
+        "fill_2027_04_01": 6.7,
+        "min_fill_pct": 2.6,
+        "min_fill_date": "2027-03-17",
+        "unmet_twh": 28.12,
+        "unmet_days": 36,
+        "max_daily_unmet_gwh": 1694.0,
+        "unmet_jan_mar_twh": 28.12,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.33,
+          "feb": 12.47,
+          "mar": 15.33,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2806.0,
+        "demand_total_twh_dec23_apr30": 464.9,
+        "mean_demand_jan_mar_gwh": 4029.0,
+        "peak_demand_gwh": 5726.0,
+        "mean_net_supply_jan_mar_gwh": 2843.0
+      },
+      "zentral_linear_demand": {
+        "fill_2027_02_01": 13.2,
+        "fill_2027_04_01": 6.7,
+        "min_fill_pct": 2.6,
+        "min_fill_date": "2027-03-17",
+        "unmet_twh": 29.07,
+        "unmet_days": 36,
+        "max_daily_unmet_gwh": 1726.0,
+        "unmet_jan_mar_twh": 29.07,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.6,
+          "feb": 13.1,
+          "mar": 15.37,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2776.0,
+        "demand_total_twh_dec23_apr30": 465.8,
+        "mean_demand_jan_mar_gwh": 4042.0,
+        "peak_demand_gwh": 5842.0,
+        "mean_net_supply_jan_mar_gwh": 2843.0
+      },
+      "pessimistisch_w_cautious": {
+        "fill_2027_02_01": 13.2,
+        "fill_2027_04_01": 6.8,
+        "min_fill_pct": 3.3,
+        "min_fill_date": "2027-03-17",
+        "unmet_twh": 41.37,
+        "unmet_days": 51,
+        "max_daily_unmet_gwh": 1752.0,
+        "unmet_jan_mar_twh": 41.37,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 5.8,
+          "feb": 19.13,
+          "mar": 16.43,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2728.0,
+        "demand_total_twh_dec23_apr30": 464.0,
+        "mean_demand_jan_mar_gwh": 4021.0,
+        "peak_demand_gwh": 5718.0,
+        "mean_net_supply_jan_mar_gwh": 2723.0
+      },
+      "zentral_w_cautious": {
+        "fill_2027_02_01": 14.9,
+        "fill_2027_04_01": 7.9,
+        "min_fill_pct": 3.7,
+        "min_fill_date": "2027-03-17",
+        "unmet_twh": 30.11,
+        "unmet_days": 44,
+        "max_daily_unmet_gwh": 1562.0,
+        "unmet_jan_mar_twh": 30.11,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 3.27,
+          "feb": 13.6,
+          "mar": 13.24,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2608.0,
+        "demand_total_twh_dec23_apr30": 464.0,
+        "mean_demand_jan_mar_gwh": 4021.0,
+        "peak_demand_gwh": 5718.0,
+        "mean_net_supply_jan_mar_gwh": 2843.0
+      },
+      "optimistisch_w_cautious": {
+        "fill_2027_02_01": 17.8,
+        "fill_2027_04_01": 11.4,
+        "min_fill_pct": 5.3,
+        "min_fill_date": "2027-03-17",
+        "unmet_twh": 11.38,
+        "unmet_days": 24,
+        "max_daily_unmet_gwh": 993.0,
+        "unmet_jan_mar_twh": 11.38,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 1.11,
+          "feb": 4.79,
+          "mar": 5.48,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2308.0,
+        "demand_total_twh_dec23_apr30": 464.0,
+        "mean_demand_jan_mar_gwh": 4021.0,
+        "peak_demand_gwh": 5718.0,
+        "mean_net_supply_jan_mar_gwh": 3143.0
+      },
+      "lng_squeeze_w_cautious": {
+        "fill_2027_02_01": 13.7,
+        "fill_2027_04_01": 6.4,
+        "min_fill_pct": 3.3,
+        "min_fill_date": "2027-03-18",
+        "unmet_twh": 43.43,
+        "unmet_days": 52,
+        "max_daily_unmet_gwh": 1813.0,
+        "unmet_jan_mar_twh": 43.43,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 5.96,
+          "feb": 20.0,
+          "mar": 17.47,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2794.0,
+        "demand_total_twh_dec23_apr30": 464.0,
+        "mean_demand_jan_mar_gwh": 4021.0,
+        "peak_demand_gwh": 5718.0,
+        "mean_net_supply_jan_mar_gwh": 2657.0
+      },
+      "norway_outage_w_cautious": {
+        "fill_2027_02_01": 13.9,
+        "fill_2027_04_01": 7.7,
+        "min_fill_pct": 3.5,
+        "min_fill_date": "2027-03-17",
+        "unmet_twh": 40.2,
+        "unmet_days": 49,
+        "max_daily_unmet_gwh": 1723.0,
+        "unmet_jan_mar_twh": 40.2,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 9.17,
+          "feb": 17.26,
+          "mar": 13.77,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2608.0,
+        "demand_total_twh_dec23_apr30": 464.0,
+        "mean_demand_jan_mar_gwh": 4021.0,
+        "peak_demand_gwh": 5718.0,
+        "mean_net_supply_jan_mar_gwh": 2727.0
+      },
+      "demand_response_w_cautious": {
+        "fill_2027_02_01": 17.2,
+        "fill_2027_04_01": 9.6,
+        "min_fill_pct": 4.6,
+        "min_fill_date": "2027-03-17",
+        "unmet_twh": 14.68,
+        "unmet_days": 28,
+        "max_daily_unmet_gwh": 1140.0,
+        "unmet_jan_mar_twh": 14.68,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 1.24,
+          "feb": 5.91,
+          "mar": 7.54,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2319.0,
+        "demand_total_twh_dec23_apr30": 440.8,
+        "mean_demand_jan_mar_gwh": 3805.0,
+        "peak_demand_gwh": 5411.0,
+        "mean_net_supply_jan_mar_gwh": 2843.0
+      },
+      "pessimistisch_w_bottom_up": {
+        "fill_2027_02_01": 11.0,
+        "fill_2027_04_01": 5.5,
+        "min_fill_pct": 2.0,
+        "min_fill_date": "2027-03-17",
+        "unmet_twh": 38.1,
+        "unmet_days": 38,
+        "max_daily_unmet_gwh": 1984.0,
+        "unmet_jan_mar_twh": 38.1,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.84,
+          "feb": 16.95,
+          "mar": 20.32,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2728.0,
+        "demand_total_twh_dec23_apr30": 464.0,
+        "mean_demand_jan_mar_gwh": 4021.0,
+        "peak_demand_gwh": 5718.0,
+        "mean_net_supply_jan_mar_gwh": 2723.0
+      },
+      "zentral_w_bottom_up": {
+        "fill_2027_02_01": 13.5,
+        "fill_2027_04_01": 6.2,
+        "min_fill_pct": 2.0,
+        "min_fill_date": "2027-03-17",
+        "unmet_twh": 26.04,
+        "unmet_days": 36,
+        "max_daily_unmet_gwh": 1827.0,
+        "unmet_jan_mar_twh": 26.04,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.03,
+          "feb": 8.6,
+          "mar": 17.41,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2943.0,
+        "demand_total_twh_dec23_apr30": 464.0,
+        "mean_demand_jan_mar_gwh": 4021.0,
+        "peak_demand_gwh": 5718.0,
+        "mean_net_supply_jan_mar_gwh": 2843.0
+      },
+      "optimistisch_w_bottom_up": {
+        "fill_2027_02_01": 17.3,
+        "fill_2027_04_01": 8.5,
+        "min_fill_pct": 2.5,
+        "min_fill_date": "2027-03-17",
+        "unmet_twh": 4.43,
+        "unmet_days": 11,
+        "max_daily_unmet_gwh": 884.0,
+        "unmet_jan_mar_twh": 4.43,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.1,
+          "mar": 4.33,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2670.0,
+        "demand_total_twh_dec23_apr30": 464.0,
+        "mean_demand_jan_mar_gwh": 4021.0,
+        "peak_demand_gwh": 5718.0,
+        "mean_net_supply_jan_mar_gwh": 3143.0
+      },
+      "lng_squeeze_w_bottom_up": {
+        "fill_2027_02_01": 11.4,
+        "fill_2027_04_01": 5.1,
+        "min_fill_pct": 2.0,
+        "min_fill_date": "2027-03-18",
+        "unmet_twh": 40.15,
+        "unmet_days": 40,
+        "max_daily_unmet_gwh": 2054.0,
+        "unmet_jan_mar_twh": 40.15,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.84,
+          "feb": 17.74,
+          "mar": 21.57,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2794.0,
+        "demand_total_twh_dec23_apr30": 464.0,
+        "mean_demand_jan_mar_gwh": 4021.0,
+        "peak_demand_gwh": 5718.0,
+        "mean_net_supply_jan_mar_gwh": 2657.0
+      },
+      "norway_outage_w_bottom_up": {
+        "fill_2027_02_01": 10.7,
+        "fill_2027_04_01": 6.2,
+        "min_fill_pct": 2.0,
+        "min_fill_date": "2027-03-17",
+        "unmet_twh": 36.49,
+        "unmet_days": 45,
+        "max_daily_unmet_gwh": 1857.0,
+        "unmet_jan_mar_twh": 36.49,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 1.82,
+          "feb": 16.56,
+          "mar": 18.12,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2822.0,
+        "demand_total_twh_dec23_apr30": 464.0,
+        "mean_demand_jan_mar_gwh": 4021.0,
+        "peak_demand_gwh": 5718.0,
+        "mean_net_supply_jan_mar_gwh": 2727.0
+      },
+      "demand_response_w_bottom_up": {
+        "fill_2027_02_01": 16.7,
+        "fill_2027_04_01": 7.2,
+        "min_fill_pct": 2.3,
+        "min_fill_date": "2027-03-17",
+        "unmet_twh": 8.78,
+        "unmet_days": 17,
+        "max_daily_unmet_gwh": 1226.0,
+        "unmet_jan_mar_twh": 8.78,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.54,
+          "mar": 8.24,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2663.0,
+        "demand_total_twh_dec23_apr30": 440.8,
+        "mean_demand_jan_mar_gwh": 3805.0,
+        "peak_demand_gwh": 5411.0,
+        "mean_net_supply_jan_mar_gwh": 2843.0
+      }
+    },
+    "cold_2010_11": {
+      "pessimistisch": {
+        "fill_2027_02_01": 18.4,
+        "fill_2027_04_01": 4.9,
+        "min_fill_pct": 4.1,
+        "min_fill_date": "2027-03-23",
+        "unmet_twh": 7.74,
+        "unmet_days": 17,
+        "max_daily_unmet_gwh": 1026.0,
+        "unmet_jan_mar_twh": 7.74,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 3.74,
+          "mar": 4.01,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2359.0,
+        "demand_total_twh_dec23_apr30": 422.2,
+        "mean_demand_jan_mar_gwh": 3645.0,
+        "peak_demand_gwh": 5074.0,
+        "mean_net_supply_jan_mar_gwh": 2746.0
+      },
+      "zentral": {
+        "fill_2027_02_01": 21.2,
+        "fill_2027_04_01": 7.8,
+        "min_fill_pct": 6.2,
+        "min_fill_date": "2027-03-11",
+        "unmet_twh": 0.93,
+        "unmet_days": 8,
+        "max_daily_unmet_gwh": 368.0,
+        "unmet_jan_mar_twh": 0.93,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.76,
+          "mar": 0.18,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2239.0,
+        "demand_total_twh_dec23_apr30": 422.2,
+        "mean_demand_jan_mar_gwh": 3645.0,
+        "peak_demand_gwh": 5074.0,
+        "mean_net_supply_jan_mar_gwh": 2866.0
+      },
+      "optimistisch": {
+        "fill_2027_02_01": 25.1,
+        "fill_2027_04_01": 18.5,
+        "min_fill_pct": 14.2,
+        "min_fill_date": "2027-03-09",
+        "unmet_twh": 0.0,
+        "unmet_days": 0,
+        "max_daily_unmet_gwh": 0.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2005.0,
+        "demand_total_twh_dec23_apr30": 422.2,
+        "mean_demand_jan_mar_gwh": 3645.0,
+        "peak_demand_gwh": 5074.0,
+        "mean_net_supply_jan_mar_gwh": 3166.0
+      },
+      "lng_squeeze": {
+        "fill_2027_02_01": 18.8,
+        "fill_2027_04_01": 4.4,
+        "min_fill_pct": 3.7,
+        "min_fill_date": "2027-03-23",
+        "unmet_twh": 9.33,
+        "unmet_days": 18,
+        "max_daily_unmet_gwh": 1112.0,
+        "unmet_jan_mar_twh": 9.33,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 4.25,
+          "mar": 5.08,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2425.0,
+        "demand_total_twh_dec23_apr30": 422.2,
+        "mean_demand_jan_mar_gwh": 3645.0,
+        "peak_demand_gwh": 5074.0,
+        "mean_net_supply_jan_mar_gwh": 2680.0
+      },
+      "norway_outage": {
+        "fill_2027_02_01": 17.5,
+        "fill_2027_04_01": 5.9,
+        "min_fill_pct": 4.3,
+        "min_fill_date": "2027-03-11",
+        "unmet_twh": 6.67,
+        "unmet_days": 15,
+        "max_daily_unmet_gwh": 983.0,
+        "unmet_jan_mar_twh": 6.67,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 3.47,
+          "mar": 3.19,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2739.0,
+        "demand_total_twh_dec23_apr30": 422.2,
+        "mean_demand_jan_mar_gwh": 3645.0,
+        "peak_demand_gwh": 5074.0,
+        "mean_net_supply_jan_mar_gwh": 2750.0
+      },
+      "demand_response": {
+        "fill_2027_02_01": 23.9,
+        "fill_2027_04_01": 14.6,
+        "min_fill_pct": 11.7,
+        "min_fill_date": "2027-03-10",
+        "unmet_twh": 0.0,
+        "unmet_days": 0,
+        "max_daily_unmet_gwh": 0.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2017.0,
+        "demand_total_twh_dec23_apr30": 401.6,
+        "mean_demand_jan_mar_gwh": 3450.0,
+        "peak_demand_gwh": 4802.0,
+        "mean_net_supply_jan_mar_gwh": 2866.0
+      },
+      "zentral_fc_p10": {
+        "fill_2027_02_01": 17.6,
+        "fill_2027_04_01": 6.1,
+        "min_fill_pct": 4.5,
+        "min_fill_date": "2027-03-11",
+        "unmet_twh": 5.59,
+        "unmet_days": 14,
+        "max_daily_unmet_gwh": 889.0,
+        "unmet_jan_mar_twh": 5.59,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 2.92,
+          "mar": 2.67,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2273.0,
+        "demand_total_twh_dec23_apr30": 422.5,
+        "mean_demand_jan_mar_gwh": 3645.0,
+        "peak_demand_gwh": 5074.0,
+        "mean_net_supply_jan_mar_gwh": 2866.0
+      },
+      "zentral_fc_p90": {
+        "fill_2027_02_01": 24.2,
+        "fill_2027_04_01": 10.5,
+        "min_fill_pct": 8.9,
+        "min_fill_date": "2027-03-11",
+        "unmet_twh": 0.0,
+        "unmet_days": 0,
+        "max_daily_unmet_gwh": 0.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2290.0,
+        "demand_total_twh_dec23_apr30": 421.7,
+        "mean_demand_jan_mar_gwh": 3645.0,
+        "peak_demand_gwh": 5074.0,
+        "mean_net_supply_jan_mar_gwh": 2866.0
+      },
+      "zentral_uplift_minus": {
+        "fill_2027_02_01": 19.3,
+        "fill_2027_04_01": 5.7,
+        "min_fill_pct": 4.7,
+        "min_fill_date": "2027-03-23",
+        "unmet_twh": 5.05,
+        "unmet_days": 13,
+        "max_daily_unmet_gwh": 815.0,
+        "unmet_jan_mar_twh": 5.05,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 2.53,
+          "mar": 2.53,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2319.0,
+        "demand_total_twh_dec23_apr30": 422.2,
+        "mean_demand_jan_mar_gwh": 3645.0,
+        "peak_demand_gwh": 5074.0,
+        "mean_net_supply_jan_mar_gwh": 2786.0
+      },
+      "zentral_uplift_plus": {
+        "fill_2027_02_01": 23.0,
+        "fill_2027_04_01": 11.2,
+        "min_fill_pct": 8.9,
+        "min_fill_date": "2027-03-10",
+        "unmet_twh": 0.0,
+        "unmet_days": 0,
+        "max_daily_unmet_gwh": 0.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2210.0,
+        "demand_total_twh_dec23_apr30": 422.2,
+        "mean_demand_jan_mar_gwh": 3645.0,
+        "peak_demand_gwh": 5074.0,
+        "mean_net_supply_jan_mar_gwh": 2946.0
+      },
+      "zentral_demand_level_no_correction": {
+        "fill_2027_02_01": 21.0,
+        "fill_2027_04_01": 7.6,
+        "min_fill_pct": 6.1,
+        "min_fill_date": "2027-03-11",
+        "unmet_twh": 1.24,
+        "unmet_days": 8,
+        "max_daily_unmet_gwh": 410.0,
+        "unmet_jan_mar_twh": 1.24,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.92,
+          "mar": 0.32,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2246.0,
+        "demand_total_twh_dec23_apr30": 423.1,
+        "mean_demand_jan_mar_gwh": 3653.0,
+        "peak_demand_gwh": 5082.0,
+        "mean_net_supply_jan_mar_gwh": 2866.0
+      },
+      "zentral_linear_demand": {
+        "fill_2027_02_01": 20.9,
+        "fill_2027_04_01": 7.7,
+        "min_fill_pct": 6.1,
+        "min_fill_date": "2027-03-11",
+        "unmet_twh": 1.32,
+        "unmet_days": 8,
+        "max_daily_unmet_gwh": 471.0,
+        "unmet_jan_mar_twh": 1.32,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 1.07,
+          "mar": 0.25,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2296.0,
+        "demand_total_twh_dec23_apr30": 423.1,
+        "mean_demand_jan_mar_gwh": 3649.0,
+        "peak_demand_gwh": 5142.0,
+        "mean_net_supply_jan_mar_gwh": 2866.0
+      },
+      "pessimistisch_w_cautious": {
+        "fill_2027_02_01": 18.7,
+        "fill_2027_04_01": 6.5,
+        "min_fill_pct": 5.6,
+        "min_fill_date": "2027-03-23",
+        "unmet_twh": 11.54,
+        "unmet_days": 24,
+        "max_daily_unmet_gwh": 1331.0,
+        "unmet_jan_mar_twh": 11.54,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.15,
+          "feb": 7.19,
+          "mar": 4.2,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2292.0,
+        "demand_total_twh_dec23_apr30": 422.2,
+        "mean_demand_jan_mar_gwh": 3645.0,
+        "peak_demand_gwh": 5074.0,
+        "mean_net_supply_jan_mar_gwh": 2746.0
+      },
+      "zentral_w_cautious": {
+        "fill_2027_02_01": 21.2,
+        "fill_2027_04_01": 9.3,
+        "min_fill_pct": 7.7,
+        "min_fill_date": "2027-03-11",
+        "unmet_twh": 4.55,
+        "unmet_days": 14,
+        "max_daily_unmet_gwh": 961.0,
+        "unmet_jan_mar_twh": 4.55,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 3.41,
+          "mar": 1.14,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2172.0,
+        "demand_total_twh_dec23_apr30": 422.2,
+        "mean_demand_jan_mar_gwh": 3645.0,
+        "peak_demand_gwh": 5074.0,
+        "mean_net_supply_jan_mar_gwh": 2866.0
+      },
+      "optimistisch_w_cautious": {
+        "fill_2027_02_01": 25.1,
+        "fill_2027_04_01": 18.5,
+        "min_fill_pct": 14.3,
+        "min_fill_date": "2027-03-09",
+        "unmet_twh": 0.15,
+        "unmet_days": 2,
+        "max_daily_unmet_gwh": 127.0,
+        "unmet_jan_mar_twh": 0.15,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.15,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2005.0,
+        "demand_total_twh_dec23_apr30": 422.2,
+        "mean_demand_jan_mar_gwh": 3645.0,
+        "peak_demand_gwh": 5074.0,
+        "mean_net_supply_jan_mar_gwh": 3166.0
+      },
+      "lng_squeeze_w_cautious": {
+        "fill_2027_02_01": 19.1,
+        "fill_2027_04_01": 5.9,
+        "min_fill_pct": 5.3,
+        "min_fill_date": "2027-03-23",
+        "unmet_twh": 13.16,
+        "unmet_days": 26,
+        "max_daily_unmet_gwh": 1397.0,
+        "unmet_jan_mar_twh": 13.16,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.19,
+          "feb": 7.97,
+          "mar": 5.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2358.0,
+        "demand_total_twh_dec23_apr30": 422.2,
+        "mean_demand_jan_mar_gwh": 3645.0,
+        "peak_demand_gwh": 5074.0,
+        "mean_net_supply_jan_mar_gwh": 2680.0
+      },
+      "norway_outage_w_cautious": {
+        "fill_2027_02_01": 18.5,
+        "fill_2027_04_01": 7.8,
+        "min_fill_pct": 6.2,
+        "min_fill_date": "2027-03-11",
+        "unmet_twh": 11.33,
+        "unmet_days": 25,
+        "max_daily_unmet_gwh": 1195.0,
+        "unmet_jan_mar_twh": 11.33,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 1.42,
+          "feb": 6.94,
+          "mar": 2.97,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2172.0,
+        "demand_total_twh_dec23_apr30": 422.2,
+        "mean_demand_jan_mar_gwh": 3645.0,
+        "peak_demand_gwh": 5074.0,
+        "mean_net_supply_jan_mar_gwh": 2750.0
+      },
+      "demand_response_w_cautious": {
+        "fill_2027_02_01": 23.9,
+        "fill_2027_04_01": 14.9,
+        "min_fill_pct": 12.0,
+        "min_fill_date": "2027-03-10",
+        "unmet_twh": 0.63,
+        "unmet_days": 3,
+        "max_daily_unmet_gwh": 323.0,
+        "unmet_jan_mar_twh": 0.63,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.63,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2005.0,
+        "demand_total_twh_dec23_apr30": 401.6,
+        "mean_demand_jan_mar_gwh": 3450.0,
+        "peak_demand_gwh": 4802.0,
+        "mean_net_supply_jan_mar_gwh": 2866.0
+      },
+      "pessimistisch_w_bottom_up": {
+        "fill_2027_02_01": 18.4,
+        "fill_2027_04_01": 3.5,
+        "min_fill_pct": 2.6,
+        "min_fill_date": "2027-03-23",
+        "unmet_twh": 4.22,
+        "unmet_days": 14,
+        "max_daily_unmet_gwh": 685.0,
+        "unmet_jan_mar_twh": 4.22,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 1.97,
+          "mar": 2.26,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2359.0,
+        "demand_total_twh_dec23_apr30": 422.2,
+        "mean_demand_jan_mar_gwh": 3645.0,
+        "peak_demand_gwh": 5074.0,
+        "mean_net_supply_jan_mar_gwh": 2746.0
+      },
+      "zentral_w_bottom_up": {
+        "fill_2027_02_01": 21.2,
+        "fill_2027_04_01": 7.5,
+        "min_fill_pct": 5.9,
+        "min_fill_date": "2027-03-11",
+        "unmet_twh": 0.1,
+        "unmet_days": 1,
+        "max_daily_unmet_gwh": 104.0,
+        "unmet_jan_mar_twh": 0.1,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.1,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2256.0,
+        "demand_total_twh_dec23_apr30": 422.2,
+        "mean_demand_jan_mar_gwh": 3645.0,
+        "peak_demand_gwh": 5074.0,
+        "mean_net_supply_jan_mar_gwh": 2866.0
+      },
+      "optimistisch_w_bottom_up": {
+        "fill_2027_02_01": 25.1,
+        "fill_2027_04_01": 18.5,
+        "min_fill_pct": 14.2,
+        "min_fill_date": "2027-03-09",
+        "unmet_twh": 0.0,
+        "unmet_days": 0,
+        "max_daily_unmet_gwh": 0.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2005.0,
+        "demand_total_twh_dec23_apr30": 422.2,
+        "mean_demand_jan_mar_gwh": 3645.0,
+        "peak_demand_gwh": 5074.0,
+        "mean_net_supply_jan_mar_gwh": 3166.0
+      },
+      "lng_squeeze_w_bottom_up": {
+        "fill_2027_02_01": 18.8,
+        "fill_2027_04_01": 3.1,
+        "min_fill_pct": 2.4,
+        "min_fill_date": "2027-03-23",
+        "unmet_twh": 6.08,
+        "unmet_days": 17,
+        "max_daily_unmet_gwh": 773.0,
+        "unmet_jan_mar_twh": 6.08,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 2.31,
+          "mar": 3.77,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2425.0,
+        "demand_total_twh_dec23_apr30": 422.2,
+        "mean_demand_jan_mar_gwh": 3645.0,
+        "peak_demand_gwh": 5074.0,
+        "mean_net_supply_jan_mar_gwh": 2680.0
+      },
+      "norway_outage_w_bottom_up": {
+        "fill_2027_02_01": 17.5,
+        "fill_2027_04_01": 4.5,
+        "min_fill_pct": 2.9,
+        "min_fill_date": "2027-03-11",
+        "unmet_twh": 3.23,
+        "unmet_days": 11,
+        "max_daily_unmet_gwh": 628.0,
+        "unmet_jan_mar_twh": 3.23,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 1.73,
+          "mar": 1.5,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2739.0,
+        "demand_total_twh_dec23_apr30": 422.2,
+        "mean_demand_jan_mar_gwh": 3645.0,
+        "peak_demand_gwh": 5074.0,
+        "mean_net_supply_jan_mar_gwh": 2750.0
+      },
+      "demand_response_w_bottom_up": {
+        "fill_2027_02_01": 23.9,
+        "fill_2027_04_01": 14.6,
+        "min_fill_pct": 11.7,
+        "min_fill_date": "2027-03-10",
+        "unmet_twh": 0.0,
+        "unmet_days": 0,
+        "max_daily_unmet_gwh": 0.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2017.0,
+        "demand_total_twh_dec23_apr30": 401.6,
+        "mean_demand_jan_mar_gwh": 3450.0,
+        "peak_demand_gwh": 4802.0,
+        "mean_net_supply_jan_mar_gwh": 2866.0
+      }
+    },
+    "very_cold_2012_13": {
+      "pessimistisch": {
+        "fill_2027_02_01": 23.3,
+        "fill_2027_04_01": 2.6,
+        "min_fill_pct": 2.3,
+        "min_fill_date": "2027-04-09",
+        "unmet_twh": 35.04,
+        "unmet_days": 40,
+        "max_daily_unmet_gwh": 1672.0,
+        "unmet_jan_mar_twh": 27.63,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 1.6,
+          "mar": 26.03,
+          "apr": 7.41
+        },
+        "peak_withdrawal_gwh": 2532.0,
+        "demand_total_twh_dec23_apr30": 464.9,
+        "mean_demand_jan_mar_gwh": 4069.0,
+        "peak_demand_gwh": 5194.0,
+        "mean_net_supply_jan_mar_gwh": 2721.0
+      },
+      "zentral": {
+        "fill_2027_02_01": 26.0,
+        "fill_2027_04_01": 3.2,
+        "min_fill_pct": 2.7,
+        "min_fill_date": "2027-04-09",
+        "unmet_twh": 20.97,
+        "unmet_days": 30,
+        "max_daily_unmet_gwh": 1346.0,
+        "unmet_jan_mar_twh": 15.46,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 15.46,
+          "apr": 5.52
+        },
+        "peak_withdrawal_gwh": 2412.0,
+        "demand_total_twh_dec23_apr30": 464.9,
+        "mean_demand_jan_mar_gwh": 4069.0,
+        "peak_demand_gwh": 5194.0,
+        "mean_net_supply_jan_mar_gwh": 2841.0
+      },
+      "optimistisch": {
+        "fill_2027_02_01": 29.9,
+        "fill_2027_04_01": 7.6,
+        "min_fill_pct": 6.2,
+        "min_fill_date": "2027-04-08",
+        "unmet_twh": 0.0,
+        "unmet_days": 0,
+        "max_daily_unmet_gwh": 0.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2112.0,
+        "demand_total_twh_dec23_apr30": 464.9,
+        "mean_demand_jan_mar_gwh": 4069.0,
+        "peak_demand_gwh": 5194.0,
+        "mean_net_supply_jan_mar_gwh": 3141.0
+      },
+      "lng_squeeze": {
+        "fill_2027_02_01": 23.6,
+        "fill_2027_04_01": 2.6,
+        "min_fill_pct": 2.3,
+        "min_fill_date": "2027-04-09",
+        "unmet_twh": 38.51,
+        "unmet_days": 40,
+        "max_daily_unmet_gwh": 1753.0,
+        "unmet_jan_mar_twh": 30.45,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 2.05,
+          "mar": 28.4,
+          "apr": 8.06
+        },
+        "peak_withdrawal_gwh": 2598.0,
+        "demand_total_twh_dec23_apr30": 464.9,
+        "mean_demand_jan_mar_gwh": 4069.0,
+        "peak_demand_gwh": 5194.0,
+        "mean_net_supply_jan_mar_gwh": 2655.0
+      },
+      "norway_outage": {
+        "fill_2027_02_01": 22.4,
+        "fill_2027_04_01": 2.6,
+        "min_fill_pct": 2.3,
+        "min_fill_date": "2027-04-09",
+        "unmet_twh": 30.67,
+        "unmet_days": 40,
+        "max_daily_unmet_gwh": 1549.0,
+        "unmet_jan_mar_twh": 24.35,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 1.35,
+          "mar": 23.0,
+          "apr": 6.32
+        },
+        "peak_withdrawal_gwh": 2912.0,
+        "demand_total_twh_dec23_apr30": 464.9,
+        "mean_demand_jan_mar_gwh": 4069.0,
+        "peak_demand_gwh": 5194.0,
+        "mean_net_supply_jan_mar_gwh": 2724.0
+      },
+      "demand_response": {
+        "fill_2027_02_01": 28.8,
+        "fill_2027_04_01": 5.4,
+        "min_fill_pct": 3.9,
+        "min_fill_date": "2027-04-09",
+        "unmet_twh": 2.72,
+        "unmet_days": 13,
+        "max_daily_unmet_gwh": 384.0,
+        "unmet_jan_mar_twh": 1.52,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 1.52,
+          "apr": 1.21
+        },
+        "peak_withdrawal_gwh": 2133.0,
+        "demand_total_twh_dec23_apr30": 441.3,
+        "mean_demand_jan_mar_gwh": 3851.0,
+        "peak_demand_gwh": 4915.0,
+        "mean_net_supply_jan_mar_gwh": 2841.0
+      },
+      "zentral_fc_p10": {
+        "fill_2027_02_01": 22.5,
+        "fill_2027_04_01": 2.7,
+        "min_fill_pct": 2.4,
+        "min_fill_date": "2027-04-09",
+        "unmet_twh": 29.08,
+        "unmet_days": 39,
+        "max_daily_unmet_gwh": 1528.0,
+        "unmet_jan_mar_twh": 22.85,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.95,
+          "mar": 21.91,
+          "apr": 6.23
+        },
+        "peak_withdrawal_gwh": 2412.0,
+        "demand_total_twh_dec23_apr30": 465.3,
+        "mean_demand_jan_mar_gwh": 4069.0,
+        "peak_demand_gwh": 5194.0,
+        "mean_net_supply_jan_mar_gwh": 2841.0
+      },
+      "zentral_fc_p90": {
+        "fill_2027_02_01": 29.1,
+        "fill_2027_04_01": 3.9,
+        "min_fill_pct": 3.0,
+        "min_fill_date": "2027-04-09",
+        "unmet_twh": 14.28,
+        "unmet_days": 28,
+        "max_daily_unmet_gwh": 1132.0,
+        "unmet_jan_mar_twh": 9.6,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 9.6,
+          "apr": 4.68
+        },
+        "peak_withdrawal_gwh": 2412.0,
+        "demand_total_twh_dec23_apr30": 464.4,
+        "mean_demand_jan_mar_gwh": 4069.0,
+        "peak_demand_gwh": 5194.0,
+        "mean_net_supply_jan_mar_gwh": 2841.0
+      },
+      "zentral_uplift_minus": {
+        "fill_2027_02_01": 24.2,
+        "fill_2027_04_01": 2.8,
+        "min_fill_pct": 2.4,
+        "min_fill_date": "2027-04-09",
+        "unmet_twh": 30.27,
+        "unmet_days": 38,
+        "max_daily_unmet_gwh": 1585.0,
+        "unmet_jan_mar_twh": 23.41,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.65,
+          "mar": 22.76,
+          "apr": 6.86
+        },
+        "peak_withdrawal_gwh": 2492.0,
+        "demand_total_twh_dec23_apr30": 464.9,
+        "mean_demand_jan_mar_gwh": 4069.0,
+        "peak_demand_gwh": 5194.0,
+        "mean_net_supply_jan_mar_gwh": 2761.0
+      },
+      "zentral_uplift_plus": {
+        "fill_2027_02_01": 27.9,
+        "fill_2027_04_01": 3.9,
+        "min_fill_pct": 3.0,
+        "min_fill_date": "2027-04-09",
+        "unmet_twh": 11.96,
+        "unmet_days": 23,
+        "max_daily_unmet_gwh": 1038.0,
+        "unmet_jan_mar_twh": 8.05,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 8.05,
+          "apr": 3.91
+        },
+        "peak_withdrawal_gwh": 2332.0,
+        "demand_total_twh_dec23_apr30": 464.9,
+        "mean_demand_jan_mar_gwh": 4069.0,
+        "peak_demand_gwh": 5194.0,
+        "mean_net_supply_jan_mar_gwh": 2921.0
+      },
+      "zentral_demand_level_no_correction": {
+        "fill_2027_02_01": 25.9,
+        "fill_2027_04_01": 3.2,
+        "min_fill_pct": 2.6,
+        "min_fill_date": "2027-04-09",
+        "unmet_twh": 21.82,
+        "unmet_days": 30,
+        "max_daily_unmet_gwh": 1371.0,
+        "unmet_jan_mar_twh": 16.17,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 16.17,
+          "apr": 5.65
+        },
+        "peak_withdrawal_gwh": 2419.0,
+        "demand_total_twh_dec23_apr30": 465.9,
+        "mean_demand_jan_mar_gwh": 4076.0,
+        "peak_demand_gwh": 5202.0,
+        "mean_net_supply_jan_mar_gwh": 2841.0
+      },
+      "zentral_linear_demand": {
+        "fill_2027_02_01": 25.7,
+        "fill_2027_04_01": 3.2,
+        "min_fill_pct": 2.6,
+        "min_fill_date": "2027-04-09",
+        "unmet_twh": 21.82,
+        "unmet_days": 30,
+        "max_daily_unmet_gwh": 1395.0,
+        "unmet_jan_mar_twh": 16.28,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 16.28,
+          "apr": 5.53
+        },
+        "peak_withdrawal_gwh": 2484.0,
+        "demand_total_twh_dec23_apr30": 466.0,
+        "mean_demand_jan_mar_gwh": 4080.0,
+        "peak_demand_gwh": 5266.0,
+        "mean_net_supply_jan_mar_gwh": 2841.0
+      },
+      "pessimistisch_w_cautious": {
+        "fill_2027_02_01": 23.3,
+        "fill_2027_04_01": 3.5,
+        "min_fill_pct": 3.0,
+        "min_fill_date": "2027-04-09",
+        "unmet_twh": 36.74,
+        "unmet_days": 50,
+        "max_daily_unmet_gwh": 1589.0,
+        "unmet_jan_mar_twh": 30.01,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.08,
+          "feb": 4.61,
+          "mar": 25.31,
+          "apr": 6.73
+        },
+        "peak_withdrawal_gwh": 2486.0,
+        "demand_total_twh_dec23_apr30": 464.9,
+        "mean_demand_jan_mar_gwh": 4069.0,
+        "peak_demand_gwh": 5194.0,
+        "mean_net_supply_jan_mar_gwh": 2721.0
+      },
+      "zentral_w_cautious": {
+        "fill_2027_02_01": 26.0,
+        "fill_2027_04_01": 4.3,
+        "min_fill_pct": 3.5,
+        "min_fill_date": "2027-04-09",
+        "unmet_twh": 23.15,
+        "unmet_days": 37,
+        "max_daily_unmet_gwh": 1320.0,
+        "unmet_jan_mar_twh": 18.26,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 1.49,
+          "mar": 16.77,
+          "apr": 4.89
+        },
+        "peak_withdrawal_gwh": 2412.0,
+        "demand_total_twh_dec23_apr30": 464.9,
+        "mean_demand_jan_mar_gwh": 4069.0,
+        "peak_demand_gwh": 5194.0,
+        "mean_net_supply_jan_mar_gwh": 2841.0
+      },
+      "optimistisch_w_cautious": {
+        "fill_2027_02_01": 29.9,
+        "fill_2027_04_01": 8.2,
+        "min_fill_pct": 6.7,
+        "min_fill_date": "2027-04-08",
+        "unmet_twh": 1.38,
+        "unmet_days": 8,
+        "max_daily_unmet_gwh": 367.0,
+        "unmet_jan_mar_twh": 1.25,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 1.25,
+          "apr": 0.12
+        },
+        "peak_withdrawal_gwh": 2112.0,
+        "demand_total_twh_dec23_apr30": 464.9,
+        "mean_demand_jan_mar_gwh": 4069.0,
+        "peak_demand_gwh": 5194.0,
+        "mean_net_supply_jan_mar_gwh": 3141.0
+      },
+      "lng_squeeze_w_cautious": {
+        "fill_2027_02_01": 23.7,
+        "fill_2027_04_01": 3.5,
+        "min_fill_pct": 3.0,
+        "min_fill_date": "2027-04-09",
+        "unmet_twh": 40.22,
+        "unmet_days": 55,
+        "max_daily_unmet_gwh": 1660.0,
+        "unmet_jan_mar_twh": 32.86,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.1,
+          "feb": 5.59,
+          "mar": 27.18,
+          "apr": 7.35
+        },
+        "peak_withdrawal_gwh": 2552.0,
+        "demand_total_twh_dec23_apr30": 464.9,
+        "mean_demand_jan_mar_gwh": 4069.0,
+        "peak_demand_gwh": 5194.0,
+        "mean_net_supply_jan_mar_gwh": 2655.0
+      },
+      "norway_outage_w_cautious": {
+        "fill_2027_02_01": 22.7,
+        "fill_2027_04_01": 3.6,
+        "min_fill_pct": 3.0,
+        "min_fill_date": "2027-04-09",
+        "unmet_twh": 32.38,
+        "unmet_days": 47,
+        "max_daily_unmet_gwh": 1467.0,
+        "unmet_jan_mar_twh": 26.74,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.73,
+          "feb": 3.75,
+          "mar": 22.25,
+          "apr": 5.64
+        },
+        "peak_withdrawal_gwh": 2837.0,
+        "demand_total_twh_dec23_apr30": 464.9,
+        "mean_demand_jan_mar_gwh": 4069.0,
+        "peak_demand_gwh": 5194.0,
+        "mean_net_supply_jan_mar_gwh": 2724.0
+      },
+      "demand_response_w_cautious": {
+        "fill_2027_02_01": 28.8,
+        "fill_2027_04_01": 6.5,
+        "min_fill_pct": 5.1,
+        "min_fill_date": "2027-04-09",
+        "unmet_twh": 5.59,
+        "unmet_days": 21,
+        "max_daily_unmet_gwh": 667.0,
+        "unmet_jan_mar_twh": 4.21,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 4.21,
+          "apr": 1.38
+        },
+        "peak_withdrawal_gwh": 2133.0,
+        "demand_total_twh_dec23_apr30": 441.3,
+        "mean_demand_jan_mar_gwh": 3851.0,
+        "peak_demand_gwh": 4915.0,
+        "mean_net_supply_jan_mar_gwh": 2841.0
+      },
+      "pessimistisch_w_bottom_up": {
+        "fill_2027_02_01": 23.3,
+        "fill_2027_04_01": 2.1,
+        "min_fill_pct": 2.0,
+        "min_fill_date": "2027-04-09",
+        "unmet_twh": 34.26,
+        "unmet_days": 34,
+        "max_daily_unmet_gwh": 1797.0,
+        "unmet_jan_mar_twh": 26.17,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.3,
+          "mar": 25.87,
+          "apr": 8.09
+        },
+        "peak_withdrawal_gwh": 2532.0,
+        "demand_total_twh_dec23_apr30": 464.9,
+        "mean_demand_jan_mar_gwh": 4069.0,
+        "peak_demand_gwh": 5194.0,
+        "mean_net_supply_jan_mar_gwh": 2721.0
+      },
+      "zentral_w_bottom_up": {
+        "fill_2027_02_01": 26.0,
+        "fill_2027_04_01": 2.2,
+        "min_fill_pct": 2.1,
+        "min_fill_date": "2027-04-09",
+        "unmet_twh": 19.5,
+        "unmet_days": 29,
+        "max_daily_unmet_gwh": 1429.0,
+        "unmet_jan_mar_twh": 12.88,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 12.88,
+          "apr": 6.62
+        },
+        "peak_withdrawal_gwh": 2412.0,
+        "demand_total_twh_dec23_apr30": 464.9,
+        "mean_demand_jan_mar_gwh": 4069.0,
+        "peak_demand_gwh": 5194.0,
+        "mean_net_supply_jan_mar_gwh": 2841.0
+      },
+      "optimistisch_w_bottom_up": {
+        "fill_2027_02_01": 29.9,
+        "fill_2027_04_01": 7.6,
+        "min_fill_pct": 6.2,
+        "min_fill_date": "2027-04-08",
+        "unmet_twh": 0.0,
+        "unmet_days": 0,
+        "max_daily_unmet_gwh": 0.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2112.0,
+        "demand_total_twh_dec23_apr30": 464.9,
+        "mean_demand_jan_mar_gwh": 4069.0,
+        "peak_demand_gwh": 5194.0,
+        "mean_net_supply_jan_mar_gwh": 3141.0
+      },
+      "lng_squeeze_w_bottom_up": {
+        "fill_2027_02_01": 23.6,
+        "fill_2027_04_01": 2.0,
+        "min_fill_pct": 2.0,
+        "min_fill_date": "2027-04-09",
+        "unmet_twh": 37.78,
+        "unmet_days": 37,
+        "max_daily_unmet_gwh": 1877.0,
+        "unmet_jan_mar_twh": 29.07,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.58,
+          "mar": 28.49,
+          "apr": 8.71
+        },
+        "peak_withdrawal_gwh": 2598.0,
+        "demand_total_twh_dec23_apr30": 464.9,
+        "mean_demand_jan_mar_gwh": 4069.0,
+        "peak_demand_gwh": 5194.0,
+        "mean_net_supply_jan_mar_gwh": 2655.0
+      },
+      "norway_outage_w_bottom_up": {
+        "fill_2027_02_01": 22.4,
+        "fill_2027_04_01": 2.1,
+        "min_fill_pct": 2.0,
+        "min_fill_date": "2027-04-09",
+        "unmet_twh": 29.89,
+        "unmet_days": 32,
+        "max_daily_unmet_gwh": 1669.0,
+        "unmet_jan_mar_twh": 22.88,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.14,
+          "mar": 22.75,
+          "apr": 7.0
+        },
+        "peak_withdrawal_gwh": 2912.0,
+        "demand_total_twh_dec23_apr30": 464.9,
+        "mean_demand_jan_mar_gwh": 4069.0,
+        "peak_demand_gwh": 5194.0,
+        "mean_net_supply_jan_mar_gwh": 2724.0
+      },
+      "demand_response_w_bottom_up": {
+        "fill_2027_02_01": 28.8,
+        "fill_2027_04_01": 4.6,
+        "min_fill_pct": 2.9,
+        "min_fill_date": "2027-04-09",
+        "unmet_twh": 0.2,
+        "unmet_days": 3,
+        "max_daily_unmet_gwh": 95.0,
+        "unmet_jan_mar_twh": 0.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 0.0,
+          "mar": 0.0,
+          "apr": 0.2
+        },
+        "peak_withdrawal_gwh": 2133.0,
+        "demand_total_twh_dec23_apr30": 441.3,
+        "mean_demand_jan_mar_gwh": 3851.0,
+        "peak_demand_gwh": 4915.0,
+        "mean_net_supply_jan_mar_gwh": 2841.0
+      }
+    },
+    "extreme_coldest": {
+      "pessimistisch": {
+        "fill_2027_02_01": 7.2,
+        "fill_2027_04_01": 2.9,
+        "min_fill_pct": 2.4,
+        "min_fill_date": "2027-03-06",
+        "unmet_twh": 59.84,
+        "unmet_days": 59,
+        "max_daily_unmet_gwh": 2209.0,
+        "unmet_jan_mar_twh": 59.63,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 7.67,
+          "feb": 41.13,
+          "mar": 10.84,
+          "apr": 0.21
+        },
+        "peak_withdrawal_gwh": 3184.0,
+        "demand_total_twh_dec23_apr30": 478.9,
+        "mean_demand_jan_mar_gwh": 4202.0,
+        "peak_demand_gwh": 5810.0,
+        "mean_net_supply_jan_mar_gwh": 2712.0
+      },
+      "zentral": {
+        "fill_2027_02_01": 8.2,
+        "fill_2027_04_01": 3.6,
+        "min_fill_pct": 2.5,
+        "min_fill_date": "2027-03-06",
+        "unmet_twh": 47.63,
+        "unmet_days": 45,
+        "max_daily_unmet_gwh": 2055.0,
+        "unmet_jan_mar_twh": 47.63,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 3.61,
+          "feb": 35.42,
+          "mar": 8.6,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 3064.0,
+        "demand_total_twh_dec23_apr30": 478.9,
+        "mean_demand_jan_mar_gwh": 4202.0,
+        "peak_demand_gwh": 5810.0,
+        "mean_net_supply_jan_mar_gwh": 2832.0
+      },
+      "optimistisch": {
+        "fill_2027_02_01": 10.6,
+        "fill_2027_04_01": 6.3,
+        "min_fill_pct": 2.7,
+        "min_fill_date": "2027-03-05",
+        "unmet_twh": 27.01,
+        "unmet_days": 34,
+        "max_daily_unmet_gwh": 1672.0,
+        "unmet_jan_mar_twh": 27.01,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.53,
+          "feb": 21.56,
+          "mar": 4.92,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2764.0,
+        "demand_total_twh_dec23_apr30": 478.9,
+        "mean_demand_jan_mar_gwh": 4202.0,
+        "peak_demand_gwh": 5810.0,
+        "mean_net_supply_jan_mar_gwh": 3132.0
+      },
+      "lng_squeeze": {
+        "fill_2027_02_01": 7.5,
+        "fill_2027_04_01": 2.6,
+        "min_fill_pct": 2.3,
+        "min_fill_date": "2027-03-25",
+        "unmet_twh": 62.33,
+        "unmet_days": 61,
+        "max_daily_unmet_gwh": 2265.0,
+        "unmet_jan_mar_twh": 61.9,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 7.47,
+          "feb": 42.31,
+          "mar": 12.13,
+          "apr": 0.43
+        },
+        "peak_withdrawal_gwh": 3250.0,
+        "demand_total_twh_dec23_apr30": 478.9,
+        "mean_demand_jan_mar_gwh": 4202.0,
+        "peak_demand_gwh": 5810.0,
+        "mean_net_supply_jan_mar_gwh": 2646.0
+      },
+      "norway_outage": {
+        "fill_2027_02_01": 7.8,
+        "fill_2027_04_01": 3.6,
+        "min_fill_pct": 2.5,
+        "min_fill_date": "2027-03-06",
+        "unmet_twh": 58.06,
+        "unmet_days": 52,
+        "max_daily_unmet_gwh": 2272.0,
+        "unmet_jan_mar_twh": 58.06,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 10.9,
+          "feb": 38.49,
+          "mar": 8.67,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 3275.0,
+        "demand_total_twh_dec23_apr30": 478.9,
+        "mean_demand_jan_mar_gwh": 4202.0,
+        "peak_demand_gwh": 5810.0,
+        "mean_net_supply_jan_mar_gwh": 2715.0
+      },
+      "demand_response": {
+        "fill_2027_02_01": 10.2,
+        "fill_2027_04_01": 4.9,
+        "min_fill_pct": 2.7,
+        "min_fill_date": "2027-03-05",
+        "unmet_twh": 30.4,
+        "unmet_days": 38,
+        "max_daily_unmet_gwh": 1713.0,
+        "unmet_jan_mar_twh": 30.4,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.71,
+          "feb": 23.82,
+          "mar": 5.87,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2752.0,
+        "demand_total_twh_dec23_apr30": 455.5,
+        "mean_demand_jan_mar_gwh": 3976.0,
+        "peak_demand_gwh": 5498.0,
+        "mean_net_supply_jan_mar_gwh": 2832.0
+      },
+      "zentral_fc_p10": {
+        "fill_2027_02_01": 6.7,
+        "fill_2027_04_01": 3.5,
+        "min_fill_pct": 2.4,
+        "min_fill_date": "2027-03-06",
+        "unmet_twh": 56.18,
+        "unmet_days": 52,
+        "max_daily_unmet_gwh": 2108.0,
+        "unmet_jan_mar_twh": 56.18,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 8.26,
+          "feb": 39.08,
+          "mar": 8.84,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 3064.0,
+        "demand_total_twh_dec23_apr30": 479.2,
+        "mean_demand_jan_mar_gwh": 4202.0,
+        "peak_demand_gwh": 5810.0,
+        "mean_net_supply_jan_mar_gwh": 2832.0
+      },
+      "zentral_fc_p90": {
+        "fill_2027_02_01": 10.2,
+        "fill_2027_04_01": 3.7,
+        "min_fill_pct": 2.7,
+        "min_fill_date": "2027-03-06",
+        "unmet_twh": 40.46,
+        "unmet_days": 40,
+        "max_daily_unmet_gwh": 1986.0,
+        "unmet_jan_mar_twh": 40.46,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 1.36,
+          "feb": 30.81,
+          "mar": 8.28,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 3064.0,
+        "demand_total_twh_dec23_apr30": 478.5,
+        "mean_demand_jan_mar_gwh": 4202.0,
+        "peak_demand_gwh": 5810.0,
+        "mean_net_supply_jan_mar_gwh": 2832.0
+      },
+      "zentral_uplift_minus": {
+        "fill_2027_02_01": 7.5,
+        "fill_2027_04_01": 3.1,
+        "min_fill_pct": 2.4,
+        "min_fill_date": "2027-03-06",
+        "unmet_twh": 55.59,
+        "unmet_days": 56,
+        "max_daily_unmet_gwh": 2160.0,
+        "unmet_jan_mar_twh": 55.53,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 6.15,
+          "feb": 39.37,
+          "mar": 10.01,
+          "apr": 0.06
+        },
+        "peak_withdrawal_gwh": 3144.0,
+        "demand_total_twh_dec23_apr30": 478.9,
+        "mean_demand_jan_mar_gwh": 4202.0,
+        "peak_demand_gwh": 5810.0,
+        "mean_net_supply_jan_mar_gwh": 2752.0
+      },
+      "zentral_uplift_plus": {
+        "fill_2027_02_01": 9.2,
+        "fill_2027_04_01": 4.3,
+        "min_fill_pct": 2.6,
+        "min_fill_date": "2027-03-05",
+        "unmet_twh": 40.06,
+        "unmet_days": 41,
+        "max_daily_unmet_gwh": 1940.0,
+        "unmet_jan_mar_twh": 40.06,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 1.78,
+          "feb": 30.84,
+          "mar": 7.43,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2984.0,
+        "demand_total_twh_dec23_apr30": 478.9,
+        "mean_demand_jan_mar_gwh": 4202.0,
+        "peak_demand_gwh": 5810.0,
+        "mean_net_supply_jan_mar_gwh": 2912.0
+      },
+      "zentral_demand_level_no_correction": {
+        "fill_2027_02_01": 8.2,
+        "fill_2027_04_01": 3.5,
+        "min_fill_pct": 2.5,
+        "min_fill_date": "2027-03-06",
+        "unmet_twh": 48.33,
+        "unmet_days": 46,
+        "max_daily_unmet_gwh": 2065.0,
+        "unmet_jan_mar_twh": 48.33,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 3.81,
+          "feb": 35.81,
+          "mar": 8.71,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 3072.0,
+        "demand_total_twh_dec23_apr30": 479.9,
+        "mean_demand_jan_mar_gwh": 4209.0,
+        "peak_demand_gwh": 5818.0,
+        "mean_net_supply_jan_mar_gwh": 2832.0
+      },
+      "zentral_linear_demand": {
+        "fill_2027_02_01": 7.9,
+        "fill_2027_04_01": 3.6,
+        "min_fill_pct": 2.5,
+        "min_fill_date": "2027-03-06",
+        "unmet_twh": 51.01,
+        "unmet_days": 47,
+        "max_daily_unmet_gwh": 2131.0,
+        "unmet_jan_mar_twh": 51.01,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 5.15,
+          "feb": 37.19,
+          "mar": 8.67,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 3193.0,
+        "demand_total_twh_dec23_apr30": 482.5,
+        "mean_demand_jan_mar_gwh": 4233.0,
+        "peak_demand_gwh": 5939.0,
+        "mean_net_supply_jan_mar_gwh": 2832.0
+      },
+      "pessimistisch_w_cautious": {
+        "fill_2027_02_01": 10.7,
+        "fill_2027_04_01": 3.7,
+        "min_fill_pct": 3.3,
+        "min_fill_date": "2027-03-25",
+        "unmet_twh": 61.86,
+        "unmet_days": 63,
+        "max_daily_unmet_gwh": 2037.0,
+        "unmet_jan_mar_twh": 61.76,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 16.32,
+          "feb": 36.17,
+          "mar": 9.26,
+          "apr": 0.1
+        },
+        "peak_withdrawal_gwh": 2462.0,
+        "demand_total_twh_dec23_apr30": 478.9,
+        "mean_demand_jan_mar_gwh": 4202.0,
+        "peak_demand_gwh": 5810.0,
+        "mean_net_supply_jan_mar_gwh": 2712.0
+      },
+      "zentral_w_cautious": {
+        "fill_2027_02_01": 11.5,
+        "fill_2027_04_01": 4.7,
+        "min_fill_pct": 3.8,
+        "min_fill_date": "2027-03-06",
+        "unmet_twh": 50.43,
+        "unmet_days": 58,
+        "max_daily_unmet_gwh": 1886.0,
+        "unmet_jan_mar_twh": 50.43,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 11.53,
+          "feb": 31.36,
+          "mar": 7.54,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2555.0,
+        "demand_total_twh_dec23_apr30": 478.9,
+        "mean_demand_jan_mar_gwh": 4202.0,
+        "peak_demand_gwh": 5810.0,
+        "mean_net_supply_jan_mar_gwh": 2832.0
+      },
+      "optimistisch_w_cautious": {
+        "fill_2027_02_01": 12.6,
+        "fill_2027_04_01": 7.6,
+        "min_fill_pct": 4.0,
+        "min_fill_date": "2027-03-05",
+        "unmet_twh": 30.23,
+        "unmet_days": 44,
+        "max_daily_unmet_gwh": 1536.0,
+        "unmet_jan_mar_twh": 30.23,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 5.05,
+          "feb": 20.9,
+          "mar": 4.28,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2578.0,
+        "demand_total_twh_dec23_apr30": 478.9,
+        "mean_demand_jan_mar_gwh": 4202.0,
+        "peak_demand_gwh": 5810.0,
+        "mean_net_supply_jan_mar_gwh": 3132.0
+      },
+      "lng_squeeze_w_cautious": {
+        "fill_2027_02_01": 11.1,
+        "fill_2027_04_01": 3.4,
+        "min_fill_pct": 3.1,
+        "min_fill_date": "2027-03-25",
+        "unmet_twh": 64.22,
+        "unmet_days": 66,
+        "max_daily_unmet_gwh": 2085.0,
+        "unmet_jan_mar_twh": 63.91,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 16.44,
+          "feb": 37.21,
+          "mar": 10.26,
+          "apr": 0.31
+        },
+        "peak_withdrawal_gwh": 2488.0,
+        "demand_total_twh_dec23_apr30": 478.9,
+        "mean_demand_jan_mar_gwh": 4202.0,
+        "peak_demand_gwh": 5810.0,
+        "mean_net_supply_jan_mar_gwh": 2646.0
+      },
+      "norway_outage_w_cautious": {
+        "fill_2027_02_01": 11.5,
+        "fill_2027_04_01": 4.7,
+        "min_fill_pct": 3.8,
+        "min_fill_date": "2027-03-06",
+        "unmet_twh": 60.93,
+        "unmet_days": 58,
+        "max_daily_unmet_gwh": 2199.0,
+        "unmet_jan_mar_twh": 60.93,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 20.03,
+          "feb": 33.36,
+          "mar": 7.54,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2555.0,
+        "demand_total_twh_dec23_apr30": 478.9,
+        "mean_demand_jan_mar_gwh": 4202.0,
+        "peak_demand_gwh": 5810.0,
+        "mean_net_supply_jan_mar_gwh": 2715.0
+      },
+      "demand_response_w_cautious": {
+        "fill_2027_02_01": 12.3,
+        "fill_2027_04_01": 6.1,
+        "min_fill_pct": 4.0,
+        "min_fill_date": "2027-03-05",
+        "unmet_twh": 33.43,
+        "unmet_days": 48,
+        "max_daily_unmet_gwh": 1579.0,
+        "unmet_jan_mar_twh": 33.43,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 5.41,
+          "feb": 22.88,
+          "mar": 5.14,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2558.0,
+        "demand_total_twh_dec23_apr30": 455.5,
+        "mean_demand_jan_mar_gwh": 3976.0,
+        "peak_demand_gwh": 5498.0,
+        "mean_net_supply_jan_mar_gwh": 2832.0
+      },
+      "pessimistisch_w_bottom_up": {
+        "fill_2027_02_01": 6.0,
+        "fill_2027_04_01": 2.5,
+        "min_fill_pct": 2.0,
+        "min_fill_date": "2027-03-06",
+        "unmet_twh": 58.96,
+        "unmet_days": 55,
+        "max_daily_unmet_gwh": 2344.0,
+        "unmet_jan_mar_twh": 58.85,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 4.81,
+          "feb": 42.49,
+          "mar": 11.56,
+          "apr": 0.1
+        },
+        "peak_withdrawal_gwh": 3184.0,
+        "demand_total_twh_dec23_apr30": 478.9,
+        "mean_demand_jan_mar_gwh": 4202.0,
+        "peak_demand_gwh": 5810.0,
+        "mean_net_supply_jan_mar_gwh": 2712.0
+      },
+      "zentral_w_bottom_up": {
+        "fill_2027_02_01": 7.4,
+        "fill_2027_04_01": 3.1,
+        "min_fill_pct": 2.0,
+        "min_fill_date": "2027-03-06",
+        "unmet_twh": 46.34,
+        "unmet_days": 46,
+        "max_daily_unmet_gwh": 2201.0,
+        "unmet_jan_mar_twh": 46.34,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 1.93,
+          "feb": 35.35,
+          "mar": 9.06,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 3064.0,
+        "demand_total_twh_dec23_apr30": 478.9,
+        "mean_demand_jan_mar_gwh": 4202.0,
+        "peak_demand_gwh": 5810.0,
+        "mean_net_supply_jan_mar_gwh": 2832.0
+      },
+      "optimistisch_w_bottom_up": {
+        "fill_2027_02_01": 10.3,
+        "fill_2027_04_01": 5.6,
+        "min_fill_pct": 2.1,
+        "min_fill_date": "2027-03-05",
+        "unmet_twh": 25.34,
+        "unmet_days": 33,
+        "max_daily_unmet_gwh": 1833.0,
+        "unmet_jan_mar_twh": 25.34,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.15,
+          "feb": 19.63,
+          "mar": 5.57,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2764.0,
+        "demand_total_twh_dec23_apr30": 478.9,
+        "mean_demand_jan_mar_gwh": 4202.0,
+        "peak_demand_gwh": 5810.0,
+        "mean_net_supply_jan_mar_gwh": 3132.0
+      },
+      "lng_squeeze_w_bottom_up": {
+        "fill_2027_02_01": 6.3,
+        "fill_2027_04_01": 2.3,
+        "min_fill_pct": 2.0,
+        "min_fill_date": "2027-03-06",
+        "unmet_twh": 61.62,
+        "unmet_days": 58,
+        "max_daily_unmet_gwh": 2405.0,
+        "unmet_jan_mar_twh": 61.23,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 4.75,
+          "feb": 43.45,
+          "mar": 13.03,
+          "apr": 0.39
+        },
+        "peak_withdrawal_gwh": 3250.0,
+        "demand_total_twh_dec23_apr30": 478.9,
+        "mean_demand_jan_mar_gwh": 4202.0,
+        "peak_demand_gwh": 5810.0,
+        "mean_net_supply_jan_mar_gwh": 2646.0
+      },
+      "norway_outage_w_bottom_up": {
+        "fill_2027_02_01": 6.5,
+        "fill_2027_04_01": 3.1,
+        "min_fill_pct": 2.0,
+        "min_fill_date": "2027-03-06",
+        "unmet_twh": 56.83,
+        "unmet_days": 52,
+        "max_daily_unmet_gwh": 2217.0,
+        "unmet_jan_mar_twh": 56.83,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 7.91,
+          "feb": 39.83,
+          "mar": 9.1,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 3275.0,
+        "demand_total_twh_dec23_apr30": 478.9,
+        "mean_demand_jan_mar_gwh": 4202.0,
+        "peak_demand_gwh": 5810.0,
+        "mean_net_supply_jan_mar_gwh": 2715.0
+      },
+      "demand_response_w_bottom_up": {
+        "fill_2027_02_01": 9.9,
+        "fill_2027_04_01": 4.1,
+        "min_fill_pct": 2.1,
+        "min_fill_date": "2027-03-05",
+        "unmet_twh": 28.47,
+        "unmet_days": 36,
+        "max_daily_unmet_gwh": 1876.0,
+        "unmet_jan_mar_twh": 28.47,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.22,
+          "feb": 22.07,
+          "mar": 6.18,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2752.0,
+        "demand_total_twh_dec23_apr30": 455.5,
+        "mean_demand_jan_mar_gwh": 3976.0,
+        "peak_demand_gwh": 5498.0,
+        "mean_net_supply_jan_mar_gwh": 2832.0
+      }
+    },
+    "coldsnap_stress": {
+      "pessimistisch": {
+        "fill_2027_02_01": 18.4,
+        "fill_2027_04_01": 3.8,
+        "min_fill_pct": 2.9,
+        "min_fill_date": "2027-03-12",
+        "unmet_twh": 35.15,
+        "unmet_days": 40,
+        "max_daily_unmet_gwh": 1804.0,
+        "unmet_jan_mar_twh": 35.15,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 26.66,
+          "mar": 8.49,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2582.0,
+        "demand_total_twh_dec23_apr30": 450.6,
+        "mean_demand_jan_mar_gwh": 3961.0,
+        "peak_demand_gwh": 6251.0,
+        "mean_net_supply_jan_mar_gwh": 2727.0
+      },
+      "zentral": {
+        "fill_2027_02_01": 21.2,
+        "fill_2027_04_01": 4.9,
+        "min_fill_pct": 3.2,
+        "min_fill_date": "2027-03-11",
+        "unmet_twh": 23.78,
+        "unmet_days": 37,
+        "max_daily_unmet_gwh": 1510.0,
+        "unmet_jan_mar_twh": 23.78,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 17.77,
+          "mar": 6.01,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2819.0,
+        "demand_total_twh_dec23_apr30": 450.6,
+        "mean_demand_jan_mar_gwh": 3961.0,
+        "peak_demand_gwh": 6251.0,
+        "mean_net_supply_jan_mar_gwh": 2847.0
+      },
+      "optimistisch": {
+        "fill_2027_02_01": 25.1,
+        "fill_2027_04_01": 8.6,
+        "min_fill_pct": 4.3,
+        "min_fill_date": "2027-03-09",
+        "unmet_twh": 5.6,
+        "unmet_days": 19,
+        "max_daily_unmet_gwh": 828.0,
+        "unmet_jan_mar_twh": 5.6,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 4.28,
+          "mar": 1.32,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2795.0,
+        "demand_total_twh_dec23_apr30": 450.6,
+        "mean_demand_jan_mar_gwh": 3961.0,
+        "peak_demand_gwh": 6251.0,
+        "mean_net_supply_jan_mar_gwh": 3147.0
+      },
+      "lng_squeeze": {
+        "fill_2027_02_01": 18.8,
+        "fill_2027_04_01": 3.5,
+        "min_fill_pct": 2.8,
+        "min_fill_date": "2027-03-23",
+        "unmet_twh": 37.23,
+        "unmet_days": 42,
+        "max_daily_unmet_gwh": 1832.0,
+        "unmet_jan_mar_twh": 37.23,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 27.68,
+          "mar": 9.55,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2648.0,
+        "demand_total_twh_dec23_apr30": 450.6,
+        "mean_demand_jan_mar_gwh": 3961.0,
+        "peak_demand_gwh": 6251.0,
+        "mean_net_supply_jan_mar_gwh": 2661.0
+      },
+      "norway_outage": {
+        "fill_2027_02_01": 17.5,
+        "fill_2027_04_01": 4.6,
+        "min_fill_pct": 2.9,
+        "min_fill_date": "2027-03-11",
+        "unmet_twh": 33.67,
+        "unmet_days": 39,
+        "max_daily_unmet_gwh": 1784.0,
+        "unmet_jan_mar_twh": 33.67,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 26.74,
+          "mar": 6.93,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2705.0,
+        "demand_total_twh_dec23_apr30": 450.6,
+        "mean_demand_jan_mar_gwh": 3961.0,
+        "peak_demand_gwh": 6251.0,
+        "mean_net_supply_jan_mar_gwh": 2730.0
+      },
+      "demand_response": {
+        "fill_2027_02_01": 23.9,
+        "fill_2027_04_01": 6.7,
+        "min_fill_pct": 3.8,
+        "min_fill_date": "2027-03-10",
+        "unmet_twh": 9.14,
+        "unmet_days": 21,
+        "max_daily_unmet_gwh": 989.0,
+        "unmet_jan_mar_twh": 9.14,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 6.36,
+          "mar": 2.78,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2657.0,
+        "demand_total_twh_dec23_apr30": 428.5,
+        "mean_demand_jan_mar_gwh": 3748.0,
+        "peak_demand_gwh": 5915.0,
+        "mean_net_supply_jan_mar_gwh": 2847.0
+      },
+      "zentral_fc_p10": {
+        "fill_2027_02_01": 17.6,
+        "fill_2027_04_01": 4.6,
+        "min_fill_pct": 2.9,
+        "min_fill_date": "2027-03-11",
+        "unmet_twh": 32.0,
+        "unmet_days": 38,
+        "max_daily_unmet_gwh": 1770.0,
+        "unmet_jan_mar_twh": 32.0,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 25.1,
+          "mar": 6.9,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2462.0,
+        "demand_total_twh_dec23_apr30": 450.9,
+        "mean_demand_jan_mar_gwh": 3961.0,
+        "peak_demand_gwh": 6251.0,
+        "mean_net_supply_jan_mar_gwh": 2847.0
+      },
+      "zentral_fc_p90": {
+        "fill_2027_02_01": 24.2,
+        "fill_2027_04_01": 5.1,
+        "min_fill_pct": 3.5,
+        "min_fill_date": "2027-03-11",
+        "unmet_twh": 16.86,
+        "unmet_days": 32,
+        "max_daily_unmet_gwh": 1340.0,
+        "unmet_jan_mar_twh": 16.86,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 11.73,
+          "mar": 5.14,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2957.0,
+        "demand_total_twh_dec23_apr30": 450.0,
+        "mean_demand_jan_mar_gwh": 3961.0,
+        "peak_demand_gwh": 6251.0,
+        "mean_net_supply_jan_mar_gwh": 2847.0
+      },
+      "zentral_uplift_minus": {
+        "fill_2027_02_01": 19.3,
+        "fill_2027_04_01": 4.2,
+        "min_fill_pct": 3.0,
+        "min_fill_date": "2027-03-11",
+        "unmet_twh": 31.31,
+        "unmet_days": 39,
+        "max_daily_unmet_gwh": 1686.0,
+        "unmet_jan_mar_twh": 31.31,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 23.67,
+          "mar": 7.64,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2697.0,
+        "demand_total_twh_dec23_apr30": 450.6,
+        "mean_demand_jan_mar_gwh": 3961.0,
+        "peak_demand_gwh": 6251.0,
+        "mean_net_supply_jan_mar_gwh": 2767.0
+      },
+      "zentral_uplift_plus": {
+        "fill_2027_02_01": 23.0,
+        "fill_2027_04_01": 5.8,
+        "min_fill_pct": 3.5,
+        "min_fill_date": "2027-03-10",
+        "unmet_twh": 16.69,
+        "unmet_days": 30,
+        "max_daily_unmet_gwh": 1324.0,
+        "unmet_jan_mar_twh": 16.69,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 12.04,
+          "mar": 4.65,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2877.0,
+        "demand_total_twh_dec23_apr30": 450.6,
+        "mean_demand_jan_mar_gwh": 3961.0,
+        "peak_demand_gwh": 6251.0,
+        "mean_net_supply_jan_mar_gwh": 2927.0
+      },
+      "zentral_demand_level_no_correction": {
+        "fill_2027_02_01": 21.0,
+        "fill_2027_04_01": 4.8,
+        "min_fill_pct": 3.2,
+        "min_fill_date": "2027-03-11",
+        "unmet_twh": 24.47,
+        "unmet_days": 37,
+        "max_daily_unmet_gwh": 1527.0,
+        "unmet_jan_mar_twh": 24.47,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 18.31,
+          "mar": 6.16,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2792.0,
+        "demand_total_twh_dec23_apr30": 451.5,
+        "mean_demand_jan_mar_gwh": 3968.0,
+        "peak_demand_gwh": 6258.0,
+        "mean_net_supply_jan_mar_gwh": 2847.0
+      },
+      "zentral_linear_demand": {
+        "fill_2027_02_01": 21.0,
+        "fill_2027_04_01": 4.8,
+        "min_fill_pct": 3.2,
+        "min_fill_date": "2027-03-11",
+        "unmet_twh": 26.09,
+        "unmet_days": 37,
+        "max_daily_unmet_gwh": 1593.0,
+        "unmet_jan_mar_twh": 26.09,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 20.07,
+          "mar": 6.03,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2775.0,
+        "demand_total_twh_dec23_apr30": 453.1,
+        "mean_demand_jan_mar_gwh": 3983.0,
+        "peak_demand_gwh": 6431.0,
+        "mean_net_supply_jan_mar_gwh": 2847.0
+      },
+      "pessimistisch_w_cautious": {
+        "fill_2027_02_01": 18.7,
+        "fill_2027_04_01": 5.3,
+        "min_fill_pct": 4.4,
+        "min_fill_date": "2027-03-23",
+        "unmet_twh": 38.74,
+        "unmet_days": 42,
+        "max_daily_unmet_gwh": 2233.0,
+        "unmet_jan_mar_twh": 38.74,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.15,
+          "feb": 32.01,
+          "mar": 6.58,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2292.0,
+        "demand_total_twh_dec23_apr30": 450.6,
+        "mean_demand_jan_mar_gwh": 3961.0,
+        "peak_demand_gwh": 6251.0,
+        "mean_net_supply_jan_mar_gwh": 2727.0
+      },
+      "zentral_w_cautious": {
+        "fill_2027_02_01": 21.2,
+        "fill_2027_04_01": 6.8,
+        "min_fill_pct": 5.2,
+        "min_fill_date": "2027-03-11",
+        "unmet_twh": 28.51,
+        "unmet_days": 36,
+        "max_daily_unmet_gwh": 1929.0,
+        "unmet_jan_mar_twh": 28.51,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 24.21,
+          "mar": 4.31,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2172.0,
+        "demand_total_twh_dec23_apr30": 450.6,
+        "mean_demand_jan_mar_gwh": 3961.0,
+        "peak_demand_gwh": 6251.0,
+        "mean_net_supply_jan_mar_gwh": 2847.0
+      },
+      "optimistisch_w_cautious": {
+        "fill_2027_02_01": 25.1,
+        "fill_2027_04_01": 11.1,
+        "min_fill_pct": 6.8,
+        "min_fill_date": "2027-03-09",
+        "unmet_twh": 11.81,
+        "unmet_days": 21,
+        "max_daily_unmet_gwh": 1347.0,
+        "unmet_jan_mar_twh": 11.81,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 11.35,
+          "mar": 0.46,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2277.0,
+        "demand_total_twh_dec23_apr30": 450.6,
+        "mean_demand_jan_mar_gwh": 3961.0,
+        "peak_demand_gwh": 6251.0,
+        "mean_net_supply_jan_mar_gwh": 3147.0
+      },
+      "lng_squeeze_w_cautious": {
+        "fill_2027_02_01": 19.1,
+        "fill_2027_04_01": 4.9,
+        "min_fill_pct": 4.2,
+        "min_fill_date": "2027-03-23",
+        "unmet_twh": 40.72,
+        "unmet_days": 44,
+        "max_daily_unmet_gwh": 2271.0,
+        "unmet_jan_mar_twh": 40.72,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.19,
+          "feb": 33.16,
+          "mar": 7.37,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2358.0,
+        "demand_total_twh_dec23_apr30": 450.6,
+        "mean_demand_jan_mar_gwh": 3961.0,
+        "peak_demand_gwh": 6251.0,
+        "mean_net_supply_jan_mar_gwh": 2661.0
+      },
+      "norway_outage_w_cautious": {
+        "fill_2027_02_01": 18.5,
+        "fill_2027_04_01": 6.2,
+        "min_fill_pct": 4.6,
+        "min_fill_date": "2027-03-11",
+        "unmet_twh": 37.59,
+        "unmet_days": 42,
+        "max_daily_unmet_gwh": 2128.0,
+        "unmet_jan_mar_twh": 37.59,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 1.42,
+          "feb": 31.01,
+          "mar": 5.17,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2172.0,
+        "demand_total_twh_dec23_apr30": 450.6,
+        "mean_demand_jan_mar_gwh": 3961.0,
+        "peak_demand_gwh": 6251.0,
+        "mean_net_supply_jan_mar_gwh": 2730.0
+      },
+      "demand_response_w_cautious": {
+        "fill_2027_02_01": 23.9,
+        "fill_2027_04_01": 9.0,
+        "min_fill_pct": 6.1,
+        "min_fill_date": "2027-03-10",
+        "unmet_twh": 14.78,
+        "unmet_days": 29,
+        "max_daily_unmet_gwh": 1397.0,
+        "unmet_jan_mar_twh": 14.78,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 13.23,
+          "mar": 1.55,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2181.0,
+        "demand_total_twh_dec23_apr30": 428.5,
+        "mean_demand_jan_mar_gwh": 3748.0,
+        "peak_demand_gwh": 5915.0,
+        "mean_net_supply_jan_mar_gwh": 2847.0
+      },
+      "pessimistisch_w_bottom_up": {
+        "fill_2027_02_01": 18.4,
+        "fill_2027_04_01": 3.1,
+        "min_fill_pct": 2.1,
+        "min_fill_date": "2027-03-12",
+        "unmet_twh": 33.35,
+        "unmet_days": 42,
+        "max_daily_unmet_gwh": 1782.0,
+        "unmet_jan_mar_twh": 33.35,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 22.75,
+          "mar": 10.6,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2719.0,
+        "demand_total_twh_dec23_apr30": 450.6,
+        "mean_demand_jan_mar_gwh": 3961.0,
+        "peak_demand_gwh": 6251.0,
+        "mean_net_supply_jan_mar_gwh": 2727.0
+      },
+      "zentral_w_bottom_up": {
+        "fill_2027_02_01": 21.2,
+        "fill_2027_04_01": 3.9,
+        "min_fill_pct": 2.2,
+        "min_fill_date": "2027-03-11",
+        "unmet_twh": 21.26,
+        "unmet_days": 36,
+        "max_daily_unmet_gwh": 1336.0,
+        "unmet_jan_mar_twh": 21.26,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 13.46,
+          "mar": 7.79,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2935.0,
+        "demand_total_twh_dec23_apr30": 450.6,
+        "mean_demand_jan_mar_gwh": 3961.0,
+        "peak_demand_gwh": 6251.0,
+        "mean_net_supply_jan_mar_gwh": 2847.0
+      },
+      "optimistisch_w_bottom_up": {
+        "fill_2027_02_01": 25.1,
+        "fill_2027_04_01": 7.2,
+        "min_fill_pct": 3.0,
+        "min_fill_date": "2027-03-09",
+        "unmet_twh": 2.28,
+        "unmet_days": 13,
+        "max_daily_unmet_gwh": 498.0,
+        "unmet_jan_mar_twh": 2.28,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 1.81,
+          "mar": 0.47,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2916.0,
+        "demand_total_twh_dec23_apr30": 450.6,
+        "mean_demand_jan_mar_gwh": 3961.0,
+        "peak_demand_gwh": 6251.0,
+        "mean_net_supply_jan_mar_gwh": 3147.0
+      },
+      "lng_squeeze_w_bottom_up": {
+        "fill_2027_02_01": 18.8,
+        "fill_2027_04_01": 2.8,
+        "min_fill_pct": 2.1,
+        "min_fill_date": "2027-03-12",
+        "unmet_twh": 35.6,
+        "unmet_days": 45,
+        "max_daily_unmet_gwh": 1817.0,
+        "unmet_jan_mar_twh": 35.6,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 23.72,
+          "mar": 11.89,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2760.0,
+        "demand_total_twh_dec23_apr30": 450.6,
+        "mean_demand_jan_mar_gwh": 3961.0,
+        "peak_demand_gwh": 6251.0,
+        "mean_net_supply_jan_mar_gwh": 2661.0
+      },
+      "norway_outage_w_bottom_up": {
+        "fill_2027_02_01": 17.5,
+        "fill_2027_04_01": 3.8,
+        "min_fill_pct": 2.1,
+        "min_fill_date": "2027-03-11",
+        "unmet_twh": 31.65,
+        "unmet_days": 41,
+        "max_daily_unmet_gwh": 1744.0,
+        "unmet_jan_mar_twh": 31.65,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 22.97,
+          "mar": 8.68,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2740.0,
+        "demand_total_twh_dec23_apr30": 450.6,
+        "mean_demand_jan_mar_gwh": 3961.0,
+        "peak_demand_gwh": 6251.0,
+        "mean_net_supply_jan_mar_gwh": 2730.0
+      },
+      "demand_response_w_bottom_up": {
+        "fill_2027_02_01": 23.9,
+        "fill_2027_04_01": 5.4,
+        "min_fill_pct": 2.5,
+        "min_fill_date": "2027-03-10",
+        "unmet_twh": 5.84,
+        "unmet_days": 19,
+        "max_daily_unmet_gwh": 652.0,
+        "unmet_jan_mar_twh": 5.84,
+        "unmet_by_month_twh": {
+          "dec": 0.0,
+          "jan": 0.0,
+          "feb": 3.17,
+          "mar": 2.67,
+          "apr": 0.0
+        },
+        "peak_withdrawal_gwh": 2775.0,
+        "demand_total_twh_dec23_apr30": 428.5,
+        "mean_demand_jan_mar_gwh": 3748.0,
+        "peak_demand_gwh": 5915.0,
+        "mean_net_supply_jan_mar_gwh": 2847.0
+      }
+    }
+  },
+  "cold_kink_comparison": {
+    "kink": {
+      "pessimistisch": {
+        "full_detrended": {
+          "n_winters": 76,
+          "n_unmet_any": 28,
+          "n_unmet_1twh": 23,
+          "n_unmet_5twh": 16,
+          "n_min_fill_below_10": 36,
+          "fill_1apr_pct": {
+            "median": 13.4,
+            "p10": 3.2,
+            "p90": 27.7
+          }
+        },
+        "since_1991_detrended": {
+          "n_winters": 35,
+          "n_unmet_any": 13,
+          "n_unmet_1twh": 10,
+          "n_unmet_5twh": 5,
+          "n_min_fill_below_10": 18,
+          "fill_1apr_pct": {
+            "median": 12.2,
+            "p10": 4.9,
+            "p90": 25.5
+          }
+        },
+        "recent_raw": {
+          "n_winters": 16,
+          "n_unmet_any": 7,
+          "n_unmet_1twh": 6,
+          "n_unmet_5twh": 3,
+          "n_min_fill_below_10": 9,
+          "fill_1apr_pct": {
+            "median": 10.2,
+            "p10": 4.7,
+            "p90": 22.5
+          }
+        },
+        "full_raw": {
+          "n_winters": 76,
+          "n_unmet_any": 49,
+          "n_unmet_1twh": 47,
+          "n_unmet_5twh": 40,
+          "n_min_fill_below_10": 58,
+          "fill_1apr_pct": {
+            "median": 5.8,
+            "p10": 2.5,
+            "p90": 19.2
+          }
+        }
+      },
+      "zentral": {
+        "full_detrended": {
+          "n_winters": 76,
+          "n_unmet_any": 17,
+          "n_unmet_1twh": 12,
+          "n_unmet_5twh": 11,
+          "n_min_fill_below_10": 24,
+          "fill_1apr_pct": {
+            "median": 19.0,
+            "p10": 5.1,
+            "p90": 33.3
+          }
+        },
+        "since_1991_detrended": {
+          "n_winters": 35,
+          "n_unmet_any": 7,
+          "n_unmet_1twh": 4,
+          "n_unmet_5twh": 4,
+          "n_min_fill_below_10": 11,
+          "fill_1apr_pct": {
+            "median": 17.6,
+            "p10": 6.1,
+            "p90": 31.2
+          }
+        },
+        "recent_raw": {
+          "n_winters": 16,
+          "n_unmet_any": 5,
+          "n_unmet_1twh": 1,
+          "n_unmet_5twh": 1,
+          "n_min_fill_below_10": 6,
+          "fill_1apr_pct": {
+            "median": 15.8,
+            "p10": 7.6,
+            "p90": 28.1
+          }
+        },
+        "full_raw": {
+          "n_winters": 76,
+          "n_unmet_any": 42,
+          "n_unmet_1twh": 35,
+          "n_unmet_5twh": 25,
+          "n_min_fill_below_10": 47,
+          "fill_1apr_pct": {
+            "median": 8.7,
+            "p10": 2.8,
+            "p90": 24.8
+          }
+        }
+      },
+      "optimistisch": {
+        "full_detrended": {
+          "n_winters": 76,
+          "n_unmet_any": 8,
+          "n_unmet_1twh": 7,
+          "n_unmet_5twh": 4,
+          "n_min_fill_below_10": 9,
+          "fill_1apr_pct": {
+            "median": 30.0,
+            "p10": 11.8,
+            "p90": 44.4
+          }
+        },
+        "since_1991_detrended": {
+          "n_winters": 35,
+          "n_unmet_any": 3,
+          "n_unmet_1twh": 3,
+          "n_unmet_5twh": 1,
+          "n_min_fill_below_10": 3,
+          "fill_1apr_pct": {
+            "median": 28.6,
+            "p10": 13.6,
+            "p90": 42.2
+          }
+        },
+        "recent_raw": {
+          "n_winters": 16,
+          "n_unmet_any": 0,
+          "n_unmet_1twh": 0,
+          "n_unmet_5twh": 0,
+          "n_min_fill_below_10": 1,
+          "fill_1apr_pct": {
+            "median": 26.9,
+            "p10": 18.3,
+            "p90": 39.2
+          }
+        },
+        "full_raw": {
+          "n_winters": 76,
+          "n_unmet_any": 18,
+          "n_unmet_1twh": 16,
+          "n_unmet_5twh": 13,
+          "n_min_fill_below_10": 22,
+          "fill_1apr_pct": {
+            "median": 19.1,
+            "p10": 4.2,
+            "p90": 35.9
+          }
+        }
+      },
+      "lng_squeeze": {
+        "full_detrended": {
+          "n_winters": 76,
+          "n_unmet_any": 31,
+          "n_unmet_1twh": 27,
+          "n_unmet_5twh": 19,
+          "n_min_fill_below_10": 38,
+          "fill_1apr_pct": {
+            "median": 12.2,
+            "p10": 3.0,
+            "p90": 26.5
+          }
+        },
+        "since_1991_detrended": {
+          "n_winters": 35,
+          "n_unmet_any": 14,
+          "n_unmet_1twh": 13,
+          "n_unmet_5twh": 7,
+          "n_min_fill_below_10": 19,
+          "fill_1apr_pct": {
+            "median": 11.0,
+            "p10": 4.5,
+            "p90": 24.3
+          }
+        },
+        "recent_raw": {
+          "n_winters": 16,
+          "n_unmet_any": 7,
+          "n_unmet_1twh": 6,
+          "n_unmet_5twh": 3,
+          "n_min_fill_below_10": 10,
+          "fill_1apr_pct": {
+            "median": 9.1,
+            "p10": 4.2,
+            "p90": 21.3
+          }
+        },
+        "full_raw": {
+          "n_winters": 76,
+          "n_unmet_any": 50,
+          "n_unmet_1twh": 48,
+          "n_unmet_5twh": 43,
+          "n_min_fill_below_10": 60,
+          "fill_1apr_pct": {
+            "median": 5.3,
+            "p10": 2.4,
+            "p90": 18.0
+          }
+        }
+      },
+      "norway_outage": {
+        "full_detrended": {
+          "n_winters": 76,
+          "n_unmet_any": 27,
+          "n_unmet_1twh": 26,
+          "n_unmet_5twh": 14,
+          "n_min_fill_below_10": 32,
+          "fill_1apr_pct": {
+            "median": 14.8,
+            "p10": 3.7,
+            "p90": 29.1
+          }
+        },
+        "since_1991_detrended": {
+          "n_winters": 35,
+          "n_unmet_any": 13,
+          "n_unmet_1twh": 13,
+          "n_unmet_5twh": 5,
+          "n_min_fill_below_10": 16,
+          "fill_1apr_pct": {
+            "median": 13.6,
+            "p10": 5.4,
+            "p90": 26.9
+          }
+        },
+        "recent_raw": {
+          "n_winters": 16,
+          "n_unmet_any": 7,
+          "n_unmet_1twh": 6,
+          "n_unmet_5twh": 3,
+          "n_min_fill_below_10": 9,
+          "fill_1apr_pct": {
+            "median": 11.6,
+            "p10": 5.5,
+            "p90": 23.9
+          }
+        },
+        "full_raw": {
+          "n_winters": 76,
+          "n_unmet_any": 50,
+          "n_unmet_1twh": 46,
+          "n_unmet_5twh": 39,
+          "n_min_fill_below_10": 54,
+          "fill_1apr_pct": {
+            "median": 6.6,
+            "p10": 2.6,
+            "p90": 20.6
+          }
+        }
+      },
+      "demand_response": {
+        "full_detrended": {
+          "n_winters": 76,
+          "n_unmet_any": 8,
+          "n_unmet_1twh": 8,
+          "n_unmet_5twh": 5,
+          "n_min_fill_below_10": 11,
+          "fill_1apr_pct": {
+            "median": 25.8,
+            "p10": 8.9,
+            "p90": 39.4
+          }
+        },
+        "since_1991_detrended": {
+          "n_winters": 35,
+          "n_unmet_any": 3,
+          "n_unmet_1twh": 3,
+          "n_unmet_5twh": 2,
+          "n_min_fill_below_10": 4,
+          "fill_1apr_pct": {
+            "median": 24.6,
+            "p10": 10.8,
+            "p90": 37.4
+          }
+        },
+        "recent_raw": {
+          "n_winters": 16,
+          "n_unmet_any": 1,
+          "n_unmet_1twh": 1,
+          "n_unmet_5twh": 0,
+          "n_min_fill_below_10": 1,
+          "fill_1apr_pct": {
+            "median": 22.8,
+            "p10": 14.6,
+            "p90": 34.5
+          }
+        },
+        "full_raw": {
+          "n_winters": 76,
+          "n_unmet_any": 20,
+          "n_unmet_1twh": 19,
+          "n_unmet_5twh": 15,
+          "n_min_fill_below_10": 29,
+          "fill_1apr_pct": {
+            "median": 15.5,
+            "p10": 3.6,
+            "p90": 31.4
+          }
+        }
+      }
+    },
+    "linear": {
+      "pessimistisch": {
+        "full_detrended": {
+          "n_winters": 76,
+          "n_unmet_any": 28,
+          "n_unmet_1twh": 26,
+          "n_unmet_5twh": 17,
+          "n_min_fill_below_10": 35,
+          "fill_1apr_pct": {
+            "median": 13.2,
+            "p10": 3.2,
+            "p90": 27.6
+          }
+        },
+        "since_1991_detrended": {
+          "n_winters": 35,
+          "n_unmet_any": 13,
+          "n_unmet_1twh": 13,
+          "n_unmet_5twh": 5,
+          "n_min_fill_below_10": 17,
+          "fill_1apr_pct": {
+            "median": 12.0,
+            "p10": 4.8,
+            "p90": 25.5
+          }
+        },
+        "recent_raw": {
+          "n_winters": 16,
+          "n_unmet_any": 7,
+          "n_unmet_1twh": 6,
+          "n_unmet_5twh": 3,
+          "n_min_fill_below_10": 9,
+          "fill_1apr_pct": {
+            "median": 10.2,
+            "p10": 4.7,
+            "p90": 22.5
+          }
+        },
+        "full_raw": {
+          "n_winters": 76,
+          "n_unmet_any": 49,
+          "n_unmet_1twh": 47,
+          "n_unmet_5twh": 41,
+          "n_min_fill_below_10": 58,
+          "fill_1apr_pct": {
+            "median": 5.7,
+            "p10": 2.5,
+            "p90": 19.2
+          }
+        }
+      },
+      "zentral": {
+        "full_detrended": {
+          "n_winters": 76,
+          "n_unmet_any": 18,
+          "n_unmet_1twh": 12,
+          "n_unmet_5twh": 11,
+          "n_min_fill_below_10": 24,
+          "fill_1apr_pct": {
+            "median": 18.8,
+            "p10": 5.0,
+            "p90": 33.2
+          }
+        },
+        "since_1991_detrended": {
+          "n_winters": 35,
+          "n_unmet_any": 8,
+          "n_unmet_1twh": 4,
+          "n_unmet_5twh": 4,
+          "n_min_fill_below_10": 11,
+          "fill_1apr_pct": {
+            "median": 17.3,
+            "p10": 6.1,
+            "p90": 31.1
+          }
+        },
+        "recent_raw": {
+          "n_winters": 16,
+          "n_unmet_any": 5,
+          "n_unmet_1twh": 3,
+          "n_unmet_5twh": 1,
+          "n_min_fill_below_10": 6,
+          "fill_1apr_pct": {
+            "median": 15.8,
+            "p10": 7.6,
+            "p90": 28.1
+          }
+        },
+        "full_raw": {
+          "n_winters": 76,
+          "n_unmet_any": 42,
+          "n_unmet_1twh": 38,
+          "n_unmet_5twh": 26,
+          "n_min_fill_below_10": 47,
+          "fill_1apr_pct": {
+            "median": 8.7,
+            "p10": 2.7,
+            "p90": 24.8
+          }
+        }
+      },
+      "optimistisch": {
+        "full_detrended": {
+          "n_winters": 76,
+          "n_unmet_any": 8,
+          "n_unmet_1twh": 8,
+          "n_unmet_5twh": 4,
+          "n_min_fill_below_10": 10,
+          "fill_1apr_pct": {
+            "median": 29.9,
+            "p10": 11.5,
+            "p90": 44.2
+          }
+        },
+        "since_1991_detrended": {
+          "n_winters": 35,
+          "n_unmet_any": 3,
+          "n_unmet_1twh": 3,
+          "n_unmet_5twh": 1,
+          "n_min_fill_below_10": 3,
+          "fill_1apr_pct": {
+            "median": 28.3,
+            "p10": 13.3,
+            "p90": 42.2
+          }
+        },
+        "recent_raw": {
+          "n_winters": 16,
+          "n_unmet_any": 0,
+          "n_unmet_1twh": 0,
+          "n_unmet_5twh": 0,
+          "n_min_fill_below_10": 1,
+          "fill_1apr_pct": {
+            "median": 26.8,
+            "p10": 18.1,
+            "p90": 39.2
+          }
+        },
+        "full_raw": {
+          "n_winters": 76,
+          "n_unmet_any": 19,
+          "n_unmet_1twh": 16,
+          "n_unmet_5twh": 13,
+          "n_min_fill_below_10": 23,
+          "fill_1apr_pct": {
+            "median": 18.9,
+            "p10": 4.2,
+            "p90": 35.8
+          }
+        }
+      },
+      "lng_squeeze": {
+        "full_detrended": {
+          "n_winters": 76,
+          "n_unmet_any": 30,
+          "n_unmet_1twh": 27,
+          "n_unmet_5twh": 19,
+          "n_min_fill_below_10": 38,
+          "fill_1apr_pct": {
+            "median": 12.0,
+            "p10": 3.0,
+            "p90": 26.4
+          }
+        },
+        "since_1991_detrended": {
+          "n_winters": 35,
+          "n_unmet_any": 14,
+          "n_unmet_1twh": 13,
+          "n_unmet_5twh": 7,
+          "n_min_fill_below_10": 19,
+          "fill_1apr_pct": {
+            "median": 10.9,
+            "p10": 4.5,
+            "p90": 24.3
+          }
+        },
+        "recent_raw": {
+          "n_winters": 16,
+          "n_unmet_any": 7,
+          "n_unmet_1twh": 6,
+          "n_unmet_5twh": 3,
+          "n_min_fill_below_10": 10,
+          "fill_1apr_pct": {
+            "median": 9.0,
+            "p10": 4.2,
+            "p90": 21.3
+          }
+        },
+        "full_raw": {
+          "n_winters": 76,
+          "n_unmet_any": 50,
+          "n_unmet_1twh": 48,
+          "n_unmet_5twh": 43,
+          "n_min_fill_below_10": 60,
+          "fill_1apr_pct": {
+            "median": 5.2,
+            "p10": 2.4,
+            "p90": 18.0
+          }
+        }
+      },
+      "norway_outage": {
+        "full_detrended": {
+          "n_winters": 76,
+          "n_unmet_any": 27,
+          "n_unmet_1twh": 26,
+          "n_unmet_5twh": 14,
+          "n_min_fill_below_10": 32,
+          "fill_1apr_pct": {
+            "median": 14.6,
+            "p10": 3.7,
+            "p90": 29.0
+          }
+        },
+        "since_1991_detrended": {
+          "n_winters": 35,
+          "n_unmet_any": 13,
+          "n_unmet_1twh": 13,
+          "n_unmet_5twh": 5,
+          "n_min_fill_below_10": 16,
+          "fill_1apr_pct": {
+            "median": 13.5,
+            "p10": 5.4,
+            "p90": 26.9
+          }
+        },
+        "recent_raw": {
+          "n_winters": 16,
+          "n_unmet_any": 7,
+          "n_unmet_1twh": 6,
+          "n_unmet_5twh": 4,
+          "n_min_fill_below_10": 9,
+          "fill_1apr_pct": {
+            "median": 11.6,
+            "p10": 5.4,
+            "p90": 23.9
+          }
+        },
+        "full_raw": {
+          "n_winters": 76,
+          "n_unmet_any": 50,
+          "n_unmet_1twh": 46,
+          "n_unmet_5twh": 40,
+          "n_min_fill_below_10": 55,
+          "fill_1apr_pct": {
+            "median": 6.6,
+            "p10": 2.5,
+            "p90": 20.6
+          }
+        }
+      },
+      "demand_response": {
+        "full_detrended": {
+          "n_winters": 76,
+          "n_unmet_any": 8,
+          "n_unmet_1twh": 8,
+          "n_unmet_5twh": 6,
+          "n_min_fill_below_10": 11,
+          "fill_1apr_pct": {
+            "median": 25.7,
+            "p10": 8.7,
+            "p90": 39.3
+          }
+        },
+        "since_1991_detrended": {
+          "n_winters": 35,
+          "n_unmet_any": 3,
+          "n_unmet_1twh": 3,
+          "n_unmet_5twh": 3,
+          "n_min_fill_below_10": 4,
+          "fill_1apr_pct": {
+            "median": 24.1,
+            "p10": 10.6,
+            "p90": 37.4
+          }
+        },
+        "recent_raw": {
+          "n_winters": 16,
+          "n_unmet_any": 1,
+          "n_unmet_1twh": 1,
+          "n_unmet_5twh": 0,
+          "n_min_fill_below_10": 1,
+          "fill_1apr_pct": {
+            "median": 22.7,
+            "p10": 14.3,
+            "p90": 34.5
+          }
+        },
+        "full_raw": {
+          "n_winters": 76,
+          "n_unmet_any": 20,
+          "n_unmet_1twh": 19,
+          "n_unmet_5twh": 15,
+          "n_min_fill_below_10": 29,
+          "fill_1apr_pct": {
+            "median": 15.3,
+            "p10": 3.6,
+            "p90": 31.3
+          }
+        }
+      }
+    }
+  },
+  "ines_comparison": {
+    "ines_normal_fill_1apr_pct": 28.0,
+    "model_normal_fill_1apr_pct": {
+      "pessimistisch": 14.5,
+      "zentral": 20.1,
+      "optimistisch": 31.1,
+      "lng_squeeze": 13.2,
+      "norway_outage": 15.8,
+      "demand_response": 26.9
+    },
+    "model_median_fill_1apr_pct_headline_set": {
+      "pessimistisch": 13.4,
+      "zentral": 19.0,
+      "optimistisch": 30.0,
+      "lng_squeeze": 12.2,
+      "norway_outage": 14.8,
+      "demand_response": 25.8
+    },
+    "ines_cold2010_shortfall_jan_mar_twh": 18.7,
+    "ines_max_daily_shortfall_gwh": 1700.0,
+    "reference_case": "cold_2009_10",
+    "model_reference_case_unmet_jan_mar_twh": {
+      "pessimistisch": 39.02,
+      "zentral": 27.41,
+      "optimistisch": 7.33,
+      "lng_squeeze": 41.03,
+      "norway_outage": 37.49,
+      "demand_response": 11.02
+    },
+    "model_reference_case_unmet_total_twh": {
+      "pessimistisch": 39.02,
+      "zentral": 27.41,
+      "optimistisch": 7.33,
+      "lng_squeeze": 41.03,
+      "norway_outage": 37.49,
+      "demand_response": 11.02
+    },
+    "model_reference_case_max_daily_unmet_gwh": {
+      "pessimistisch": 1876.0,
+      "zentral": 1680.0,
+      "optimistisch": 1042.0,
+      "lng_squeeze": 1942.0,
+      "norway_outage": 1743.0,
+      "demand_response": 1228.0
+    }
+  },
+  "fill_keys": {
+    "feb1": "fill_2027_02_01",
+    "apr1": "fill_2027_04_01"
+  },
+  "data_files_written": [
+    "gas_backtest.csv",
+    "gas_fan.csv",
+    "gas_fit.csv",
+    "gas_replay_summary.csv",
+    "gas_scenarios_daily.csv",
+    "gas_sensitivity_withdrawal_curve.csv",
+    "gas_summary.json"
+  ]
+}

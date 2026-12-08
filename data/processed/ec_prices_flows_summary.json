@@ -1,0 +1,74 @@
+{
+ "windows": {
+  "last_7d_actual (Dec2-8)": {
+   "start": "2026-12-02",
+   "end": "2026-12-08",
+   "n": 672,
+   "mean": 347.7,
+   "max": 994.2,
+   "min": 154.4
+  },
+  "prev_7d (Nov25-Dec1)": {
+   "start": "2026-11-25",
+   "end": "2026-12-01",
+   "n": 672,
+   "mean": 241.6,
+   "max": 426.3,
+   "min": 127.5
+  },
+  "this_cal_week Mon-Tue + tomorrow": {
+   "start": "2026-12-07",
+   "end": "2026-12-09",
+   "n": 288,
+   "mean": 270.4,
+   "max": 720.4,
+   "min": 154.4
+  },
+  "last_cal_week (Nov30-Dec6)": {
+   "start": "2026-11-30",
+   "end": "2026-12-06",
+   "n": 672,
+   "mean": 326.9,
+   "max": 994.2,
+   "min": 169.0
+  }
+ },
+ "import_share_window": {
+  "phys_net_import_pct_of_load": 4.69,
+  "comm_net_import_pct_of_load": 4.4,
+  "phys_net_import_gwh": 1110.0,
+  "mean_load_gw": 63.8
+ },
+ "import_share_last_7d": {
+  "phys_net_import_pct_of_load": 10.74,
+  "comm_net_import_pct_of_load": 11.01,
+  "phys_net_import_gwh": 1065.0,
+  "mean_load_gw": 63.7
+ },
+ "import_share_prev_7d": {
+  "phys_net_import_pct_of_load": -0.68,
+  "comm_net_import_pct_of_load": -1.4,
+  "phys_net_import_gwh": -72.0,
+  "mean_load_gw": 63.9
+ },
+ "corr_price_vs_wind_total": -0.49,
+ "corr_price_vs_residual_load": 0.72,
+ "wind_mean_gw_daily": {
+  "2026-11-23": 14.9,
+  "2026-11-24": 7.7,
+  "2026-11-25": 22.1,
+  "2026-11-26": 19.5,
+  "2026-11-27": 12.8,
+  "2026-11-28": 27.0,
+  "2026-11-29": 26.9,
+  "2026-11-30": 13.3,
+  "2026-12-01": 21.4,
+  "2026-12-02": 22.3,
+  "2026-12-03": 3.6,
+  "2026-12-04": 2.2,
+  "2026-12-05": 1.3,
+  "2026-12-06": 1.9,
+  "2026-12-07": 8.5,
+  "2026-12-08": 25.6
+ }
+}
