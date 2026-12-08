@@ -53,7 +53,7 @@ window.renderGasScenarios = (L, MD) => {
   $("replay-cap").textContent = `· lowest storage level to 30 April, one dot per weather year (${gc.label})`;
   legend("replay-legend", [{n: "no supply gap", c: css("--ink2")}, {n: "small gap, up to 1 TWh (ring)", c: `radial-gradient(circle, var(--card) 45%, var(--alarm) 50%)`}, {n: "gap over 1 TWh", c: css("--alarm")}]);
   mount("fig-replay", (svg, W, Hh) => {
-    const narrow = W < 600, m = {l: narrow ? 104 : 300, r: 74, t: 8, b: 28};
+    const narrow = W < 600, m = {l: narrow ? 98 : 300, r: narrow ? 56 : 74, t: 8, b: 28};
     const x = d3.scaleLinear([0, 45], [m.l, W - m.r]), y = d3.scaleBand(supplies, [m.t, Hh - m.b]).padding(.18);
     svg.append("rect").attr("x", x(0)).attr("width", x(10) - x(0)).attr("y", m.t).attr("height", Hh - m.t - m.b).attr("fill", d3.interpolateRgb(css("--card"), css("--alarm"))(.08));
     svg.append("g").attr("class", "axis").attr("transform", `translate(0,${Hh - m.b})`).call(d3.axisBottom(x).ticks(narrow ? 4 : 9).tickFormat(v => `${v} %`).tickSizeOuter(0));
@@ -63,7 +63,7 @@ window.renderGasScenarios = (L, MD) => {
       svg.append("text").attr("x", m.l - 10).attr("y", cy + 4).attr("text-anchor", "end").attr("class", s === "zentral" ? "lbl" : "").text(narrow ? SUP_SHORT[s] : SUP_EN[s]);
       svg.append("line").attr("x1", m.l).attr("x2", W - m.r).attr("y1", cy).attr("y2", cy).attr("stroke", css("--grid"));
       // simple beeswarm: stack dots that would overlap
-      const placed = []; const rad = nW > 40 ? 3.4 : 5;
+      const placed = []; const rad = Math.max(1.6, Math.min(nW > 40 ? 3.4 : 5, (W - m.l - m.r) / 110, y.bandwidth() / 14));
       rows.forEach(r => { const px = x(Math.min(45, r.min_fill_pct)); let k = 0, py; do { py = cy + (k % 2 ? 1 : -1) * Math.ceil(k / 2) * (rad * 2 + 1); k++; } while (placed.some(p => Math.abs(p[0] - px) < rad * 2 && Math.abs(p[1] - py) < rad * 2) && k < 14); placed.push([px, py]); r._px = px; r._py = py; });
       svg.selectAll(null).data(rows).join("circle").attr("cx", r => r._px).attr("cy", r => r._py).attr("r", rad)
         .attr("fill", r => r.unmet_twh > 1 ? css("--alarm") : r.unmet_twh > 0.05 ? css("--card") : css("--ink2")).attr("stroke", r => r.unmet_twh > 0.05 && r.unmet_twh <= 1 ? css("--alarm") : css("--card")).attr("stroke-width", r => r.unmet_twh > 0.05 && r.unmet_twh <= 1 ? 1.8 : 1)

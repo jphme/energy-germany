@@ -187,8 +187,10 @@ function render(L, MD, LNG) {
 
   // ------------------------------------------------------------ power mix
   legend("mix-legend", FUELS.map(f => ({n: f.n, c: `var(${f.c})`})).concat([{n: "Load", c: css("--ink"), line: 1}, {n: "wind + solar < 10 GW", c: css("--ink2")}]));
-  $("power-p").textContent = `Last week wind and solar delivered only ${f1(wkLast.wind_solar_mean_gw)} GW on average, against ${f1(wkPrev.wind_solar_mean_gw)} GW the week before. In ${wkLast.dunkelflaute_hours} of 168 hours they stayed below 10 GW, for 59 hours in a row from 3 to 5 December. Gas, lignite and hard coal produced ${f0((wkLast.gen_gwh.gas + wkLast.gen_gwh.lignite + wkLast.gen_gwh.hard_coal) / wkLast.gen_total_gwh * 100)} % of generation; imports of up to ${f0(d3.max(series.imp))} GW covered the rest. Load reached ${f1(wkThis.peak_load_gw)} GW on 7 December, the highest since winter 2021/22.`;
   const dfRuns = L.dunkelflaute_runs.map(r => [pT(r[0]), pT(r[1])]);
+  const longest = dfRuns.reduce((a, r) => (r[1] - r[0]) > (a ? a[1] - a[0] : 0) ? r : a, null);
+  const peakI = d3.maxIndex(pm.load);
+  $("power-p").textContent = `Last week wind and solar delivered ${f1(wkLast.wind_solar_mean_gw)} GW on average, against ${f1(wkPrev.wind_solar_mean_gw)} GW the week before. In ${wkLast.dunkelflaute_hours} of 168 hours they stayed below 10 GW${longest ? `; the longest spell in the window lasted ${f0((longest[1] - longest[0]) / 36e5)} hours from ${fDayH(longest[0])}` : ""}. Gas, lignite and hard coal produced ${f0((wkLast.gen_gwh.gas + wkLast.gen_gwh.lignite + wkLast.gen_gwh.hard_coal) / wkLast.gen_total_gwh * 100)} % of last week's generation; imports of up to ${f0(d3.max(series.imp))} GW covered the rest. The highest load in the window was ${f1(pm.load[peakI])} GW (${fDayH(T[peakI])}).`;
   const xDomain = [T[0], new Date(+T[T.length - 1] + 3600e3)];
   mount("fig-mix", (svg, W, H) => {
     const m = {l: 40, r: 12, t: 30, b: 28};
