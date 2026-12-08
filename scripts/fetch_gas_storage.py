@@ -115,8 +115,33 @@ st["date"] = st["date"].dt.strftime("%Y-%m-%d")
 st["source"] = "BNetzA fill_pct (AGSI+ via THE/BNetzA); TWh and GWh/d derived with constant WGV"
 st = st[["date", "storage_twh", "fill_pct", "injection_gwh_d", "withdrawal_gwh_d",
          "net_injection_gwh_d", "working_gas_volume_twh", "source"]]
-st.to_csv(OUT / "gas_storage_de_daily.csv", index=False, encoding="utf-8")
-check("gas_storage_de_daily", st)
+# fetch_gie.py later rewrites this file from AGSI+ with daily history since 2011. When that
+# version is already there (committed, or from an earlier run), keep it and only append the
+# BNetzA days it does not have yet, so a run without AGSI_API_KEY never shrinks the history.
+_out = OUT / "gas_storage_de_daily.csv"
+_prev = pd.read_csv(_out) if _out.exists() else None
+AGSI_BASE = _prev is not None and len(_prev) and str(_prev["source"].iloc[0]).startswith("GIE AGSI+")
+if AGSI_BASE:
+    _prev_valid = _prev.dropna(subset=["fill_pct"])
+    _last = _prev_valid.iloc[-1]
+    _wgv = float(_last["working_gas_volume_twh"])
+    new_rows = st[(st["date"] > _last["date"]) & st["fill_pct"].notna()].copy()
+    if len(new_rows):
+        _fill = pd.concat([pd.Series([_last["fill_pct"]]), new_rows["fill_pct"]], ignore_index=True)
+        _net = (_fill.diff() / 100 * _wgv * 1000).iloc[1:].round(0).to_numpy()
+        new_rows["working_gas_volume_twh"] = _wgv
+        new_rows["storage_twh"] = (new_rows["fill_pct"] / 100 * _wgv).round(3)
+        new_rows["net_injection_gwh_d"] = _net
+        new_rows["injection_gwh_d"] = _net.clip(min=0)
+        new_rows["withdrawal_gwh_d"] = (-_net).clip(min=0)
+        new_rows["source"] = "BNetzA fill_pct, appended until fetch_gie.py refreshes from AGSI+"
+    merged = pd.concat([_prev[_prev["date"] <= _last["date"]], new_rows[_prev.columns]], ignore_index=True)
+    merged.to_csv(_out, index=False, encoding="utf-8")
+    print(f"gas_storage_de_daily: kept {len(_prev)} AGSI+ rows, appended {len(new_rows)} BNetzA day(s)")
+    check("gas_storage_de_daily", merged)
+else:
+    st.to_csv(_out, index=False, encoding="utf-8")
+    check("gas_storage_de_daily", st)
 last = st.dropna(subset=["fill_pct"]).iloc[-1]
 last_date = pd.Timestamp(last["date"])
 stx = st.set_index(pd.to_datetime(st["date"]))
@@ -130,8 +155,9 @@ wide = hist.pivot_table(index="md", columns="winter", values="fill_pct").reindex
 wide.columns = [f"winter_{w}_{str(w + 1)[2:]}_fill_pct" for w in wide.columns]
 wide = wide.reset_index().rename(columns={"md": "month_day"})
 wide.insert(0, "day_index_from_oct1", range(len(wide)))
-wide.to_csv(OUT / "gas_storage_history_by_winter.csv", index=False)
-check("gas_storage_history_by_winter", wide, None)
+if not AGSI_BASE:  # the AGSI+ version from fetch_gie.py reaches back to 2011; keep it
+    wide.to_csv(OUT / "gas_storage_history_by_winter.csv", index=False)
+    check("gas_storage_history_by_winter", wide, None)
 
 # --------------------------------- Eurostat monthly closing stock (history)
 es_bytes = get(EUROSTAT, RAW_ES / "nrg_stk_gasm_all.csv")
