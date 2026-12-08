@@ -3,7 +3,7 @@
   "peak_vs_temperature": {
     "slope_gw_per_K": -0.336,
     "slope_se_cluster": 0.034,
-    "residual_sd_gw": 2.309,
+    "residual_sd_gw": 2.31,
     "r2": 0.599,
     "n_days": 690,
     "spec": "daily hourly-peak load [GW] ~ winter level (dummy per winter) + weekday + daily mean temperature; winter weekdays Nov-Feb 2017/18-2026/27, Christmas weeks excluded",
@@ -65,7 +65,7 @@
     "check_vs_7_dec": {
       "date": "2026-12-07",
       "temp_c": 0.08,
-      "observed_hourly_peak_gw": 77.531,
+      "observed_hourly_peak_gw": 77.534,
       "model_expected_gw": 73.6,
       "residual_sd": 1.72
     },
@@ -388,13 +388,13 @@
       "peak_load_p90_gw": 78.577,
       "available_market_gw": 82.253,
       "netzreserve_callable_gw": 2.371,
-      "margin_market_gw": 6.722,
-      "margin_with_reserve_gw": 9.093,
+      "margin_market_gw": 6.721,
+      "margin_with_reserve_gw": 9.092,
       "margin_with_reserve_p90_load_gw": 6.047,
       "shortfall_gw": 0.0,
       "verdict": "no shedding",
       "verdict_p90_load": "no shedding",
-      "gas_needed_to_balance_gw": 10.832,
+      "gas_needed_to_balance_gw": 10.833,
       "components": {
         "lignite": 12.714,
         "hard_coal": 8.009,
@@ -420,7 +420,7 @@
       "netzreserve_callable_gw": 2.371,
       "margin_market_gw": 2.719,
       "margin_with_reserve_gw": 5.09,
-      "margin_with_reserve_p90_load_gw": 2.029,
+      "margin_with_reserve_p90_load_gw": 2.028,
       "shortfall_gw": 0.0,
       "verdict": "no shedding",
       "verdict_p90_load": "no shedding, but operating reserve exhausted",
@@ -510,7 +510,7 @@
       "netzreserve_callable_gw": 2.371,
       "margin_market_gw": -21.744,
       "margin_with_reserve_gw": -19.373,
-      "margin_with_reserve_p90_load_gw": -22.434,
+      "margin_with_reserve_p90_load_gw": -22.435,
       "shortfall_gw": 19.373,
       "verdict": "load shedding needed",
       "verdict_p90_load": "load shedding needed",
@@ -1161,7 +1161,7 @@
       "days_gt_70gw": 1
     }
   ],
-  "frequency": "Grid frequency, no stress signal. This winter 2026-11-23..2026-12-07: daily mean 49.987-50.007 Hz, lowest second 49.889 Hz, highest 50.104 Hz, at most 0.13 % of a day outside +-100 mHz. Same dates last year 2025-11-23..2025-12-08: daily mean 49.993-50.007 Hz, lowest second 49.870 Hz, highest 50.086 Hz, at most 0.06 % of a day outside +-100 mHz.",
+  "frequency": "Grid frequency, no stress signal. This winter 2026-11-23..2026-12-08: daily mean 49.987-50.007 Hz, lowest second 49.889 Hz, highest 50.104 Hz, at most 0.13 % of a day outside +-100 mHz. Same dates last year 2025-11-23..2025-12-08: daily mean 49.993-50.007 Hz, lowest second 49.870 Hz, highest 50.086 Hz, at most 0.06 % of a day outside +-100 mHz.",
   "assumptions": [
     {
       "key": "battery_dispatch_gw",

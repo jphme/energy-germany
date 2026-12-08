@@ -211,14 +211,14 @@
   },
   "S2": {
    "label": "Cold Dunkelflaute, -5 C daily mean",
-   "margin_with_reserve_gw": 9.093,
+   "margin_with_reserve_gw": 9.092,
    "margin_with_reserve_p90_load_gw": 6.047,
    "verdict": "no shedding"
   },
   "S3": {
    "label": "Extreme cold -10 C (Feb 2012) + Dunkelflaute",
    "margin_with_reserve_gw": 5.09,
-   "margin_with_reserve_p90_load_gw": 2.029,
+   "margin_with_reserve_p90_load_gw": 2.028,
    "verdict": "no shedding"
   },
   "S4": {
@@ -236,7 +236,7 @@
   "S6": {
    "label": "S5 + imports limited to 5 GW",
    "margin_with_reserve_gw": -19.373,
-   "margin_with_reserve_p90_load_gw": -22.434,
+   "margin_with_reserve_p90_load_gw": -22.435,
    "verdict": "load shedding needed"
   }
  },

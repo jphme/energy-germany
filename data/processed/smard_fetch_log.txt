@@ -1,15 +1,15 @@
 == fetching window data from 2026-11-23 00:00:00+01:00
 WARNING: no data for filter=1224 region=DE res=quarterhour
-[smard_forecast_vs_actual_15min.csv] rows=1632 cols=18 min=2026-11-23 00:00:00+01:00 max=2026-12-09 23:45:00+01:00 NaN-share=0.041
+[smard_forecast_vs_actual_15min.csv] rows=1632 cols=18 min=2026-11-23 00:00:00+01:00 max=2026-12-09 23:45:00+01:00 NaN-share=0.040
 [smard_forecast_vs_actual.csv] rows=408 cols=18 min=2026-11-23 00:00:00+01:00 max=2026-12-09 23:00:00+01:00 NaN-share=0.041
-[smard_generation_hourly.csv] rows=382 cols=19 min=2026-11-23 00:00:00+01:00 max=2026-12-08 21:00:00+01:00 NaN-share=0.053
+[smard_generation_hourly.csv] rows=383 cols=19 min=2026-11-23 00:00:00+01:00 max=2026-12-08 22:00:00+01:00 NaN-share=0.054
 [smard_price_dayahead.csv] rows=408 cols=19 min=2026-11-23 00:00:00+01:00 max=2026-12-09 23:00:00+01:00 NaN-share=0.003
 [smard_price_dayahead_15min.csv] rows=1632 cols=1 min=2026-11-23 00:00:00+01:00 max=2026-12-09 23:45:00+01:00 NaN-share=0.000
-[smard_crossborder.csv] rows=408 cols=72 min=2026-11-23 00:00:00+01:00 max=2026-12-09 23:00:00+01:00 NaN-share=0.040
+[smard_crossborder.csv] rows=408 cols=72 min=2026-11-23 00:00:00+01:00 max=2026-12-09 23:00:00+01:00 NaN-share=0.036
 Forecast errors (hourly, day-ahead forecast vs actual):
           period        series                 window  hours  mae_mw  bias_forecast_minus_actual_mw  rmse_mw  mean_actual_mw  mae_pct_of_mean_actual  max_abs_error_mw
-last_7_full_days          load 2026-12-01..2026-12-07    168 3633.35                       -3633.35  3947.24        64302.50                    5.65           7674.17
-last_7_full_days residual_load 2026-12-01..2026-12-07    168 4959.55                       -4959.55  5367.38        53871.09                    9.21          10725.80
+last_7_full_days          load 2026-12-01..2026-12-07    168 3634.08                       -3634.08  3947.82        64303.23                    5.65           7674.17
+last_7_full_days residual_load 2026-12-01..2026-12-07    168 4960.28                       -4960.28  5367.87        53871.82                    9.21          10725.80
 last_7_full_days  wind_onshore 2026-12-01..2026-12-07    168  884.06                         850.42  1077.46         6352.28                   13.92           3836.60
 last_7_full_days wind_offshore 2026-12-01..2026-12-07    168  527.24                         262.50   855.99         2394.67                   22.02           2860.61
 last_7_full_days            pv 2026-12-01..2026-12-07    168  276.89                         213.27   678.37         1684.47                   16.44           3606.18
@@ -41,4 +41,4 @@ Winter comparison:
 2024/25      full_Nov_Mar   151       75361.0       57274.1           67890.2          -1643.6           36193.4       17184.7      3895.9       9658.4           9777.2             4915.6               111.6              936.3              -26.1                   25
 2025/26 to_date_Nov1_Dec7    37       75635.2       58167.7           68275.8           5096.0           37781.8       17571.5      2814.4      10640.9           9246.9             4360.2               103.6              373.3                4.9                    3
 2025/26      full_Nov_Mar   151       78241.2       58353.3           68275.8          -4881.4           34405.3       19755.3      4192.7      10361.3           8876.1             4544.5               100.3              373.3              -11.8                    7
-2026/27 to_date_Nov1_Dec7    37       77530.6       60278.1           71554.7           4840.2           40635.7       16636.7      3005.7      13327.0          10218.3             4954.3               258.8              936.9               80.6                    8
+2026/27 to_date_Nov1_Dec7    37       77533.6       60278.1           71554.7           4840.2           40635.7       16636.7      3005.7      13327.0          10218.3             4954.3               258.8              936.9               80.6                    8

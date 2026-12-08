@@ -37,8 +37,8 @@ S2,unreported_other,1.149,available,"Cold Dunkelflaute, -5 C daily mean"
 S2,net_imports,15.602,available,"Cold Dunkelflaute, -5 C daily mean"
 S2,netzreserve_callable,2.371,reserve,"Cold Dunkelflaute, -5 C daily mean"
 S2,supply_market,82.253,result,"Cold Dunkelflaute, -5 C daily mean"
-S2,margin_market,6.722,result,"Cold Dunkelflaute, -5 C daily mean"
-S2,margin_with_reserve,9.093,result,"Cold Dunkelflaute, -5 C daily mean"
+S2,margin_market,6.721,result,"Cold Dunkelflaute, -5 C daily mean"
+S2,margin_with_reserve,9.092,result,"Cold Dunkelflaute, -5 C daily mean"
 S2,margin_with_reserve_p90_load,6.047,result,"Cold Dunkelflaute, -5 C daily mean"
 S2,shortfall,0.0,result,"Cold Dunkelflaute, -5 C daily mean"
 S3,peak_load_expected,77.212,load,Extreme cold -10 C (Feb 2012) + Dunkelflaute
@@ -60,7 +60,7 @@ S3,netzreserve_callable,2.371,reserve,Extreme cold -10 C (Feb 2012) + Dunkelflau
 S3,supply_market,79.93,result,Extreme cold -10 C (Feb 2012) + Dunkelflaute
 S3,margin_market,2.719,result,Extreme cold -10 C (Feb 2012) + Dunkelflaute
 S3,margin_with_reserve,5.09,result,Extreme cold -10 C (Feb 2012) + Dunkelflaute
-S3,margin_with_reserve_p90_load,2.029,result,Extreme cold -10 C (Feb 2012) + Dunkelflaute
+S3,margin_with_reserve_p90_load,2.028,result,Extreme cold -10 C (Feb 2012) + Dunkelflaute
 S3,shortfall,0.0,result,Extreme cold -10 C (Feb 2012) + Dunkelflaute
 S4,peak_load_expected,77.212,load,S3 + imports limited to 5 GW
 S4,peak_load_p90,80.273,load,S3 + imports limited to 5 GW
@@ -123,7 +123,7 @@ S6,netzreserve_callable,2.371,reserve,S5 + imports limited to 5 GW
 S6,supply_market,55.467,result,S5 + imports limited to 5 GW
 S6,margin_market,-21.744,result,S5 + imports limited to 5 GW
 S6,margin_with_reserve,-19.373,result,S5 + imports limited to 5 GW
-S6,margin_with_reserve_p90_load,-22.434,result,S5 + imports limited to 5 GW
+S6,margin_with_reserve_p90_load,-22.435,result,S5 + imports limited to 5 GW
 S6,shortfall,19.373,result,S5 + imports limited to 5 GW
 S1,lignite,12.202,observed,3 Dec 2026 17:00 as observed (+4 C)
 S1,hard_coal,7.127,observed,3 Dec 2026 17:00 as observed (+4 C)
