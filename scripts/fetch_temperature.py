@@ -36,6 +36,9 @@ TZ = "Europe/Berlin"
 TZINFO = ZoneInfo(TZ)
 
 FORECAST_URL = "https://api.open-meteo.com/v1/forecast"
+# DWD station data arrive a day or two late; starting the forecast this many days back closes the gap
+# between the last observed day and today, which the gas model needs without holes.
+PAST_DAYS = 2
 ENSEMBLE_URL = "https://ensemble-api.open-meteo.com/v1/ensemble"
 FORECAST_DAYS = 16
 
@@ -126,6 +129,7 @@ def fetch_forecast() -> pd.DataFrame:
             "longitude": LONS,
             "daily": "temperature_2m_mean,temperature_2m_min,temperature_2m_max",
             "forecast_days": FORECAST_DAYS,
+            "past_days": PAST_DAYS,
             "timezone": TZ,
         },
         "forecast_latest.json",
@@ -141,6 +145,7 @@ def fetch_forecast() -> pd.DataFrame:
             "daily": "temperature_2m_mean",
             "models": "ecmwf_ifs025",
             "forecast_days": FORECAST_DAYS,
+            "past_days": PAST_DAYS,
             "timezone": TZ,
         },
         "ensemble_ecmwf_ifs025_latest.json",
@@ -176,7 +181,7 @@ def main() -> int:
         print(f"ERROR unexpected response: {exc}", file=sys.stderr)
         return 1
     today = pd.Timestamp(datetime.now(TZINFO).date())
-    if fc["t_mean_degc"].dropna().empty or fc.index.min() < today - pd.Timedelta(days=1) or not fc["t_mean_degc"].dropna().between(-40, 45).all():
+    if fc["t_mean_degc"].dropna().empty or fc.index.min() < today - pd.Timedelta(days=PAST_DAYS + 1) or not fc["t_mean_degc"].dropna().between(-40, 45).all():
         print("ERROR plausibility check on forecast failed", file=sys.stderr)
         return 1
     print(f"forecast {fc.index.min().date()} .. {fc.index.max().date()}, {len(fc)} days, NaN share {fc.isna().mean().round(3).to_dict()}")

@@ -81,7 +81,7 @@ Per-step status is written to `report/status.json`. Without `ANTHROPIC_API_KEY` 
 
 ## Daily GitHub Action
 
-`.github/workflows/daily.yml` runs at about 06:30 UTC, restores the raw-data cache, runs the pipeline and commits `data/processed`, `model/out`, `charts`, `report`, `site/data`, `web/data` and this README with one bot commit. `.github/workflows/pages.yml` then publishes the dashboard (`web/`) at the site root and the full report (`site/`) under `/report/`; it also runs when page code changes on `main`.
+`.github/workflows/daily.yml` runs at about 05:23 UTC (06:23 German winter time), restores the raw-data cache, runs the pipeline and commits `data/processed`, `model/out`, `charts`, `report`, `site/data`, `web/data` and this README with one bot commit. `.github/workflows/pages.yml` then publishes the dashboard (`web/`) at the site root and the full report (`site/`) under `/report/`; it also runs when page code changes on `main`.
 
 The dashboard's German version comes from `scripts/translate_de.py`: Claude Haiku translates the interface strings once and the day's assessment every morning (a few cents a month). Reviewed German wording in `web/i18n/de_overrides.json` takes precedence as long as its English source is unchanged; anything not yet translated shows in English.
 

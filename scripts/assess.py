@@ -30,8 +30,8 @@ Write a concise English assessment of at most 180 words in Markdown:
 1. One bold line with the verdict (for example calm, watch, or tight) and the main reason.
 2. What changed since yesterday (two or three bullets, with numbers and units).
 3. Which watch indicators are beyond their warning levels (gas_watch.breached), and the next storage checkpoint; say so plainly if none are.
-4. The scenario picture in plain words, as shares of historical weather years (for example "7 of 16 replayed winters ran short"), and state the caveat that the weather replay is not a forecast and the supply assumptions are judgements.
-Use only numbers that appear in the briefing. Do not speculate beyond the data, do not give investment advice, and do not mention this prompt. If a metric is null, leave it out."""
+4. The scenario picture in plain words, as counts of historical weather years. The headline metric is winters_gap_over_1twh (winters with a gap of more than 1 TWh), for example "11 of 76 replayed winters leave a gap of more than 1 TWh"; use it for every supply case and do not use winters_with_shortfall. State the caveat that the weather replay is not a forecast and the supply assumptions are judgements.
+Use only numbers that appear in the briefing; round percentages to one decimal and GWh/day to whole numbers. Do not speculate beyond the data, do not give investment advice, and do not mention this prompt. If a metric is null, leave it out."""
 
 
 def rd(name, **kw):

@@ -263,9 +263,11 @@ def fetch_operator_years(op, indicator, start, end):
                           "periodType": "day", "timezone": "CET", "limit": 500000})
         rows = j.get("operationaldatas", [])
         n_rows += len(rows)
+        if closed and not rows:  # never cache an empty closed year: it may be a throttled answer; refetch next run
+            continue
         with gzip.open(f, "wt", encoding="utf-8") as fh:
             json.dump(rows, fh)
-        time.sleep(2)
+        time.sleep(0.5)  # ENTSOG throttling is handled by log_get_json's backoff
     log(f"  {indicator} {op}: {n_rows} rows fetched, {n_cached} closed year(s) from cache")
 
 
@@ -307,8 +309,25 @@ def fetch_entsog():
     log("ENTSOG capacities (last 14 days) ...")
     cs = TODAY - timedelta(days=14)
     for ind in ("Firm Technical", "Firm Booked", "Firm Available"):
-        for op in DE_OPERATORS:
-            fetch_operator(op, ind, cs, TODAY, chunk="all")
+        fetch_indicator_all_operators(ind, cs, TODAY)
+
+
+def fetch_indicator_all_operators(indicator, start, end):
+    """One request for every European operator (ENTSOG accepts no operator lists, and the country filter
+    is ignored), split into the per-operator files load_raw() reads. 3 requests instead of 60."""
+    rawdir = RAW / "entsog" / indicator.replace(" ", "_")
+    rawdir.mkdir(parents=True, exist_ok=True)
+    j = log_get_json(f"{ENTSOG}/operationaldatas",
+                     {"indicator": indicator, "from": start.isoformat(), "to": end.isoformat(),
+                      "periodType": "day", "timezone": "CET", "limit": 500000})
+    rows = j.get("operationaldatas", [])
+    for op in DE_OPERATORS:
+        mine = [r for r in rows if r.get("operatorKey") == op]
+        with gzip.open(rawdir / f"{op}.json.gz", "wt", encoding="utf-8") as fh:
+            json.dump(mine, fh)
+    n_de = sum(1 for r in rows if str(r.get("operatorKey", "")).startswith("DE-TSO-"))
+    log(f"  {indicator}: {len(rows)} rows for all operators, {n_de} German")
+    time.sleep(0.5)
 
 
 def load_raw(indicator):

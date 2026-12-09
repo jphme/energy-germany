@@ -2,7 +2,7 @@ name: Daily update
 
 on:
   schedule:
-    - cron: "30 6 * * *" # daily at 06:30 UTC
+    - cron: "23 5 * * *" # daily at 05:23 UTC (06:23 in Germany in winter); off the full hour, where GitHub drops more scheduled runs
   workflow_dispatch:
 
 concurrency:
@@ -44,6 +44,18 @@ jobs:
       - name: Show step status
         if: always()
         run: cat report/status.json || true
+
+      # On failure keep what the pipeline produced, so the cause can be reproduced locally
+      - name: Upload data for debugging
+        if: failure()
+        uses: actions/upload-artifact@v6
+        with:
+          name: pipeline-debug-${{ github.run_id }}
+          path: |
+            data/processed
+            report/status.json
+            model/out
+          retention-days: 7
 
       # --- Single commit with all changes ---
       - name: Commit and push

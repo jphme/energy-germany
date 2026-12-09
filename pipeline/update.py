@@ -3,7 +3,9 @@
 
 Each step runs as a subprocess with a timeout. Fetch steps never stop the run;
 the run exits non-zero only if every fetch step failed or a model step failed.
-Steps run sequentially because Energy-Charts answers bursts with HTTP 429.
+Fetch steps run in parallel groups, one group per data source, and sequentially inside a group:
+Energy-Charts answers bursts with HTTP 429, and the gas group must keep its order (BNetzA storage
+series, ENTSOG flows, then GIE, which rewrites the storage series and cross-checks the flows). Later steps run in order.
 Per-step status goes to report/status.json.
 
 Usage:
@@ -17,7 +19,9 @@ import argparse
 import json
 import subprocess
 import sys
+import threading
 import time
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -48,6 +52,15 @@ STEPS = [
 ]
 
 
+# Fetch steps of one group run one after another; the groups run at the same time.
+FETCH_GROUPS = {
+    "energycharts": ["fetch_energycharts_power", "fetch_energycharts_prices_flows", "fetch_energycharts_frequency"],
+    "weather_smard": ["fetch_temperature", "fetch_temperature_dwd", "fetch_smard"],
+    "gas": ["fetch_gas_storage", "fetch_gas_supply", "fetch_gie"],
+}
+PRINT_LOCK = threading.Lock()
+
+
 def run_step(name: str, script: str, timeout: int) -> dict:
     script, *args = script.split()
     path = ROOT / script
@@ -56,7 +69,6 @@ def run_step(name: str, script: str, timeout: int) -> dict:
         rec.update(status="missing", seconds=0)
         return rec
     t0 = time.time()
-    print(f"\n=== {name} ({script}, timeout {timeout}s) ===", flush=True)
     try:
         p = subprocess.run([sys.executable, str(path), *args], cwd=ROOT, timeout=timeout,
                            capture_output=True, text=True)
@@ -68,9 +80,10 @@ def run_step(name: str, script: str, timeout: int) -> dict:
         out = ((e.stdout or b"").decode(errors="replace") if isinstance(e.stdout, bytes) else (e.stdout or ""))
         rec["status"] = "timeout"
     rec["seconds"] = round(time.time() - t0, 1)
-    tail = out.strip().splitlines()[-12:]
-    print("\n".join(tail), flush=True)
-    print(f"--- {name}: {rec['status']} in {rec['seconds']}s", flush=True)
+    tail = out.strip().splitlines()[-(12 if rec["status"] == "ok" else 40):]  # failures: enough to see the traceback
+    with PRINT_LOCK:  # one block per step, also when steps run in parallel
+        print(f"\n=== {name} ({script}, timeout {timeout}s) ===\n" + "\n".join(tail)
+              + f"\n--- {name}: {rec['status']} in {rec['seconds']}s", flush=True)
     if rec["status"] != "ok":
         rec["log_tail"] = tail  # no secrets are printed by the steps; keep the tail short
     return rec
@@ -97,18 +110,41 @@ def main() -> int:
 
     fetch_results, model_failed = [], False
     t_all = time.time()
-    for name, kind, script, timeout in STEPS:
-        if args.only and name not in args.only:
-            continue
-        if args.skip_fetch and kind == "fetch" and not args.only:
-            continue
-        rec = run_step(name, script, timeout)
-        status["steps"][name] = rec
-        if kind == "fetch" and rec["status"] != "missing":
-            fetch_results.append(rec["status"] == "ok")
-        if kind == "model" and rec["status"] in ("failed", "timeout"):
-            model_failed = True
-        save()
+    selected = [st for st in STEPS if not (args.only and st[0] not in args.only)
+                and not (args.skip_fetch and st[1] == "fetch" and not args.only)]
+    lock = threading.Lock()
+
+    def record(name, kind, rec):
+        nonlocal model_failed
+        with lock:
+            status["steps"][name] = rec
+            if kind == "fetch" and rec["status"] != "missing":
+                fetch_results.append(rec["status"] == "ok")
+            if kind == "model" and rec["status"] in ("failed", "timeout"):
+                model_failed = True
+            save()
+
+    # 1) fetch steps: groups in parallel, each group in its own order
+    fetch = {st[0]: st for st in selected if st[1] == "fetch"}
+    grouped = {g: [fetch[n] for n in names if n in fetch] for g, names in FETCH_GROUPS.items()}
+    in_group = {n for names in FETCH_GROUPS.values() for n in names}
+    grouped.update({n: [st] for n, st in fetch.items() if n not in in_group})  # ungrouped fetch steps alone
+
+    def run_group(steps):
+        for name, kind, script, timeout in steps:
+            record(name, kind, run_step(name, script, timeout))
+
+    t_fetch = time.time()
+    with ThreadPoolExecutor(max_workers=max(1, len(grouped))) as ex:
+        list(ex.map(run_group, [g for g in grouped.values() if g]))
+    if fetch:
+        status["fetch_seconds"] = round(time.time() - t_fetch, 1)
+        print(f"\nFetch steps done in {status['fetch_seconds']}s (parallel groups)", flush=True)
+
+    # 2) everything else in the listed order
+    for name, kind, script, timeout in selected:
+        if kind != "fetch":
+            record(name, kind, run_step(name, script, timeout))
 
     status["finished"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
     status["total_seconds"] = round(time.time() - t_all, 1)

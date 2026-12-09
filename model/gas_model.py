@@ -454,7 +454,10 @@ def make_path(temp, fc, fc_col, replay_series: pd.Series) -> pd.Series:
     f = f[(f.index > last_obs) & (f.index < CTX.replay_start)]
     tail = replay_series[replay_series.index >= CTX.replay_start]
     p = pd.concat([hist, f, tail])
-    return p[~p.index.duplicated(keep="first")].sort_index()
+    p = p[~p.index.duplicated(keep="first")].sort_index()
+    # A missing day (DWD not yet published, forecast starting later) would turn every later fill level into NaN.
+    # Fill gaps of up to three days linearly; longer gaps stay NaN and fail loudly.
+    return p.asfreq("D").interpolate(limit=3, limit_area="inside")
 
 
 # --------------------------------------------------------------------------- main
