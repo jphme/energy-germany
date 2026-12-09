@@ -46,5 +46,13 @@
  "verdict_watch": {
   "en": "Watch",
   "de": "Beobachten"
+ },
+ "repo_link": {
+  "en": "Code & data on GitHub",
+  "de": "Code & Daten auf GitHub"
+ },
+ "repo_note": {
+  "en": "All data, fetch scripts and models are open source. You can check every number, change the assumptions and run your own scenarios:",
+  "de": "Alle Daten, Abrufskripte und Modelle sind offen. Damit lässt sich jede Zahl nachprüfen, und mit eigenen Annahmen lassen sich eigene Szenarien rechnen:"
  }
 }

@@ -107,5 +107,7 @@
   "unit_gw": "GW",
   "unit_eur_mwh": "EUR/MWh",
   "date_fmt_hint": "",
-  "data_issue": "Some data sources could not be updated today: {list}. The affected numbers may be a day old."
+  "data_issue": "Some data sources could not be updated today: {list}. The affected numbers may be a day old.",
+  "repo_link": "Code & data on GitHub",
+  "repo_note": "All data, fetch scripts and models are open source. You can check every number, change the assumptions and run your own scenarios:"
 }

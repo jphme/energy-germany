@@ -79,6 +79,8 @@ uv run python pipeline/update.py --skip-fetch     # reuse downloaded data
 uv run python pipeline/update.py --only make_charts --only assess
 ```
 
+To run your own scenarios, change the assumptions in the `Params` class and the supply cases at the top of `model/gas_model.py` (power: `model/power_model.py`) and re-run with `--skip-fetch`.
+
 Per-step status is written to `report/status.json`. Without `ANTHROPIC_API_KEY` the assessment is generated from a fixed template. `AGSI_API_KEY` is only needed for the GIE step; steps whose script or key is missing are skipped or reported as failed without stopping the run. Downloaded raw data goes to `data/raw/` (not committed).
 
 ## Daily GitHub Action
@@ -90,7 +92,7 @@ The dashboard's German version comes from `scripts/translate_de.py`: Claude Haik
 Set up once:
 
 1. Repository secrets `ANTHROPIC_API_KEY` (assessment text) and `AGSI_API_KEY` (GIE data). Both are optional; without them the run falls back to the template text and skips GIE. The workflow grants itself write access to commit, so the repository's default workflow permissions can stay read-only.
-2. Settings, Pages, Source **GitHub Actions**, and the repository variable `PAGES_ENABLED` = `true` (both done for this repository). Without the variable the Pages workflow is skipped. On a private repository the Pages site itself is public unless the account is on GitHub Enterprise.
+2. Settings, Pages, Source **GitHub Actions**, and the repository variable `PAGES_ENABLED` = `true` (both done for this repository). Without the variable the Pages workflow is skipped.
 
 ## Limitations
 

@@ -106,6 +106,8 @@ details{margin-top:10px}summary{cursor:pointer;font-weight:600;padding:8px 0}
 .loading{color:var(--ink2);font-size:14px;padding:20px 0}
 ul{padding-left:20px;margin:6px 0 12px}li{margin:3px 0;max-width:76ch}
 footer{font-size:13px;color:var(--ink2)}
+.repo-note{margin-top:22px}
+.repo-note p{max-width:85ch;margin:6px 0 0}
 @media(max-width:900px){.first{grid-template-columns:minmax(0,1fr)}.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}.strips{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){.grid2,.grid3,.strips,.stairs{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:70px minmax(0,1fr) 56px}.div{grid-template-columns:84px minmax(0,1fr) minmax(0,1fr) 50px}table{font-size:13px}th,td{padding:6px 4px}}
 @media(prefers-reduced-motion:no-preference){.fan-in{animation:fade .8s ease-out}@keyframes fade{from{opacity:0}to{opacity:1}}}
@@ -122,6 +124,7 @@ footer{font-size:13px;color:var(--ink2)}
   <h1 id="title">Germany has enough gas for a normal winter, but no buffer for a cold February or March</h1>
   <p class="lede" id="lede"></p>
   <p class="meta" id="meta"></p>
+  <p class="meta"><a href="https://github.com/jphme/energy-germany">Code, data and models on GitHub</a> · <a href="../">Dashboard</a></p>
   <div class="first">
    <div class="panel" id="hero">
     <h3>German gas storage, TWh <small>· 1 Oct to 30 Apr, earlier winters for comparison, scenario fan to April</small></h3>
@@ -261,7 +264,11 @@ footer{font-size:13px;color:var(--ink2)}
  <h2>Method, assumptions and data gaps</h2>
  <div id="method-body"></div>
  <details><summary>Sources</summary><ul id="sources"></ul></details>
- <footer><p style="margin-top:16px">All times are German local time. Data, fetch scripts and models are in the project repository and can be re-run. Not an official forecast.</p></footer>
+ <div class="panel repo-note">
+  <h3>All data and models are open</h3>
+  <p>Everything behind this report is in the public repository <a href="https://github.com/jphme/energy-germany">github.com/jphme/energy-germany</a>: the fetch scripts and processed data, the gas and power models with their documentation, and the daily GitHub Action that rebuilds this page. You can check every number or use it for your own scenarios: change the supply cases, demand response or weather years in <code>model/gas_model.py</code> and re-run the pipeline (see “Run it locally” in the README).</p>
+ </div>
+ <footer><p style="margin-top:16px">All times are German local time. Not an official forecast.</p></footer>
 </div></section>
 
 <div class="tip" id="tip" role="status"></div>
