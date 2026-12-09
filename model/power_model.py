@@ -121,6 +121,10 @@ def load_inputs() -> dict:
     hourly = pd.read_csv(DATA / "smard_winter_hourly.csv", index_col=0)
     hourly.index = pd.to_datetime(hourly.index, utc=True).tz_convert(TZ)
     hourly = hourly[hourly.index < pd.Timestamp.now(tz=TZ).normalize()]   # complete days only
+    # SMARD publishes with a lag of several hours: drop the trailing hours that are not published yet,
+    # otherwise empty evening hours turn the wind percentiles (and every scenario margin) into NaN
+    key = hourly[["actual_load_mw", "gen_wind_onshore_mw", "gen_wind_offshore_mw"]].notna().all(axis=1)
+    hourly = hourly.loc[: key[key].index.max()]
     hourly["wind_mw"] = hourly["gen_wind_onshore_mw"] + hourly["gen_wind_offshore_mw"]
     hourly["net_import_mw"] = -hourly["physical_net_export_mw"]
     hourly["winter"] = winter_label(hourly.index)
@@ -267,7 +271,7 @@ def build_stack(h: pd.DataFrame, inst: pd.DataFrame) -> dict:
     # wind capacity factor percentiles (hourly, evening, winters 2023-2026), scaled to the 2026 fleet
     hw = h[evening_mask(h, WIND_CF_WINTERS)].copy()
     wcap = hw["winter"].map(lambda w: inst.loc[min(w, 2026), "wind_onshore_gw"] + inst.loc[min(w, 2026), "wind_offshore_gw"])
-    cf = (hw["wind_mw"] / 1000) / wcap
+    cf = ((hw["wind_mw"] / 1000) / wcap).dropna()
     fleet = float(cap26["wind_onshore_gw"] + cap26["wind_offshore_gw"])
     wind = dict(fleet_gw=fleet, cf_p1=float(np.percentile(cf, 1)), cf_p5=float(np.percentile(cf, WIND_PCTL_S2)),
                 cf_min=float(cf.min()), cf_median=float(cf.median()), n_hours=int(len(cf)),
@@ -354,6 +358,8 @@ def compute_scenario(name: str, sc: dict, stack: dict, pt: dict, obs: dict, ov: 
     # gas level that would balance the scenario (with reserve called): gas = gas - margin_r  (can exceed what plants can deliver)
     gas_needed = comp["gas"] - margin_r
     def verdict(mr):
+        if not np.isfinite(mr):
+            return "no result (input data missing)"
         if mr < 0:
             return "load shedding needed"
         if mr < THIN_MARGIN_GW:
@@ -361,8 +367,8 @@ def compute_scenario(name: str, sc: dict, stack: dict, pt: dict, obs: dict, ov: 
         return "no shedding"
     return dict(scenario=name, label=sc["label"], temp_c=(None if sc["temp"] is None else sc["temp"]), load_gw=load, load_p90_gw=load_p90,
                 components=comp, reserve_callable_gw=reserve, supply_market_gw=market, margin_market_gw=margin_m,
-                margin_with_reserve_gw=margin_r, margin_with_reserve_p90_load_gw=margin_r_p90, shortfall_gw=max(0.0, -margin_r),
-                shortfall_p90_load_gw=max(0.0, -margin_r_p90), verdict=verdict(margin_r), verdict_p90_load=verdict(margin_r_p90),
+                margin_with_reserve_gw=margin_r, margin_with_reserve_p90_load_gw=margin_r_p90, shortfall_gw=(max(0.0, -margin_r) if np.isfinite(margin_r) else float("nan")),
+                shortfall_p90_load_gw=(max(0.0, -margin_r_p90) if np.isfinite(margin_r_p90) else float("nan")), verdict=verdict(margin_r), verdict_p90_load=verdict(margin_r_p90),
                 gas_needed_to_balance_gw=gas_needed, retention=retention)
 
 

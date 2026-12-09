@@ -1,100 +1,24 @@
 {
-  "started": "2026-12-09T09:51:11+00:00",
+  "started": "2026-12-09T11:18:03+00:00",
   "steps": {
-    "fetch_temperature": {
-      "script": "scripts/fetch_temperature.py",
-      "status": "ok",
-      "seconds": 4.3
-    },
-    "fetch_temperature_dwd": {
-      "script": "scripts/fetch_temperature_dwd.py",
-      "status": "ok",
-      "seconds": 11.0
-    },
-    "fetch_gas_storage": {
-      "script": "scripts/fetch_gas_storage.py",
-      "status": "ok",
-      "seconds": 23.5
-    },
-    "fetch_smard": {
-      "script": "scripts/fetch_smard.py",
-      "status": "ok",
-      "seconds": 11.9
-    },
-    "fetch_energycharts_power": {
-      "script": "scripts/fetch_energycharts_power.py",
-      "status": "ok",
-      "seconds": 64.7
-    },
-    "fetch_gas_supply": {
-      "script": "scripts/fetch_gas_supply.py",
-      "status": "ok",
-      "seconds": 138.6
-    },
-    "fetch_energycharts_prices_flows": {
-      "script": "scripts/fetch_energycharts_prices_flows.py",
-      "status": "ok",
-      "seconds": 114.5
-    },
-    "fetch_energycharts_frequency": {
-      "script": "scripts/fetch_energycharts_frequency.py",
-      "status": "ok",
-      "seconds": 39.1
-    },
-    "fetch_gie": {
-      "script": "scripts/fetch_gie.py --no-company",
-      "status": "ok",
-      "seconds": 306.7
-    },
-    "analyze_lng": {
-      "script": "scripts/analyze_lng.py",
-      "status": "ok",
-      "seconds": 0.6
-    },
-    "model_gas": {
-      "script": "model/gas_model.py",
-      "status": "ok",
-      "seconds": 38.0
-    },
-    "model_gas_doc": {
-      "script": "model/make_gas_doc.py",
-      "status": "ok",
-      "seconds": 0.0
-    },
-    "model_power": {
-      "script": "model/power_model.py",
-      "status": "ok",
-      "seconds": 2.0
-    },
-    "build_site_data": {
-      "script": "scripts/build_site_data.py",
-      "status": "ok",
-      "seconds": 0.8
-    },
-    "make_charts": {
-      "script": "scripts/make_charts.py",
-      "status": "ok",
-      "seconds": 2.7
-    },
     "assess": {
       "script": "scripts/assess.py",
       "status": "ok",
-      "seconds": 7.2
+      "seconds": 6.7
     },
     "build_dashboard_data": {
       "script": "scripts/build_dashboard_data.py",
       "status": "ok",
-      "seconds": 0.1
+      "seconds": 0.0
     },
     "translate_de": {
       "script": "scripts/translate_de.py",
       "status": "ok",
-      "seconds": 5.6
+      "seconds": 13.1
     }
   },
-  "fetch_seconds": 468.9,
-  "finished": "2026-12-09T09:59:57+00:00",
-  "total_seconds": 525.8,
+  "finished": "2026-12-09T11:18:23+00:00",
+  "total_seconds": 19.9,
   "all_fetch_failed": false,
   "model_failed": false
 }

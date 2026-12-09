@@ -197,47 +197,47 @@
   ],
   "next_checkpoint": {
    "date": "2027-01-01",
-   "central_pct": 39.74,
-   "warning_below_pct": 37.75,
+   "central_pct": 39.7,
+   "warning_below_pct": 37.8,
    "current_pct": 46.6
   }
  },
  "scenarios_power": {
   "S1": {
    "label": "3 Dec 2026 17:00 as observed (+4 C)",
-   "margin_with_reserve_gw": 5.967,
-   "margin_with_reserve_p90_load_gw": 5.967,
+   "margin_with_reserve_gw": 5.971,
+   "margin_with_reserve_p90_load_gw": 5.971,
    "verdict": "no shedding"
   },
   "S2": {
    "label": "Cold Dunkelflaute, -5 C daily mean",
-   "margin_with_reserve_gw": null,
-   "margin_with_reserve_p90_load_gw": null,
+   "margin_with_reserve_gw": 9.009,
+   "margin_with_reserve_p90_load_gw": 5.966,
    "verdict": "no shedding"
   },
   "S3": {
    "label": "Extreme cold -10 C (Feb 2012) + Dunkelflaute",
-   "margin_with_reserve_gw": null,
-   "margin_with_reserve_p90_load_gw": null,
+   "margin_with_reserve_gw": 5.007,
+   "margin_with_reserve_p90_load_gw": 1.949,
    "verdict": "no shedding"
   },
   "S4": {
    "label": "S3 + imports limited to 5 GW",
-   "margin_with_reserve_gw": null,
-   "margin_with_reserve_p90_load_gw": null,
-   "verdict": "no shedding"
+   "margin_with_reserve_gw": -5.595,
+   "margin_with_reserve_p90_load_gw": -8.654,
+   "verdict": "load shedding needed"
   },
   "S5": {
    "label": "S3 + gas shortage",
-   "margin_with_reserve_gw": null,
-   "margin_with_reserve_p90_load_gw": null,
-   "verdict": "no shedding"
+   "margin_with_reserve_gw": -8.854,
+   "margin_with_reserve_p90_load_gw": -11.912,
+   "verdict": "load shedding needed"
   },
   "S6": {
    "label": "S5 + imports limited to 5 GW",
-   "margin_with_reserve_gw": null,
-   "margin_with_reserve_p90_load_gw": null,
-   "verdict": "no shedding"
+   "margin_with_reserve_gw": -19.456,
+   "margin_with_reserve_p90_load_gw": -22.514,
+   "verdict": "load shedding needed"
   }
  },
  "data_issues": []
