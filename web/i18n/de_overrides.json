@@ -1,0 +1,50 @@
+{
+ "title": {
+  "en": "Germany Winter Energy Monitor",
+  "de": "Winter-Energiemonitor Deutschland"
+ },
+ "headline": {
+  "en": "In {n} of {of} past weather years, today's storage and supply would leave a gas gap of more than 1 TWh this winter. That is about one winter in {k}.",
+  "de": "In {n} von {of} vergangenen Wetterjahren würden der heutige Speicherstand und die heutigen Importe in diesem Winter eine Versorgungslücke von mehr als 1 TWh hinterlassen. Das ist etwa einer von {k} Wintern."
+ },
+ "kpi_lng": {
+  "en": "LNG send-out",
+  "de": "LNG-Einspeisung"
+ },
+ "kpi_norway": {
+  "en": "Norway pipeline gas",
+  "de": "Pipelinegas aus Norwegen"
+ },
+ "lng_title": {
+  "en": "LNG send-out from German terminals",
+  "de": "LNG-Einspeisung der deutschen Terminals"
+ },
+ "lng_cap": {
+  "en": "GWh per day. Line: technical send-out capacity (DTRS). In the last 7 days the terminals ran at {u} % of capacity.",
+  "de": "GWh pro Tag. Linie: technische Einspeisekapazität (DTRS). In den letzten 7 Tagen waren die Terminals zu {u} % ausgelastet."
+ },
+ "lng_sendout": {
+  "en": "send-out",
+  "de": "Einspeisung"
+ },
+ "scen_cap": {
+  "en": "Out of 76 replayed winters (1950/51 to 2025/26, adjusted to today's climate). The supply cases differ in imports; none has a probability attached. A gap is demand that storage and imports cannot cover before prices or curtailment cut demand.",
+  "de": "Von 76 durchgespielten Wintern (1950/51 bis 2025/26, an das heutige Klima angepasst). Die Versorgungsfälle unterscheiden sich bei den Importen; keinem ist eine Wahrscheinlichkeit zugeordnet. Eine Versorgungslücke ist Nachfrage, die Speicher und Importe nicht decken können, bevor hohe Preise oder Abschaltungen die Nachfrage senken."
+ },
+ "method_2": {
+  "en": "The gas model replays the daily temperatures of 76 past winters (adjusted for warming) against today's storage level. Demand follows temperature; imports stay at recent levels in the central case; how much gas storage can deliver per day falls as it empties.",
+  "de": "Das Gasmodell spielt die täglichen Temperaturen von 76 vergangenen Wintern (um die Erwärmung bereinigt) ab dem heutigen Speicherstand durch. Die Nachfrage folgt der Temperatur; die Importe bleiben im zentralen Fall auf dem Niveau der letzten Wochen; wie viel Gas die Speicher pro Tag abgeben können, sinkt, je leerer sie werden."
+ },
+ "method_3": {
+  "en": "Counts of weather years show how sensitive the outcome is to weather and assumptions. They are not calibrated probabilities, and they move by one or two from day to day as recent flow data are revised.",
+  "de": "Die Zahl der Wetterjahre zeigt, wie stark das Ergebnis von Wetter und Annahmen abhängt. Sie ist keine kalibrierte Wahrscheinlichkeit und schwankt von Tag zu Tag um ein oder zwei, wenn die Flussdaten der letzten Tage korrigiert werden."
+ },
+ "price_cap": {
+  "en": "EUR/MWh. Bar: daily mean; whisker: lowest and highest quarter-hour.",
+  "de": "EUR/MWh. Balken: Tagesmittel; Strich: niedrigste und höchste Viertelstunde."
+ },
+ "verdict_watch": {
+  "en": "Watch",
+  "de": "Beobachten"
+ }
+}

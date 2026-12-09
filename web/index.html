@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Germany Winter Energy Monitor</title>
+<meta name="description" content="Daily monitor of Germany's winter energy supply: gas storage, scenarios for a gas shortage by weather year, LNG, and the power system.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#eef1f3,#101315);--panel:light-dark(#d5dbe0,#1c2125);--card:light-dark(#ffffff,#181c1f);
+--ink:light-dark(#0e1113,#eef1f3);--ink2:light-dark(#4b555d,#a2adb5);--line:light-dark(#c3cbd1,#323a40);--grid:light-dark(#e3e8ec,#262d32);
+--alarm:#e8251a;--alarm-soft:light-dark(#fde3e1,#3a1816);--ok:light-dark(#137a3a,#4cc274);
+--past:light-dark(#8a96a0,#6d7880);--past2:light-dark(#c4ccd2,#3b444b);
+--c-bio:light-dark(#1f9e7a,#1fae88);--c-lignite:light-dark(#9a5b22,#b06a2a);--c-coal:light-dark(#5a5fc0,#8a8ee0);--c-gas:light-dark(#e8731c,#e8731c);
+--c-woff:light-dark(#1c5fa8,#2f6cc0);--c-won:light-dark(#58a9e6,#55a2dc);--c-solar:light-dark(#e0a800,#bd8c00);--c-import:light-dark(#c0569a,#d368ad);--c-other:light-dark(#aab4bc,#4a545b)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3,.v{font-family:"Inter Tight",Inter,system-ui,sans-serif;letter-spacing:-.02em}
+h1{font-size:clamp(26px,3.4vw,38px);line-height:1.08;margin:0;font-weight:700}
+h2{font-size:clamp(21px,2.4vw,27px);line-height:1.15;margin:0 0 14px;font-weight:700}
+h3{font-size:16px;line-height:1.3;margin:0 0 2px;font-weight:600}
+p{margin:0 0 10px;max-width:76ch}
+a{color:inherit;text-underline-offset:2px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 max(3vw,14px)}
+header{background:var(--panel);border-bottom:3px solid var(--ink);padding:22px 0 20px}
+.hrow{display:flex;justify-content:space-between;gap:12px 20px;align-items:flex-start;flex-wrap:wrap}
+.sub{color:var(--ink2);margin:6px 0 0;font-size:15px}
+.meta{font-size:13px;color:var(--ink2);margin-top:8px}
+.tools{display:flex;gap:10px;align-items:center;font-size:14px;flex-wrap:wrap}
+.tools button{font:inherit;font-weight:600;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:7px 12px;cursor:pointer}
+.tools button:hover{border-color:var(--ink)}
+.verdict{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 16px;align-items:start;margin-top:18px;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--ink2);border-radius:6px;padding:14px 16px}
+.verdict.warning{border-left-color:var(--alarm);background:var(--alarm-soft)}
+.badge{font-family:"Inter Tight",sans-serif;font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.06em;padding:4px 9px;border-radius:4px;background:var(--ink);color:var(--card);white-space:nowrap;margin-top:3px}
+.warning .badge{background:var(--alarm);color:#fff}
+.verdict .big{font-family:"Inter Tight",sans-serif;font-weight:600;font-size:clamp(18px,2vw,22px);line-height:1.3;margin:0 0 6px}
+.verdict .small{font-size:14px;color:var(--ink2);margin:0}
+section{padding:30px 0 8px}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:18px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:10px 14px}
+.kpi .k{font-size:13px;color:var(--ink2)}
+.kpi .v{font-weight:600;font-size:clamp(22px,2.4vw,28px);line-height:1.15;white-space:nowrap}
+.kpi .v small{font-size:14px;font-weight:500;color:var(--ink2);margin-left:3px}
+.kpi .d{font-size:13px;color:var(--ink2)}
+.kpi.alarm{border-left:5px solid var(--alarm)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:16px}
+.cap{font-size:13px;color:var(--ink2);margin:2px 0 8px;max-width:90ch}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.g32{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:16px}
+.stack{display:grid;gap:16px}
+.fig{position:relative;width:100%}
+.fig svg{display:block;width:100%;overflow:visible}
+svg text{font:12.5px Inter,system-ui,sans-serif;fill:var(--ink2)}
+svg .lbl{fill:var(--ink);font-weight:600}
+svg text.halo{paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round}
+.axis path,.axis line{stroke:var(--line)}
+.gridl line{stroke:var(--grid)}.gridl path{display:none}
+.legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--ink2);margin:4px 0 6px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.legend i.ln{height:3px;border-radius:2px;vertical-align:3px;width:16px}
+.legend i.dash{height:0;border-top:2px dashed var(--alarm);border-radius:0;vertical-align:3px;width:16px;background:none}
+.tip{position:absolute;pointer-events:none;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:8px 10px;font-size:13px;line-height:1.4;box-shadow:0 4px 14px rgb(0 0 0/.14);z-index:4;min-width:150px;display:none}
+.tip .r{display:flex;justify-content:space-between;gap:12px}.tip .r span:last-child{font-variant-numeric:tabular-nums;white-space:nowrap}
+.named{display:grid;gap:0;font-size:14px}
+.named div{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:4px 14px;padding:7px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.named div:last-child{border-bottom:0}
+.named .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.named .gap{color:var(--alarm);font-weight:600}
+.assess{font-size:15px}
+.assess ul{margin:4px 0 12px;padding-left:20px}.assess li{margin:2px 0}
+.note{font-size:13px;color:var(--ink2)}
+footer{padding:26px 0 40px;font-size:13px;color:var(--ink2)}
+footer p{max-width:100ch}
+@media(max-width:900px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.g2,.g32{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.kpi .v{font-size:21px}.verdict{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <div class="hrow">
+   <div><h1 data-t="title"></h1><p class="sub" data-t="subtitle"></p></div>
+   <div class="tools"><button id="lang" type="button"></button><a id="full" href="report/"></a></div>
+  </div>
+  <div class="meta" id="updated"></div>
+  <div class="verdict" id="verdict"></div>
+  <div class="kpis" id="kpis"></div>
+  <p class="note" id="issues" hidden></p>
+ </div>
+</header>
+<main class="wrap">
+ <section>
+  <h2 data-t="sec_gas"></h2>
+  <div class="panel"><h3 data-t="storage_title"></h3><p class="cap" data-t="storage_cap"></p><div class="legend" id="lg-storage"></div><div class="fig" id="f-storage"></div></div>
+ </section>
+ <section>
+  <h2 data-t="sec_scen"></h2>
+  <div class="g32">
+   <div class="panel"><h3 data-t="replay_title"></h3><p class="cap" data-t="replay_cap"></p><div class="fig" id="f-replay"></div></div>
+   <div class="stack">
+    <div class="panel"><h3 data-t="scen_title"></h3><p class="cap" data-t="scen_cap"></p><div class="fig" id="f-scen"></div></div>
+    <div class="panel"><h3 data-t="named_title"></h3><div class="named" id="named"></div></div>
+   </div>
+  </div>
+ </section>
+ <section>
+  <h2 data-t="sec_supply"></h2>
+  <div class="g2">
+   <div class="panel"><h3 data-t="lng_title"></h3><p class="cap" id="lng-cap"></p><div class="legend" id="lg-lng"></div><div class="fig" id="f-lng"></div></div>
+   <div class="panel"><h3 data-t="temp_title"></h3><p class="cap" data-t="temp_cap"></p><div class="legend" id="lg-temp"></div><div class="fig" id="f-temp"></div></div>
+  </div>
+ </section>
+ <section>
+  <h2 data-t="sec_power"></h2>
+  <div class="panel"><h3 data-t="mix_title"></h3><p class="cap" data-t="mix_cap"></p><div class="legend" id="lg-mix"></div><div class="fig" id="f-mix"></div></div>
+  <div class="g2" style="margin-top:16px">
+   <div class="panel"><h3 data-t="price_title"></h3><p class="cap" data-t="price_cap"></p><div class="fig" id="f-price"></div></div>
+   <div class="panel"><h3 data-t="pscen_title"></h3><p class="cap" data-t="pscen_cap"></p><div class="fig" id="f-pscen"></div></div>
+  </div>
+ </section>
+ <section>
+  <h2 data-t="sec_assess"></h2>
+  <div class="panel"><div class="assess" id="assess"></div><p class="note" id="assess-note"></p></div>
+ </section>
+ <section>
+  <h2 data-t="sec_method"></h2>
+  <div class="panel note" style="font-size:14px"><p data-t="method_1"></p><p data-t="method_2"></p><p data-t="method_3"></p><p data-t="method_4"></p></div>
+ </section>
+</main>
+<footer><div class="wrap"><p data-t="sources"></p><p data-t="disclaimer"></p></div></footer>
+<div class="tip" id="tip"></div>
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

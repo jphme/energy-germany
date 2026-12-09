@@ -2,6 +2,8 @@
 
 An open, daily-updated picture of Germany's winter energy supply: gas storage and flows, the electricity system, temperatures, and a scenario model that asks how often gas or power would run short if this winter had the weather of past winters. A GitHub Action refreshes the data, re-runs the models, redraws the charts and writes a short assessment every morning.
 
+**Dashboard:** [jph.me/energy-germany](https://jph.me/energy-germany/) (English and German, updated daily). The full report with the method is at [jph.me/energy-germany/report](https://jph.me/energy-germany/report/).
+
 ## Today's assessment
 
 <!-- ASSESSMENT:START -->
@@ -40,7 +42,7 @@ Data note: these update steps failed today: fetch_gie.
 
 ![LNG send-out by terminal](charts/lng_sendout.png)
 
-An interactive report is in `site/` (optional GitHub Pages deployment, see below).
+The interactive dashboard is in `web/`, the full report in `site/`; both are published with GitHub Pages (see below).
 
 ## How the scenarios work
 
@@ -79,12 +81,14 @@ Per-step status is written to `report/status.json`. Without `ANTHROPIC_API_KEY` 
 
 ## Daily GitHub Action
 
-`.github/workflows/daily.yml` runs at about 06:30 UTC, restores the raw-data cache, runs the pipeline and commits `data/processed`, `model/out`, `charts`, `report`, `site/data` and this README with one bot commit.
+`.github/workflows/daily.yml` runs at about 06:30 UTC, restores the raw-data cache, runs the pipeline and commits `data/processed`, `model/out`, `charts`, `report`, `site/data`, `web/data` and this README with one bot commit. `.github/workflows/pages.yml` then publishes the dashboard (`web/`) at the site root and the full report (`site/`) under `/report/`; it also runs when page code changes on `main`.
+
+The dashboard's German version comes from `scripts/translate_de.py`: Claude Haiku translates the interface strings once and the day's assessment every morning (a few cents a month). Reviewed German wording in `web/i18n/de_overrides.json` takes precedence as long as its English source is unchanged; anything not yet translated shows in English.
 
 Set up once:
 
 1. Repository secrets `ANTHROPIC_API_KEY` (assessment text) and `AGSI_API_KEY` (GIE data). Both are optional; without them the run falls back to the template text and skips GIE. The workflow grants itself write access to commit, so the repository's default workflow permissions can stay read-only.
-2. Optional: Settings, Pages, Source **GitHub Actions**, and add the repository variable `PAGES_ENABLED` = `true` (Settings, Secrets and variables, Actions, Variables). `.github/workflows/pages.yml` then publishes `site/` after every successful daily run. On a private repository the Pages site itself is public unless the account is on GitHub Enterprise.
+2. Settings, Pages, Source **GitHub Actions**, and the repository variable `PAGES_ENABLED` = `true` (both done for this repository). Without the variable the Pages workflow is skipped. On a private repository the Pages site itself is public unless the account is on GitHub Enterprise.
 
 ## Limitations
 

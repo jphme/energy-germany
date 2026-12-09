@@ -1,11 +1,14 @@
 name: Deploy site to GitHub Pages
 
-# Optional: needs Settings > Pages > Source "GitHub Actions" and the repository
-# variable PAGES_ENABLED=true; without it the daily trigger is skipped instead of failing.
+# Publishes the dashboard (web/) and the full report (site/). Needs Settings > Pages > Source
+# "GitHub Actions" and the repository variable PAGES_ENABLED=true; without it the run is skipped.
 on:
   workflow_run:
     workflows: ["Daily update"]
     types: [completed]
+  push:  # page code changes go live without waiting for the next daily run
+    branches: [main]
+    paths: ["web/**", "site/**", ".github/workflows/pages.yml"]
   workflow_dispatch:
 
 permissions:
@@ -19,7 +22,7 @@ concurrency:
 
 jobs:
   deploy:
-    if: ${{ vars.PAGES_ENABLED == 'true' && (github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success') }}
+    if: ${{ vars.PAGES_ENABLED == 'true' && (github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success') }}
     runs-on: ubuntu-latest
     environment:
       name: github-pages
@@ -29,8 +32,14 @@ jobs:
         with:
           ref: main
       - uses: actions/configure-pages@v6
+      # Dashboard (web/) at the root, the full English report (site/) under /report/
+      - name: Assemble site
+        run: |
+          mkdir -p _site/report
+          cp -r web/. _site/
+          cp -r site/index.html site/*.js site/data _site/report/
       - uses: actions/upload-pages-artifact@v5
         with:
-          path: site
+          path: _site
       - id: deployment
         uses: actions/deploy-pages@v5

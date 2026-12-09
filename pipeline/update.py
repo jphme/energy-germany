@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Daily update orchestrator: fetch -> models -> site data -> charts -> assessment.
+"""Daily update orchestrator: fetch -> models -> site data -> charts -> assessment -> dashboard (+ German).
 
 Each step runs as a subprocess with a timeout. Fetch steps never stop the run;
 the run exits non-zero only if every fetch step failed or a model step failed.
@@ -43,6 +43,8 @@ STEPS = [
     ("build_site_data", "build", "scripts/build_site_data.py", 300),
     ("make_charts", "build", "scripts/make_charts.py", 300),
     ("assess", "build", "scripts/assess.py", 300),
+    ("build_dashboard_data", "build", "scripts/build_dashboard_data.py", 120),
+    ("translate_de", "build", "scripts/translate_de.py", 300),
 ]
 
 
