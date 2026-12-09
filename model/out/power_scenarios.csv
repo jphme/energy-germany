@@ -1,8 +1,8 @@
 scenario,component,gw,kind,label
 S1,peak_load_expected,73.215,load,3 Dec 2026 17:00 as observed (+4 C)
 S1,peak_load_p90,73.215,load,3 Dec 2026 17:00 as observed (+4 C)
-S1,lignite,12.714,available,3 Dec 2026 17:00 as observed (+4 C)
-S1,hard_coal,8.009,available,3 Dec 2026 17:00 as observed (+4 C)
+S1,lignite,12.712,available,3 Dec 2026 17:00 as observed (+4 C)
+S1,hard_coal,8.008,available,3 Dec 2026 17:00 as observed (+4 C)
 S1,other_conventional,2.538,available,3 Dec 2026 17:00 as observed (+4 C)
 S1,gas,19.925,available,3 Dec 2026 17:00 as observed (+4 C)
 S1,biomass,5.074,available,3 Dec 2026 17:00 as observed (+4 C)
@@ -15,15 +15,15 @@ S1,wind,1.661,available,3 Dec 2026 17:00 as observed (+4 C)
 S1,unreported_other,1.149,available,3 Dec 2026 17:00 as observed (+4 C)
 S1,net_imports,12.518,available,3 Dec 2026 17:00 as observed (+4 C)
 S1,netzreserve_callable,2.371,reserve,3 Dec 2026 17:00 as observed (+4 C)
-S1,supply_market,76.815,result,3 Dec 2026 17:00 as observed (+4 C)
-S1,margin_market,3.6,result,3 Dec 2026 17:00 as observed (+4 C)
-S1,margin_with_reserve,5.971,result,3 Dec 2026 17:00 as observed (+4 C)
-S1,margin_with_reserve_p90_load,5.971,result,3 Dec 2026 17:00 as observed (+4 C)
+S1,supply_market,76.812,result,3 Dec 2026 17:00 as observed (+4 C)
+S1,margin_market,3.596,result,3 Dec 2026 17:00 as observed (+4 C)
+S1,margin_with_reserve,5.967,result,3 Dec 2026 17:00 as observed (+4 C)
+S1,margin_with_reserve_p90_load,5.967,result,3 Dec 2026 17:00 as observed (+4 C)
 S1,shortfall,0.0,result,3 Dec 2026 17:00 as observed (+4 C)
-S2,peak_load_expected,75.531,load,"Cold Dunkelflaute, -5 C daily mean"
-S2,peak_load_p90,78.577,load,"Cold Dunkelflaute, -5 C daily mean"
-S2,lignite,12.714,available,"Cold Dunkelflaute, -5 C daily mean"
-S2,hard_coal,8.009,available,"Cold Dunkelflaute, -5 C daily mean"
+S2,peak_load_expected,75.614,load,"Cold Dunkelflaute, -5 C daily mean"
+S2,peak_load_p90,78.657,load,"Cold Dunkelflaute, -5 C daily mean"
+S2,lignite,12.712,available,"Cold Dunkelflaute, -5 C daily mean"
+S2,hard_coal,8.008,available,"Cold Dunkelflaute, -5 C daily mean"
 S2,other_conventional,2.538,available,"Cold Dunkelflaute, -5 C daily mean"
 S2,gas,19.925,available,"Cold Dunkelflaute, -5 C daily mean"
 S2,biomass,5.074,available,"Cold Dunkelflaute, -5 C daily mean"
@@ -32,19 +32,19 @@ S2,pumped_storage,5.883,available,"Cold Dunkelflaute, -5 C daily mean"
 S2,battery,5.0,available,"Cold Dunkelflaute, -5 C daily mean"
 S2,other_renewable,0.122,available,"Cold Dunkelflaute, -5 C daily mean"
 S2,solar,0.0,available,"Cold Dunkelflaute, -5 C daily mean"
-S2,wind,4.013,available,"Cold Dunkelflaute, -5 C daily mean"
+S2,wind,,available,"Cold Dunkelflaute, -5 C daily mean"
 S2,unreported_other,1.149,available,"Cold Dunkelflaute, -5 C daily mean"
 S2,net_imports,15.602,available,"Cold Dunkelflaute, -5 C daily mean"
 S2,netzreserve_callable,2.371,reserve,"Cold Dunkelflaute, -5 C daily mean"
-S2,supply_market,82.253,result,"Cold Dunkelflaute, -5 C daily mean"
-S2,margin_market,6.721,result,"Cold Dunkelflaute, -5 C daily mean"
-S2,margin_with_reserve,9.092,result,"Cold Dunkelflaute, -5 C daily mean"
-S2,margin_with_reserve_p90_load,6.047,result,"Cold Dunkelflaute, -5 C daily mean"
+S2,supply_market,,result,"Cold Dunkelflaute, -5 C daily mean"
+S2,margin_market,,result,"Cold Dunkelflaute, -5 C daily mean"
+S2,margin_with_reserve,,result,"Cold Dunkelflaute, -5 C daily mean"
+S2,margin_with_reserve_p90_load,,result,"Cold Dunkelflaute, -5 C daily mean"
 S2,shortfall,0.0,result,"Cold Dunkelflaute, -5 C daily mean"
-S3,peak_load_expected,77.212,load,Extreme cold -10 C (Feb 2012) + Dunkelflaute
-S3,peak_load_p90,80.273,load,Extreme cold -10 C (Feb 2012) + Dunkelflaute
-S3,lignite,12.714,available,Extreme cold -10 C (Feb 2012) + Dunkelflaute
-S3,hard_coal,8.009,available,Extreme cold -10 C (Feb 2012) + Dunkelflaute
+S3,peak_load_expected,77.294,load,Extreme cold -10 C (Feb 2012) + Dunkelflaute
+S3,peak_load_p90,80.353,load,Extreme cold -10 C (Feb 2012) + Dunkelflaute
+S3,lignite,12.712,available,Extreme cold -10 C (Feb 2012) + Dunkelflaute
+S3,hard_coal,8.008,available,Extreme cold -10 C (Feb 2012) + Dunkelflaute
 S3,other_conventional,2.538,available,Extreme cold -10 C (Feb 2012) + Dunkelflaute
 S3,gas,19.925,available,Extreme cold -10 C (Feb 2012) + Dunkelflaute
 S3,biomass,5.074,available,Extreme cold -10 C (Feb 2012) + Dunkelflaute
@@ -53,19 +53,19 @@ S3,pumped_storage,5.883,available,Extreme cold -10 C (Feb 2012) + Dunkelflaute
 S3,battery,5.0,available,Extreme cold -10 C (Feb 2012) + Dunkelflaute
 S3,other_renewable,0.122,available,Extreme cold -10 C (Feb 2012) + Dunkelflaute
 S3,solar,0.0,available,Extreme cold -10 C (Feb 2012) + Dunkelflaute
-S3,wind,1.691,available,Extreme cold -10 C (Feb 2012) + Dunkelflaute
+S3,wind,,available,Extreme cold -10 C (Feb 2012) + Dunkelflaute
 S3,unreported_other,1.149,available,Extreme cold -10 C (Feb 2012) + Dunkelflaute
 S3,net_imports,15.602,available,Extreme cold -10 C (Feb 2012) + Dunkelflaute
 S3,netzreserve_callable,2.371,reserve,Extreme cold -10 C (Feb 2012) + Dunkelflaute
-S3,supply_market,79.93,result,Extreme cold -10 C (Feb 2012) + Dunkelflaute
-S3,margin_market,2.719,result,Extreme cold -10 C (Feb 2012) + Dunkelflaute
-S3,margin_with_reserve,5.09,result,Extreme cold -10 C (Feb 2012) + Dunkelflaute
-S3,margin_with_reserve_p90_load,2.028,result,Extreme cold -10 C (Feb 2012) + Dunkelflaute
+S3,supply_market,,result,Extreme cold -10 C (Feb 2012) + Dunkelflaute
+S3,margin_market,,result,Extreme cold -10 C (Feb 2012) + Dunkelflaute
+S3,margin_with_reserve,,result,Extreme cold -10 C (Feb 2012) + Dunkelflaute
+S3,margin_with_reserve_p90_load,,result,Extreme cold -10 C (Feb 2012) + Dunkelflaute
 S3,shortfall,0.0,result,Extreme cold -10 C (Feb 2012) + Dunkelflaute
-S4,peak_load_expected,77.212,load,S3 + imports limited to 5 GW
-S4,peak_load_p90,80.273,load,S3 + imports limited to 5 GW
-S4,lignite,12.714,available,S3 + imports limited to 5 GW
-S4,hard_coal,8.009,available,S3 + imports limited to 5 GW
+S4,peak_load_expected,77.294,load,S3 + imports limited to 5 GW
+S4,peak_load_p90,80.353,load,S3 + imports limited to 5 GW
+S4,lignite,12.712,available,S3 + imports limited to 5 GW
+S4,hard_coal,8.008,available,S3 + imports limited to 5 GW
 S4,other_conventional,2.538,available,S3 + imports limited to 5 GW
 S4,gas,19.925,available,S3 + imports limited to 5 GW
 S4,biomass,5.074,available,S3 + imports limited to 5 GW
@@ -74,19 +74,19 @@ S4,pumped_storage,5.883,available,S3 + imports limited to 5 GW
 S4,battery,5.0,available,S3 + imports limited to 5 GW
 S4,other_renewable,0.122,available,S3 + imports limited to 5 GW
 S4,solar,0.0,available,S3 + imports limited to 5 GW
-S4,wind,1.691,available,S3 + imports limited to 5 GW
+S4,wind,,available,S3 + imports limited to 5 GW
 S4,unreported_other,1.149,available,S3 + imports limited to 5 GW
 S4,net_imports,5.0,available,S3 + imports limited to 5 GW
 S4,netzreserve_callable,2.371,reserve,S3 + imports limited to 5 GW
-S4,supply_market,69.328,result,S3 + imports limited to 5 GW
-S4,margin_market,-7.884,result,S3 + imports limited to 5 GW
-S4,margin_with_reserve,-5.513,result,S3 + imports limited to 5 GW
-S4,margin_with_reserve_p90_load,-8.574,result,S3 + imports limited to 5 GW
-S4,shortfall,5.513,result,S3 + imports limited to 5 GW
-S5,peak_load_expected,77.212,load,S3 + gas shortage
-S5,peak_load_p90,80.273,load,S3 + gas shortage
-S5,lignite,12.714,available,S3 + gas shortage
-S5,hard_coal,8.009,available,S3 + gas shortage
+S4,supply_market,,result,S3 + imports limited to 5 GW
+S4,margin_market,,result,S3 + imports limited to 5 GW
+S4,margin_with_reserve,,result,S3 + imports limited to 5 GW
+S4,margin_with_reserve_p90_load,,result,S3 + imports limited to 5 GW
+S4,shortfall,0.0,result,S3 + imports limited to 5 GW
+S5,peak_load_expected,77.294,load,S3 + gas shortage
+S5,peak_load_p90,80.353,load,S3 + gas shortage
+S5,lignite,12.712,available,S3 + gas shortage
+S5,hard_coal,8.008,available,S3 + gas shortage
 S5,other_conventional,2.538,available,S3 + gas shortage
 S5,gas,6.3,available,S3 + gas shortage
 S5,biomass,5.074,available,S3 + gas shortage
@@ -95,19 +95,19 @@ S5,pumped_storage,5.883,available,S3 + gas shortage
 S5,battery,5.0,available,S3 + gas shortage
 S5,other_renewable,0.122,available,S3 + gas shortage
 S5,solar,0.0,available,S3 + gas shortage
-S5,wind,1.691,available,S3 + gas shortage
+S5,wind,,available,S3 + gas shortage
 S5,unreported_other,0.913,available,S3 + gas shortage
 S5,net_imports,15.602,available,S3 + gas shortage
 S5,netzreserve_callable,2.371,reserve,S3 + gas shortage
-S5,supply_market,66.07,result,S3 + gas shortage
-S5,margin_market,-11.142,result,S3 + gas shortage
-S5,margin_with_reserve,-8.771,result,S3 + gas shortage
-S5,margin_with_reserve_p90_load,-11.832,result,S3 + gas shortage
-S5,shortfall,8.771,result,S3 + gas shortage
-S6,peak_load_expected,77.212,load,S5 + imports limited to 5 GW
-S6,peak_load_p90,80.273,load,S5 + imports limited to 5 GW
-S6,lignite,12.714,available,S5 + imports limited to 5 GW
-S6,hard_coal,8.009,available,S5 + imports limited to 5 GW
+S5,supply_market,,result,S3 + gas shortage
+S5,margin_market,,result,S3 + gas shortage
+S5,margin_with_reserve,,result,S3 + gas shortage
+S5,margin_with_reserve_p90_load,,result,S3 + gas shortage
+S5,shortfall,0.0,result,S3 + gas shortage
+S6,peak_load_expected,77.294,load,S5 + imports limited to 5 GW
+S6,peak_load_p90,80.353,load,S5 + imports limited to 5 GW
+S6,lignite,12.712,available,S5 + imports limited to 5 GW
+S6,hard_coal,8.008,available,S5 + imports limited to 5 GW
 S6,other_conventional,2.538,available,S5 + imports limited to 5 GW
 S6,gas,6.3,available,S5 + imports limited to 5 GW
 S6,biomass,5.074,available,S5 + imports limited to 5 GW
@@ -116,15 +116,15 @@ S6,pumped_storage,5.883,available,S5 + imports limited to 5 GW
 S6,battery,5.0,available,S5 + imports limited to 5 GW
 S6,other_renewable,0.122,available,S5 + imports limited to 5 GW
 S6,solar,0.0,available,S5 + imports limited to 5 GW
-S6,wind,1.691,available,S5 + imports limited to 5 GW
+S6,wind,,available,S5 + imports limited to 5 GW
 S6,unreported_other,0.913,available,S5 + imports limited to 5 GW
 S6,net_imports,5.0,available,S5 + imports limited to 5 GW
 S6,netzreserve_callable,2.371,reserve,S5 + imports limited to 5 GW
-S6,supply_market,55.467,result,S5 + imports limited to 5 GW
-S6,margin_market,-21.744,result,S5 + imports limited to 5 GW
-S6,margin_with_reserve,-19.373,result,S5 + imports limited to 5 GW
-S6,margin_with_reserve_p90_load,-22.435,result,S5 + imports limited to 5 GW
-S6,shortfall,19.373,result,S5 + imports limited to 5 GW
+S6,supply_market,,result,S5 + imports limited to 5 GW
+S6,margin_market,,result,S5 + imports limited to 5 GW
+S6,margin_with_reserve,,result,S5 + imports limited to 5 GW
+S6,margin_with_reserve_p90_load,,result,S5 + imports limited to 5 GW
+S6,shortfall,0.0,result,S5 + imports limited to 5 GW
 S1,lignite,12.202,observed,3 Dec 2026 17:00 as observed (+4 C)
 S1,hard_coal,7.127,observed,3 Dec 2026 17:00 as observed (+4 C)
 S1,gas,19.525,observed,3 Dec 2026 17:00 as observed (+4 C)

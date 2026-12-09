@@ -1,52 +1,25 @@
 {
-  "fetched_on": "2026-12-08",
-  "api_calls": 16,
-  "agsi_vs_bnetza_derived": {
-    "overlap_days": 615,
-    "overlap_from": "2025-04-01",
-    "overlap_to": "2026-12-06",
-    "fill_pct_diff_old_minus_agsi": {
-      "mean": -0.0008,
-      "max_abs": 0.04,
-      "share_abs_gt_0.1pp": 0.0,
-      "share_abs_gt_0.5pp": 0.0
-    },
-    "storage_twh_diff_old_minus_agsi": {
-      "mean": -0.566,
-      "max_abs": 2.777
-    },
-    "wgv_old_constant": 247.5,
-    "wgv_agsi_min_max": [
-      244.54,
-      251.16
-    ],
-    "withdrawal_gwh_d_old_derived_minus_agsi_published": {
-      "n": 614,
-      "mean": -49.4,
-      "mean_abs": 67.8,
-      "max_abs": 3060.0,
-      "corr": 0.9702
-    }
-  },
+  "fetched_on": "2026-12-09",
+  "api_calls": 313,
   "agsi_de_last_row": {
-    "date": "2026-12-06",
-    "storage_twh": 117.326,
-    "fill_pct": 47.43,
-    "injection_gwh_d": 17.04,
-    "withdrawal_gwh_d": 1305.3,
-    "net_injection_gwh_d": -1288.26,
+    "date": "2026-12-07",
+    "storage_twh": 115.346,
+    "fill_pct": 46.63,
+    "injection_gwh_d": 17.17,
+    "withdrawal_gwh_d": 2040.6,
+    "net_injection_gwh_d": -2023.43,
     "working_gas_volume_twh": 247.356,
     "source": "GIE AGSI+ (country=DE aggregate; injection/withdrawal as published, not derived)"
   },
   "alsi_vs_entsog": {
-    "overlap_days": 1447,
+    "overlap_days": 1448,
     "overlap_from": "2022-12-20",
-    "overlap_to": "2026-12-06",
+    "overlap_to": "2026-12-07",
     "mean_alsi_minus_entsog_gwh_d": 2.9,
     "mean_abs_diff_gwh_d": 20.2,
-    "corr_daily": 0.9328,
+    "corr_daily": 0.933,
     "sum_ratio_alsi_over_entsog": 1.0122,
-    "corr_weekly": 0.9345,
+    "corr_weekly": 0.9353,
     "annual_twh": {
       "2022": {
         "alsi": 0.9,
@@ -65,8 +38,30 @@
         "entsog": 105.8
       },
       "2026": {
-        "alsi": 111.0,
-        "entsog": 111.2
+        "alsi": 111.5,
+        "entsog": 111.6
+      }
+    },
+    "per_terminal": {
+      "wilhelmshaven": {
+        "n": 1449,
+        "corr": 0.838,
+        "sum_ratio": 0.907
+      },
+      "brunsb": {
+        "n": 1406,
+        "corr": 0.999,
+        "sum_ratio": 0.999
+      },
+      "stade": {
+        "n": 40,
+        "corr": 0.997,
+        "sum_ratio": 1.008
+      },
+      "mukran": {
+        "n": 615,
+        "corr": 0.999,
+        "sum_ratio": 0.995
       }
     }
   }

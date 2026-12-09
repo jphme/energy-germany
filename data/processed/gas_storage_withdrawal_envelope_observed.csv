@@ -2,7 +2,7 @@ fill_pct_bin,n_days,max_gwh_d,p95_gwh_d,mean_gwh_d,source
 "(15, 25]",197,3431.0,1460.0,401.0,"own aggregation of gas_storage_de_daily.csv (BNetzA fill series), withdrawal derived from daily fill change"
 "(25, 35]",536,3809.0,1587.0,405.0,"own aggregation of gas_storage_de_daily.csv (BNetzA fill series), withdrawal derived from daily fill change"
 "(35, 45]",405,3344.0,2340.0,526.0,"own aggregation of gas_storage_de_daily.csv (BNetzA fill series), withdrawal derived from daily fill change"
-"(45, 55]",535,3426.0,2392.0,494.0,"own aggregation of gas_storage_de_daily.csv (BNetzA fill series), withdrawal derived from daily fill change"
+"(45, 55]",536,3426.0,2392.0,497.0,"own aggregation of gas_storage_de_daily.csv (BNetzA fill series), withdrawal derived from daily fill change"
 "(55, 65]",785,3995.0,1675.0,409.0,"own aggregation of gas_storage_de_daily.csv (BNetzA fill series), withdrawal derived from daily fill change"
 "(65, 75]",870,3354.0,1765.0,427.0,"own aggregation of gas_storage_de_daily.csv (BNetzA fill series), withdrawal derived from daily fill change"
 "(75, 85]",881,2680.0,1497.0,364.0,"own aggregation of gas_storage_de_daily.csv (BNetzA fill series), withdrawal derived from daily fill change"

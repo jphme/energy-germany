@@ -1,65 +1,72 @@
 group,item,value,unit,basis,source,note
-Norway (Dornum+Emden),import_mean_last7d,1470.3,GWh/d,2026-12-01..2026-12-07,"ENTSOG operationaldatas Physical Flow (DE TSOs), own aggregation",flow actually observed
-Norway (Dornum+Emden),import_max_observed_3y_p99,1490.6,GWh/d,2023-12-08..2026-12-07,"ENTSOG Physical Flow, own aggregation","99th percentile of daily flows = demonstrated deliverability, not a contractual capacity"
-Netherlands (VIP TTF-THE H+L),import_mean_last7d,625.2,GWh/d,2026-12-01..2026-12-07,"ENTSOG operationaldatas Physical Flow (DE TSOs), own aggregation",flow actually observed
-Netherlands (VIP TTF-THE H+L),import_max_observed_3y_p99,868.3,GWh/d,2023-12-08..2026-12-07,"ENTSOG Physical Flow, own aggregation","99th percentile of daily flows = demonstrated deliverability, not a contractual capacity"
-Belgium (VIP THE-ZTP),import_mean_last7d,647.8,GWh/d,2026-12-01..2026-12-07,"ENTSOG operationaldatas Physical Flow (DE TSOs), own aggregation",flow actually observed
-Belgium (VIP THE-ZTP),import_max_observed_3y_p99,812.0,GWh/d,2023-12-08..2026-12-07,"ENTSOG Physical Flow, own aggregation","99th percentile of daily flows = demonstrated deliverability, not a contractual capacity"
-Denmark,import_mean_last7d,5.0,GWh/d,2026-12-01..2026-12-07,"ENTSOG operationaldatas Physical Flow (DE TSOs), own aggregation",flow actually observed
-Denmark,import_max_observed_3y_p99,93.7,GWh/d,2023-12-08..2026-12-07,"ENTSOG Physical Flow, own aggregation","99th percentile of daily flows = demonstrated deliverability, not a contractual capacity"
-LNG Wilhelmshaven,import_mean_last7d,254.4,GWh/d,2026-12-01..2026-12-07,"ENTSOG operationaldatas Physical Flow (DE TSOs), own aggregation",flow actually observed
-LNG Wilhelmshaven,import_max_observed_3y_p99,292.6,GWh/d,2023-12-08..2026-12-07,"ENTSOG Physical Flow, own aggregation","99th percentile of daily flows = demonstrated deliverability, not a contractual capacity"
-LNG Brunsbuettel,import_mean_last7d,86.7,GWh/d,2026-12-01..2026-12-07,"ENTSOG operationaldatas Physical Flow (DE TSOs), own aggregation",flow actually observed
-LNG Brunsbuettel,import_max_observed_3y_p99,123.3,GWh/d,2023-12-08..2026-12-07,"ENTSOG Physical Flow, own aggregation","99th percentile of daily flows = demonstrated deliverability, not a contractual capacity"
-LNG Stade,import_mean_last7d,110.3,GWh/d,2026-12-01..2026-12-07,"ENTSOG operationaldatas Physical Flow (DE TSOs), own aggregation",flow actually observed
-LNG Stade,import_max_observed_3y_p99,163.1,GWh/d,2023-12-08..2026-12-07,"ENTSOG Physical Flow, own aggregation","99th percentile of daily flows = demonstrated deliverability, not a contractual capacity"
-LNG Mukran,import_mean_last7d,2.5,GWh/d,2026-12-01..2026-12-07,"ENTSOG operationaldatas Physical Flow (DE TSOs), own aggregation",flow actually observed
-LNG Mukran,import_max_observed_3y_p99,171.6,GWh/d,2023-12-08..2026-12-07,"ENTSOG Physical Flow, own aggregation","99th percentile of daily flows = demonstrated deliverability, not a contractual capacity"
-LNG total,import_mean_last7d,453.9,GWh/d,2026-12-01..2026-12-07,"ENTSOG operationaldatas Physical Flow (DE TSOs), own aggregation",flow actually observed
-LNG total,import_max_observed_3y_p99,517.2,GWh/d,2023-12-08..2026-12-07,"ENTSOG Physical Flow, own aggregation","99th percentile of daily flows = demonstrated deliverability, not a contractual capacity"
-All pipeline imports gross,import_mean_last7d,2748.4,GWh/d,2026-12-01..2026-12-07,"ENTSOG operationaldatas Physical Flow (DE TSOs), own aggregation",flow actually observed
-All pipeline imports gross,import_max_observed_3y_p99,2952.7,GWh/d,2023-12-08..2026-12-07,"ENTSOG Physical Flow, own aggregation","99th percentile of daily flows = demonstrated deliverability, not a contractual capacity"
-All imports gross,import_mean_last7d,3202.3,GWh/d,2026-12-01..2026-12-07,"ENTSOG operationaldatas Physical Flow (DE TSOs), own aggregation",flow actually observed
-All imports gross,import_max_observed_3y_p99,3350.1,GWh/d,2023-12-08..2026-12-07,"ENTSOG Physical Flow, own aggregation","99th percentile of daily flows = demonstrated deliverability, not a contractual capacity"
-Export AT,export_mean_last7d,203.4,GWh/d,2026-12-01..2026-12-07,ENTSOG Physical Flow (DE TSOs),gross exit flows; Brandov VIP exports to CZ exceed BNetzA CZ figure (see SOURCES)
-Export CZ,export_mean_last7d,86.1,GWh/d,2026-12-01..2026-12-07,ENTSOG Physical Flow (DE TSOs),gross exit flows; Brandov VIP exports to CZ exceed BNetzA CZ figure (see SOURCES)
-Export CH,export_mean_last7d,294.5,GWh/d,2026-12-01..2026-12-07,ENTSOG Physical Flow (DE TSOs),gross exit flows; Brandov VIP exports to CZ exceed BNetzA CZ figure (see SOURCES)
-Export PL,export_mean_last7d,49.0,GWh/d,2026-12-01..2026-12-07,ENTSOG Physical Flow (DE TSOs),gross exit flows; Brandov VIP exports to CZ exceed BNetzA CZ figure (see SOURCES)
-Export NL,export_mean_last7d,88.1,GWh/d,2026-12-01..2026-12-07,ENTSOG Physical Flow (DE TSOs),gross exit flows; Brandov VIP exports to CZ exceed BNetzA CZ figure (see SOURCES)
-Export FR,export_mean_last7d,,GWh/d,2026-12-01..2026-12-07,ENTSOG Physical Flow (DE TSOs),gross exit flows; Brandov VIP exports to CZ exceed BNetzA CZ figure (see SOURCES)
-Export TOTAL_GROSS,export_mean_last7d,721.4,GWh/d,2026-12-01..2026-12-07,ENTSOG Physical Flow (DE TSOs),gross exit flows; Brandov VIP exports to CZ exceed BNetzA CZ figure (see SOURCES)
-NO | Emden (EPT1) (OGE) | entry,firm_booked,239.4,GWh/d,mean of 2026-12-02..2026-12-08,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
-NO | Emden (EPT1) (OGE) | entry,firm_available,19.6,GWh/d,mean of 2026-12-02..2026-12-08,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
-NO | Emden (EPT1) (Thyssengas) | entry,firm_available,22.2,GWh/d,mean of 2026-12-02..2026-12-08,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
-AT | VIP Kiefersfelden-Pfronten | exit,firm_available,9.1,GWh/d,mean of 2026-12-02..2026-12-08,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
-NO | Dornum GASPOOL | entry,firm_booked,72.1,GWh/d,mean of 2026-12-02..2026-12-08,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
-NO | Dornum GASPOOL | entry,firm_available,78.9,GWh/d,mean of 2026-12-02..2026-12-08,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
-CZ | VIP Brandov | entry,firm_available,204.8,GWh/d,mean of 2026-12-02..2026-12-08,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
-CZ | VIP Brandov | exit,firm_booked,185.0,GWh/d,mean of 2026-12-02..2026-12-08,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
-CZ | VIP Brandov | exit,firm_available,167.3,GWh/d,mean of 2026-12-02..2026-12-08,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
-AT | VIP Oberkappel | exit,firm_booked,128.9,GWh/d,mean of 2026-12-02..2026-12-08,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
-AT | VIP Oberkappel | exit,firm_available,85.6,GWh/d,mean of 2026-12-02..2026-12-08,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
-FR | VIP France - Germany | entry,firm_booked,15.3,GWh/d,mean of 2026-12-02..2026-12-08,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
-FR | VIP France - Germany | entry,firm_available,165.8,GWh/d,mean of 2026-12-02..2026-12-08,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
-FR | VIP France - Germany | exit,firm_booked,0.0,GWh/d,mean of 2026-12-02..2026-12-08,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
-FR | VIP France - Germany | exit,firm_available,454.7,GWh/d,mean of 2026-12-02..2026-12-08,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
-CH | VIP Germany-CH | exit,firm_technical,316.6,GWh/d,mean of 2026-12-02..2026-12-08,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
-CH | VIP Germany-CH | exit,firm_booked,273.2,GWh/d,mean of 2026-12-02..2026-12-08,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
-CH | VIP Germany-CH | exit,firm_available,125.8,GWh/d,mean of 2026-12-02..2026-12-08,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
-BE | VIP THE-ZTP | entry,firm_technical,615.2,GWh/d,mean of 2026-12-02..2026-12-08,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
-BE | VIP THE-ZTP | entry,firm_booked,597.9,GWh/d,mean of 2026-12-02..2026-12-08,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
-BE | VIP THE-ZTP | entry,firm_available,17.3,GWh/d,mean of 2026-12-02..2026-12-08,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
-BE | VIP THE-ZTP | exit,firm_booked,4.1,GWh/d,mean of 2026-12-02..2026-12-08,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
-BE | VIP THE-ZTP | exit,firm_available,296.8,GWh/d,mean of 2026-12-02..2026-12-08,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
-NL | VIP TTF-THE-L | entry,firm_booked,184.8,GWh/d,mean of 2026-12-02..2026-12-08,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
-NL | VIP TTF-THE-L | entry,firm_available,41.1,GWh/d,mean of 2026-12-02..2026-12-08,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
-DK | VIP DK-THE | entry,firm_booked,1.6,GWh/d,mean of 2026-12-02..2026-12-08,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
-DK | VIP DK-THE | entry,firm_available,42.9,GWh/d,mean of 2026-12-02..2026-12-08,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
-NL | VIP TTF-THE-H | entry,firm_technical,562.4,GWh/d,mean of 2026-12-02..2026-12-08,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
-NL | VIP TTF-THE-H | entry,firm_booked,320.8,GWh/d,mean of 2026-12-02..2026-12-08,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
-NL | VIP TTF-THE-H | entry,firm_available,241.6,GWh/d,mean of 2026-12-02..2026-12-08,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
-"LNG_Wilhelmshaven | Wilhelmshaven, LNG-Zone | entry",firm_booked,255.5,GWh/d,mean of 2026-12-02..2026-12-08,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
-"LNG_Wilhelmshaven | Wilhelmshaven, LNG-Zone | entry",firm_available,109.3,GWh/d,mean of 2026-12-02..2026-12-08,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
+Norway (Dornum+Emden),import_mean_last7d,1463.1,GWh/d,2026-12-02..2026-12-08,"ENTSOG operationaldatas Physical Flow (DE TSOs), own aggregation",flow actually observed
+Norway (Dornum+Emden),import_max_observed_3y_p99,1490.6,GWh/d,2023-12-09..2026-12-08,"ENTSOG Physical Flow, own aggregation","99th percentile of daily flows = demonstrated deliverability, not a contractual capacity"
+Netherlands (VIP TTF-THE H+L),import_mean_last7d,567.7,GWh/d,2026-12-02..2026-12-08,"ENTSOG operationaldatas Physical Flow (DE TSOs), own aggregation",flow actually observed
+Netherlands (VIP TTF-THE H+L),import_max_observed_3y_p99,868.3,GWh/d,2023-12-09..2026-12-08,"ENTSOG Physical Flow, own aggregation","99th percentile of daily flows = demonstrated deliverability, not a contractual capacity"
+Belgium (VIP THE-ZTP),import_mean_last7d,654.3,GWh/d,2026-12-02..2026-12-08,"ENTSOG operationaldatas Physical Flow (DE TSOs), own aggregation",flow actually observed
+Belgium (VIP THE-ZTP),import_max_observed_3y_p99,812.0,GWh/d,2023-12-09..2026-12-08,"ENTSOG Physical Flow, own aggregation","99th percentile of daily flows = demonstrated deliverability, not a contractual capacity"
+Denmark,import_mean_last7d,5.8,GWh/d,2026-12-02..2026-12-08,"ENTSOG operationaldatas Physical Flow (DE TSOs), own aggregation",flow actually observed
+Denmark,import_max_observed_3y_p99,93.8,GWh/d,2023-12-09..2026-12-08,"ENTSOG Physical Flow, own aggregation","99th percentile of daily flows = demonstrated deliverability, not a contractual capacity"
+LNG Wilhelmshaven,import_mean_last7d,246.1,GWh/d,2026-12-02..2026-12-08,"ENTSOG operationaldatas Physical Flow (DE TSOs), own aggregation",flow actually observed
+LNG Wilhelmshaven,import_max_observed_3y_p99,292.6,GWh/d,2023-12-09..2026-12-08,"ENTSOG Physical Flow, own aggregation","99th percentile of daily flows = demonstrated deliverability, not a contractual capacity"
+LNG Brunsbuettel,import_mean_last7d,85.7,GWh/d,2026-12-02..2026-12-08,"ENTSOG operationaldatas Physical Flow (DE TSOs), own aggregation",flow actually observed
+LNG Brunsbuettel,import_max_observed_3y_p99,123.3,GWh/d,2023-12-09..2026-12-08,"ENTSOG Physical Flow, own aggregation","99th percentile of daily flows = demonstrated deliverability, not a contractual capacity"
+LNG Stade,import_mean_last7d,110.9,GWh/d,2026-12-02..2026-12-08,"ENTSOG operationaldatas Physical Flow (DE TSOs), own aggregation",flow actually observed
+LNG Stade,import_max_observed_3y_p99,163.1,GWh/d,2023-12-09..2026-12-08,"ENTSOG Physical Flow, own aggregation","99th percentile of daily flows = demonstrated deliverability, not a contractual capacity"
+LNG Mukran,import_mean_last7d,1.8,GWh/d,2026-12-02..2026-12-08,"ENTSOG operationaldatas Physical Flow (DE TSOs), own aggregation",flow actually observed
+LNG Mukran,import_max_observed_3y_p99,171.6,GWh/d,2023-12-09..2026-12-08,"ENTSOG Physical Flow, own aggregation","99th percentile of daily flows = demonstrated deliverability, not a contractual capacity"
+LNG total,import_mean_last7d,416.4,GWh/d,2026-12-02..2026-12-08,"ENTSOG operationaldatas Physical Flow (DE TSOs), own aggregation",flow actually observed
+LNG total,import_max_observed_3y_p99,517.2,GWh/d,2023-12-09..2026-12-08,"ENTSOG Physical Flow, own aggregation","99th percentile of daily flows = demonstrated deliverability, not a contractual capacity"
+All pipeline imports gross,import_mean_last7d,2690.1,GWh/d,2026-12-02..2026-12-08,"ENTSOG operationaldatas Physical Flow (DE TSOs), own aggregation",flow actually observed
+All pipeline imports gross,import_max_observed_3y_p99,2946.3,GWh/d,2023-12-09..2026-12-08,"ENTSOG Physical Flow, own aggregation","99th percentile of daily flows = demonstrated deliverability, not a contractual capacity"
+All imports gross,import_mean_last7d,3106.5,GWh/d,2026-12-02..2026-12-08,"ENTSOG operationaldatas Physical Flow (DE TSOs), own aggregation",flow actually observed
+All imports gross,import_max_observed_3y_p99,3350.1,GWh/d,2023-12-09..2026-12-08,"ENTSOG Physical Flow, own aggregation","99th percentile of daily flows = demonstrated deliverability, not a contractual capacity"
+Export AT,export_mean_last7d,201.9,GWh/d,2026-12-02..2026-12-08,ENTSOG Physical Flow (DE TSOs),gross exit flows; Brandov VIP exports to CZ exceed BNetzA CZ figure (see SOURCES)
+Export CZ,export_mean_last7d,78.4,GWh/d,2026-12-02..2026-12-08,ENTSOG Physical Flow (DE TSOs),gross exit flows; Brandov VIP exports to CZ exceed BNetzA CZ figure (see SOURCES)
+Export CH,export_mean_last7d,309.0,GWh/d,2026-12-02..2026-12-08,ENTSOG Physical Flow (DE TSOs),gross exit flows; Brandov VIP exports to CZ exceed BNetzA CZ figure (see SOURCES)
+Export PL,export_mean_last7d,48.8,GWh/d,2026-12-02..2026-12-08,ENTSOG Physical Flow (DE TSOs),gross exit flows; Brandov VIP exports to CZ exceed BNetzA CZ figure (see SOURCES)
+Export NL,export_mean_last7d,79.0,GWh/d,2026-12-02..2026-12-08,ENTSOG Physical Flow (DE TSOs),gross exit flows; Brandov VIP exports to CZ exceed BNetzA CZ figure (see SOURCES)
+Export FR,export_mean_last7d,,GWh/d,2026-12-02..2026-12-08,ENTSOG Physical Flow (DE TSOs),gross exit flows; Brandov VIP exports to CZ exceed BNetzA CZ figure (see SOURCES)
+Export TOTAL_GROSS,export_mean_last7d,673.1,GWh/d,2026-12-02..2026-12-08,ENTSOG Physical Flow (DE TSOs),gross exit flows; Brandov VIP exports to CZ exceed BNetzA CZ figure (see SOURCES)
+NO | Emden (EPT1) (OGE) | entry,firm_booked,238.9,GWh/d,mean of 2026-12-03..2026-12-09,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
+NO | Emden (EPT1) (OGE) | entry,firm_available,20.1,GWh/d,mean of 2026-12-03..2026-12-09,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
+NO | Emden (EPT1) (Thyssengas) | entry,firm_available,22.2,GWh/d,mean of 2026-12-03..2026-12-09,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
+AT | VIP Kiefersfelden-Pfronten | exit,firm_available,9.2,GWh/d,mean of 2026-12-03..2026-12-09,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
+PL | GCP GAZ-SYSTEM/ONTRAS | entry,firm_available,1.9,GWh/d,mean of 2026-12-03..2026-12-09,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
+PL | GCP GAZ-SYSTEM/ONTRAS | exit,firm_available,1.7,GWh/d,mean of 2026-12-03..2026-12-09,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
+NO | Dornum GASPOOL | entry,firm_booked,71.8,GWh/d,mean of 2026-12-03..2026-12-09,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
+NO | Dornum GASPOOL | entry,firm_available,79.2,GWh/d,mean of 2026-12-03..2026-12-09,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
+CZ | VIP Brandov | entry,firm_available,204.9,GWh/d,mean of 2026-12-03..2026-12-09,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
+CZ | VIP Brandov | exit,firm_booked,185.0,GWh/d,mean of 2026-12-03..2026-12-09,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
+CZ | VIP Brandov | exit,firm_available,163.0,GWh/d,mean of 2026-12-03..2026-12-09,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
+AT | VIP Oberkappel | exit,firm_booked,129.9,GWh/d,mean of 2026-12-03..2026-12-09,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
+AT | VIP Oberkappel | exit,firm_available,84.6,GWh/d,mean of 2026-12-03..2026-12-09,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
+FR | VIP France - Germany | entry,firm_booked,12.8,GWh/d,mean of 2026-12-03..2026-12-09,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
+FR | VIP France - Germany | entry,firm_available,168.2,GWh/d,mean of 2026-12-03..2026-12-09,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
+FR | VIP France - Germany | exit,firm_booked,0.0,GWh/d,mean of 2026-12-03..2026-12-09,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
+FR | VIP France - Germany | exit,firm_available,454.7,GWh/d,mean of 2026-12-03..2026-12-09,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
+CH | VIP Germany-CH | exit,firm_technical,316.6,GWh/d,mean of 2026-12-03..2026-12-09,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
+CH | VIP Germany-CH | exit,firm_booked,295.9,GWh/d,mean of 2026-12-03..2026-12-09,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
+CH | VIP Germany-CH | exit,firm_available,102.4,GWh/d,mean of 2026-12-03..2026-12-09,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
+BE | VIP THE-ZTP | entry,firm_technical,615.1,GWh/d,mean of 2026-12-03..2026-12-09,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
+BE | VIP THE-ZTP | entry,firm_booked,602.5,GWh/d,mean of 2026-12-03..2026-12-09,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
+BE | VIP THE-ZTP | entry,firm_available,12.6,GWh/d,mean of 2026-12-03..2026-12-09,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
+BE | VIP THE-ZTP | exit,firm_booked,3.8,GWh/d,mean of 2026-12-03..2026-12-09,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
+BE | VIP THE-ZTP | exit,firm_available,297.2,GWh/d,mean of 2026-12-03..2026-12-09,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
+NL | VIP TTF-THE-L | entry,firm_booked,184.9,GWh/d,mean of 2026-12-03..2026-12-09,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
+NL | VIP TTF-THE-L | entry,firm_available,41.1,GWh/d,mean of 2026-12-03..2026-12-09,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
+DK | VIP DK-THE | entry,firm_booked,1.8,GWh/d,mean of 2026-12-03..2026-12-09,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
+DK | VIP DK-THE | entry,firm_available,42.7,GWh/d,mean of 2026-12-03..2026-12-09,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
+NL | VIP TTF-THE-H | entry,firm_technical,562.4,GWh/d,mean of 2026-12-03..2026-12-09,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
+NL | VIP TTF-THE-H | entry,firm_booked,321.5,GWh/d,mean of 2026-12-03..2026-12-09,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
+NL | VIP TTF-THE-H | entry,firm_available,240.9,GWh/d,mean of 2026-12-03..2026-12-09,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
+LNG_Brunsbuettel | BRUNSBUETTEL HAFEN (FSRU) (DE) | entry,firm_booked,111.8,GWh/d,mean of 2026-12-03..2026-12-09,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
+LNG_Brunsbuettel | BRUNSBUETTEL HAFEN (FSRU) (DE) | entry,firm_available,8.7,GWh/d,mean of 2026-12-03..2026-12-09,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
+LNG_Mukran | Baltic Energy Gate  | entry,firm_technical,120.0,GWh/d,mean of 2026-12-03..2026-12-09,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
+LNG_Mukran | Baltic Energy Gate  | entry,firm_booked,0.0,GWh/d,mean of 2026-12-03..2026-12-09,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
+LNG_Mukran | Baltic Energy Gate  | entry,firm_available,120.0,GWh/d,mean of 2026-12-03..2026-12-09,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
+"LNG_Wilhelmshaven | Wilhelmshaven, LNG-Zone | entry",firm_booked,255.5,GWh/d,mean of 2026-12-03..2026-12-09,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
+"LNG_Wilhelmshaven | Wilhelmshaven, LNG-Zone | entry",firm_available,109.3,GWh/d,mean of 2026-12-03..2026-12-09,ENTSOG Transparency Platform operationaldatas,DE TSO side; only points where ENTSOG publishes capacity
 LNG Wilhelmshaven 1 (FSRU Hoegh Esperanza),regas_capacity,4.8,bcm/a,"grid injection 2026, DET",https://energy-terminal.de/en/terminals,= 139 GWh/d at 10.55 kWh/m3
 LNG Wilhelmshaven 1 (FSRU Hoegh Esperanza),regas_capacity,138.7,GWh/d,"grid injection 2026, DET (converted)",https://energy-terminal.de/en/terminals,conversion by this script
 LNG Wilhelmshaven 2 (FSRU Excelsior),regas_capacity,4.3,bcm/a,"grid injection 2026, DET",https://energy-terminal.de/en/terminals,= 124 GWh/d at 10.55 kWh/m3

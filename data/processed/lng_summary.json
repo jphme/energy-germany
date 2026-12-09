@@ -1,75 +1,75 @@
 {
-  "data_through": "2026-12-06",
+  "data_through": "2026-12-07",
   "unit_note": "GWh/d unless stated; sendout and DTRS from GIE ALSI",
   "current": {
     "DE": {
       "last_7d": {
         "days": 7,
-        "sendout_mean": 429,
+        "sendout_mean": 442,
         "dtrs_mean": 984,
-        "utilisation_pct": 43.6,
-        "spare_mean": 556,
+        "utilisation_pct": 44.9,
+        "spare_mean": 543,
         "sendout_max_day": 475,
         "unbooked_primary_capacity_latest": 258,
         "contracted_capacity_latest": 726,
-        "inventory_gwh_latest": 2211
+        "inventory_gwh_latest": 1760
       },
       "last_14d": {
         "days": 14,
-        "sendout_mean": 366,
+        "sendout_mean": 373,
         "dtrs_mean": 984,
-        "utilisation_pct": 37.2,
-        "spare_mean": 618,
+        "utilisation_pct": 37.9,
+        "spare_mean": 611,
         "sendout_max_day": 475,
         "unbooked_primary_capacity_latest": 258,
         "contracted_capacity_latest": 726,
-        "inventory_gwh_latest": 2211
+        "inventory_gwh_latest": 1760
       },
       "last_28d": {
         "days": 28,
-        "sendout_mean": 377,
+        "sendout_mean": 384,
         "dtrs_mean": 984,
-        "utilisation_pct": 38.3,
-        "spare_mean": 607,
+        "utilisation_pct": 39.0,
+        "spare_mean": 600,
         "sendout_max_day": 618,
         "unbooked_primary_capacity_latest": 258,
         "contracted_capacity_latest": 726,
-        "inventory_gwh_latest": 2211
+        "inventory_gwh_latest": 1760
       }
     },
     "EU": {
       "last_7d": {
         "days": 7,
-        "sendout_mean": 4478,
+        "sendout_mean": 4480,
         "dtrs_mean": 8219,
         "utilisation_pct": 54.5,
-        "spare_mean": 3741,
-        "sendout_max_day": 4691,
-        "unbooked_primary_capacity_latest": 621,
-        "contracted_capacity_latest": 5567,
-        "inventory_gwh_latest": 34353
+        "spare_mean": 3739,
+        "sendout_max_day": 4696,
+        "unbooked_primary_capacity_latest": 633,
+        "contracted_capacity_latest": 5556,
+        "inventory_gwh_latest": 32116
       },
       "last_14d": {
         "days": 14,
-        "sendout_mean": 4375,
+        "sendout_mean": 4412,
         "dtrs_mean": 8219,
-        "utilisation_pct": 53.2,
-        "spare_mean": 3844,
+        "utilisation_pct": 53.7,
+        "spare_mean": 3807,
         "sendout_max_day": 4779,
-        "unbooked_primary_capacity_latest": 621,
-        "contracted_capacity_latest": 5567,
-        "inventory_gwh_latest": 34353
+        "unbooked_primary_capacity_latest": 633,
+        "contracted_capacity_latest": 5556,
+        "inventory_gwh_latest": 32116
       },
       "last_28d": {
         "days": 28,
-        "sendout_mean": 4179,
+        "sendout_mean": 4196,
         "dtrs_mean": 8218,
-        "utilisation_pct": 50.9,
-        "spare_mean": 4039,
+        "utilisation_pct": 51.1,
+        "spare_mean": 4022,
         "sendout_max_day": 4779,
-        "unbooked_primary_capacity_latest": 621,
-        "contracted_capacity_latest": 5567,
-        "inventory_gwh_latest": 34353
+        "unbooked_primary_capacity_latest": 633,
+        "contracted_capacity_latest": 5556,
+        "inventory_gwh_latest": 32116
       }
     }
   },
@@ -96,14 +96,14 @@
   "german_terminals": [
     {
       "terminal": "Brunsbuettel LNG Terminal 1 (FSRU Hoegh Gannet)",
-      "last_day": "2026-12-06",
+      "last_day": "2026-12-07",
       "first_data": "2012-01-01",
       "dtrs_latest": 128.0,
-      "sendout_last7d_mean": 91.0,
-      "sendout_last28d_mean": 88.0,
-      "utilisation_last7d_pct": 71.0,
-      "utilisation_last28d_pct": 68.4,
-      "spare_last7d_mean": 37.0,
+      "sendout_last7d_mean": 87.0,
+      "sendout_last28d_mean": 86.0,
+      "utilisation_last7d_pct": 67.7,
+      "utilisation_last28d_pct": 67.2,
+      "spare_last7d_mean": 41.0,
       "record_7d_mean_sendout": 124.0,
       "record_7d_end": "2026-03-02",
       "record_day_sendout": 126.0,
@@ -111,22 +111,22 @@
     },
     {
       "terminal": "Mukran LNG Terminal (FSRU Neptune / FSRU Energos Power)",
-      "last_day": "2026-12-06",
+      "last_day": "2026-02-10",
       "first_data": "2012-01-01",
       "dtrs_latest": 412.0,
-      "sendout_last7d_mean": 2.0,
-      "sendout_last28d_mean": 40.0,
-      "utilisation_last7d_pct": 0.4,
-      "utilisation_last28d_pct": 9.8,
-      "spare_last7d_mean": 410.0,
+      "sendout_last7d_mean": 3.0,
+      "sendout_last28d_mean": 100.0,
+      "utilisation_last7d_pct": 0.7,
+      "utilisation_last28d_pct": 24.2,
+      "spare_last7d_mean": 409.0,
       "record_7d_mean_sendout": 167.0,
       "record_7d_end": "2026-01-19",
-      "record_day_sendout": 204.0,
-      "unbooked_latest": 258.0
+      "record_day_sendout": 183.0,
+      "unbooked_latest": 289.0
     },
     {
       "terminal": "Ostsee LNG Terminal / Lubmin (FSRU Neptune)",
-      "last_day": "2026-12-06",
+      "last_day": "2026-12-07",
       "first_data": "2012-01-01",
       "dtrs_latest": 156.0,
       "sendout_last7d_mean": null,
@@ -141,14 +141,14 @@
     },
     {
       "terminal": "Stade LNG Terminal 1 (FSRU Energos Force)",
-      "last_day": "2026-12-06",
+      "last_day": "2026-12-07",
       "first_data": "2012-01-01",
       "dtrs_latest": 140.0,
-      "sendout_last7d_mean": 97.0,
-      "sendout_last28d_mean": 102.0,
-      "utilisation_last7d_pct": 69.0,
-      "utilisation_last28d_pct": 72.6,
-      "spare_last7d_mean": 44.0,
+      "sendout_last7d_mean": 114.0,
+      "sendout_last28d_mean": 104.0,
+      "utilisation_last7d_pct": 81.2,
+      "utilisation_last28d_pct": 73.8,
+      "spare_last7d_mean": 26.0,
       "record_7d_mean_sendout": 121.0,
       "record_7d_end": "2026-11-27",
       "record_day_sendout": 163.0,
@@ -156,13 +156,13 @@
     },
     {
       "terminal": "Wilhelmshaven LNG Terminal 1 (FSRU Hoegh Esperanza)",
-      "last_day": "2026-12-06",
+      "last_day": "2026-12-07",
       "first_data": "2012-01-01",
       "dtrs_latest": 160.0,
       "sendout_last7d_mean": 135.0,
-      "sendout_last28d_mean": 44.0,
+      "sendout_last28d_mean": 49.0,
       "utilisation_last7d_pct": 84.4,
-      "utilisation_last28d_pct": 27.5,
+      "utilisation_last28d_pct": 30.6,
       "spare_last7d_mean": 25.0,
       "record_7d_mean_sendout": 165.0,
       "record_7d_end": "2024-09-27",
@@ -171,13 +171,13 @@
     },
     {
       "terminal": "Wilhelmshaven LNG Terminal 2 (FSRU Excelerate Excelsior)",
-      "last_day": "2026-12-06",
+      "last_day": "2026-12-07",
       "first_data": "2012-01-01",
       "dtrs_latest": 144.0,
       "sendout_last7d_mean": 104.0,
-      "sendout_last28d_mean": 103.0,
-      "utilisation_last7d_pct": 72.2,
-      "utilisation_last28d_pct": 71.7,
+      "sendout_last28d_mean": 105.0,
+      "utilisation_last7d_pct": 72.1,
+      "utilisation_last28d_pct": 72.9,
       "spare_last7d_mean": 40.0,
       "record_7d_mean_sendout": 146.0,
       "record_7d_end": "2025-09-11",
@@ -272,13 +272,13 @@
           "end_utilisation_pct": 45.8
         },
         {
-          "window_end": "2025-12-08",
-          "increase_gwh_d": 118,
-          "from_gwh_d": 351,
-          "to_gwh_d": 469,
-          "relative_increase_pct": 34.0,
-          "dtrs_gwh_d": 777,
-          "end_utilisation_pct": 60.4
+          "window_end": "2026-12-07",
+          "increase_gwh_d": 122,
+          "from_gwh_d": 319,
+          "to_gwh_d": 442,
+          "relative_increase_pct": 38.0,
+          "dtrs_gwh_d": 984,
+          "end_utilisation_pct": 44.9
         }
       ]
     },
