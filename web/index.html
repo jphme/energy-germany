@@ -8,7 +8,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
 <style>
-:root{color-scheme:light dark;
+:root{color-scheme:light;  /* light only: light-dark() always resolves to the first value */
+
 --bg:light-dark(#eef1f3,#101315);--panel:light-dark(#d5dbe0,#1c2125);--card:light-dark(#ffffff,#181c1f);
 --ink:light-dark(#0e1113,#eef1f3);--ink2:light-dark(#4b555d,#a2adb5);--line:light-dark(#c3cbd1,#323a40);--grid:light-dark(#e3e8ec,#262d32);
 --alarm:#e8251a;--alarm-soft:light-dark(#fde3e1,#3a1816);--ok:light-dark(#137a3a,#4cc274);

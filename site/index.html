@@ -14,14 +14,14 @@
    COLOUR steel panel #d5dbe0, black ink, white, alarm red #e8251a for this winter and trouble; fuel colours for the mix
    TYPE Inter Tight 600 for titles and figures, Inter for text
    LAYOUT laptop: title across, readout chart 60% left, strips 40% right; phone: title, chart, strips stacked */
-:root{color-scheme:light dark;
+:root{color-scheme:light;  /* light only: light-dark() always resolves to the first value */
+
 --bg:light-dark(#eef1f3,#101315);--panel:light-dark(#d5dbe0,#1c2125);--card:light-dark(#ffffff,#181c1f);
 --ink:light-dark(#0e1113,#eef1f3);--ink2:light-dark(#4b555d,#a2adb5);--line:light-dark(#c3cbd1,#323a40);--grid:light-dark(#e3e8ec,#262d32);
 --alarm:#e8251a;--alarm-soft:light-dark(#fde3e1,#3a1816);--ok:light-dark(#137a3a,#4cc274);--warn:light-dark(#9a6400,#f0b429);
 --past:light-dark(#9aa6af,#5d6870);--past2:light-dark(#c4ccd2,#3b444b);
 --c-bio:light-dark(#1f9e7a,#1fae88);--c-lignite:light-dark(#9a5b22,#b06a2a);--c-coal:light-dark(#5a5fc0,#8a8ee0);--c-gas:light-dark(#e8731c,#e8731c);
 --c-woff:light-dark(#1c5fa8,#2f6cc0);--c-won:light-dark(#58a9e6,#55a2dc);--c-solar:light-dark(#e0a800,#bd8c00);--c-import:light-dark(#c0569a,#d368ad)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:64px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
