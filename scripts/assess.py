@@ -102,7 +102,7 @@ def watch_checks(gs: dict, m: dict) -> dict:
                     (out["breached"] if actual < q["warning_below_pct"] else out["ok"]).append(
                         f"storage on {d}: {actual:.1f} % vs warning level {q['warning_below_pct']:.1f} %")
             elif out["next_checkpoint"] is None:
-                out["next_checkpoint"] = {"date": d, "central_pct": q["central_pct"], "warning_below_pct": q["warning_below_pct"], "current_pct": fill["value"]}
+                out["next_checkpoint"] = {"date": d, "central_pct": round(q["central_pct"], 1), "warning_below_pct": round(q["warning_below_pct"], 1), "current_pct": fill["value"]}
     lng = m.get("lng_sendout_gwh_d")
     if lng:
         (out["breached"] if lng["value"] < frozen["lng_sendout_warning_below_gwh_d"] else out["ok"]).append(
