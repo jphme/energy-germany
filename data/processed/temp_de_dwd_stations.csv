@@ -1,42 +1,42 @@
 city,weight_million,role,station_id,station_name,dwd_from,dwd_to,days_used_tmk,offset_tmk_degc
-Berlin,3.70,primary,00433,Berlin-Tempelhof,19480101,20261208,28101,
-Berlin,3.70,fallback1,00403,Berlin-Dahlem (FU),19500101,20261208,0,
-Berlin,3.70,fallback2,00400,Berlin-Buch,19510101,20261208,0,
-Hamburg,1.90,primary,01975,Hamburg-Fuhlsbüttel,19360101,20261208,28100,
-Hamburg,1.90,fallback1,01981,Hamburg-Neuwiedenthal,19620501,20261208,1,-0.47
+Berlin,3.70,primary,00433,Berlin-Tempelhof,19480101,20261209,28102,
+Berlin,3.70,fallback1,00403,Berlin-Dahlem (FU),19500101,20261209,0,
+Berlin,3.70,fallback2,00400,Berlin-Buch,19510101,20261209,0,
+Hamburg,1.90,primary,01975,Hamburg-Fuhlsbüttel,19360101,20261209,28101,
+Hamburg,1.90,fallback1,01981,Hamburg-Neuwiedenthal,19620501,20261209,1,-0.47
 Hamburg,1.90,fallback2,01973,Hamburg-Botanischer Garten,19470101,19541231,0,
-München,1.50,primary,03379,München-Stadt,19540601,20261208,26489,
-München,1.50,fallback1,01262,München-Flughafen,19920517,20261208,0,
+München,1.50,primary,03379,München-Stadt,19540601,20261209,26490,
+München,1.50,fallback1,01262,München-Flughafen,19920517,20261209,0,
 München,1.50,fallback2,03390,München-Riem,19400101,19920517,1612,0.74
 München,1.50,fallback3,03382,München-Bogenhausen,19451101,19531231,0,
-Köln,1.10,primary,02667,Köln/Bonn,19570701,20261208,25301,
+Köln,1.10,primary,02667,Köln/Bonn,19570701,20261209,25302,
 Köln,1.10,fallback1,02665,Köln-Botanischer Garten,19360101,19841231,2800,-0.89
 Köln,1.10,fallback2,02968,Köln-Stammheim,19450101,20240831,0,
-Frankfurt,0.77,primary,01420,Frankfurt/Main,19350701,20261208,28101,
-Frankfurt,0.77,fallback1,01424,Frankfurt/Main-Westend,19851101,20261208,0,
-Stuttgart,0.63,primary,04931,Stuttgart-Echterdingen,19530101,20261208,26927,
-Stuttgart,0.63,fallback1,04928,Stuttgart (Schnarrenberg),19580101,20261208,78,-0.82
+Frankfurt,0.77,primary,01420,Frankfurt/Main,19350701,20261209,28102,
+Frankfurt,0.77,fallback1,01424,Frankfurt/Main-Westend,19851101,20261209,0,
+Stuttgart,0.63,primary,04931,Stuttgart-Echterdingen,19530101,20261209,26928,
+Stuttgart,0.63,fallback1,04928,Stuttgart (Schnarrenberg),19580101,20261209,78,-0.82
 Stuttgart,0.63,fallback2,04927,Stuttgart-Stadt,19490801,19840731,731,-1.11
 Stuttgart,0.63,fallback3,04926,Stuttgart (Neckartal),19460101,20130514,0,
 Stuttgart,0.63,fallback4,04933,Stuttgart-Hohenheim,19000101,19770630,365,0.30
-Düsseldorf,0.62,primary,01078,Düsseldorf,19520101,20261208,20980,
+Düsseldorf,0.62,primary,01078,Düsseldorf,19520101,20261209,20981,
 Düsseldorf,0.62,fallback1,01079,Düsseldorf-Südfriedhof,19350101,19960731,7121,-0.10
-Leipzig,0.62,primary,02932,Leipzig/Halle,19340101,20261208,20060,
-Leipzig,0.62,fallback1,02928,Leipzig-Holzhausen,17591101,20261208,6366,-0.27
+Leipzig,0.62,primary,02932,Leipzig/Halle,19340101,20261209,20061,
+Leipzig,0.62,fallback1,02928,Leipzig-Holzhausen,17591101,20261209,6366,-0.27
 Leipzig,0.62,fallback2,02931,Leipzig-Mockau,19570801,19720430,1475,-0.08
 Dortmund,0.59,primary,01032,Dortmund,19500101,19990930,18016,
 Dortmund,0.59,fallback1,01920,Hagen-Fley,19780601,20071231,3098,0.07
-Dortmund,0.59,fallback2,00555,Bochum,19400101,20261208,5456,-0.79
-Dortmund,0.59,fallback3,13696,Waltrop-Abdinghof,20071201,20261208,1461,-0.55
-Dortmund,0.59,fallback4,05480,Werl,19750101,20261208,9,-0.32
-Dortmund,0.59,fallback5,01303,Essen-Bredeney,19350101,20261208,61,0.27
-Essen,0.58,primary,01303,Essen-Bredeney,19350101,20261208,28101,
-Essen,0.58,fallback1,00555,Bochum,19400101,20261208,0,
-Bremen,0.57,primary,00691,Bremen,18900101,20261208,28101,
-Dresden,0.56,primary,01048,Dresden-Klotzsche,19340101,20261208,24179,
-Dresden,0.56,fallback1,01050,Dresden-Hosterwitz,19230601,20261208,3922,-0.59
+Dortmund,0.59,fallback2,00555,Bochum,19400101,20261209,5457,-0.79
+Dortmund,0.59,fallback3,13696,Waltrop-Abdinghof,20071201,20261209,1461,-0.55
+Dortmund,0.59,fallback4,05480,Werl,19750101,20261209,9,-0.32
+Dortmund,0.59,fallback5,01303,Essen-Bredeney,19350101,20261209,61,0.27
+Essen,0.58,primary,01303,Essen-Bredeney,19350101,20261209,28102,
+Essen,0.58,fallback1,00555,Bochum,19400101,20261209,0,
+Bremen,0.57,primary,00691,Bremen,18900101,20261209,28102,
+Dresden,0.56,primary,01048,Dresden-Klotzsche,19340101,20261209,24180,
+Dresden,0.56,fallback1,01050,Dresden-Hosterwitz,19230601,20261209,3922,-0.59
 Dresden,0.56,fallback2,01051,Dresden-Strehlen,19360101,20231003,0,
-Hannover,0.54,primary,02014,Hannover,19360101,20261208,28101,
-Nürnberg,0.52,primary,03668,Nürnberg,18790101,20261208,26179,
-Nürnberg,0.52,fallback1,03667,Nürnberg-Netzstall,19750101,20261208,0,
+Hannover,0.54,primary,02014,Hannover,19360101,20261209,28102,
+Nürnberg,0.52,primary,03668,Nürnberg,18790101,20261209,26180,
+Nürnberg,0.52,fallback1,03667,Nürnberg-Netzstall,19750101,20261209,0,
 Nürnberg,0.52,fallback2,03666,Nürnberg-Buchenbuehl,19340101,19741231,1922,0.01

@@ -998,4 +998,5 @@ winter,date,weekday,in_nov1_dec7_window,residual_load_daily_max_gw,load_daily_ma
 2026/27,2026-12-05,False,True,64.133,65.394
 2026/27,2026-12-06,False,True,63.433,64.578
 2026/27,2026-12-07,True,True,69.079,77.534
-2026/27,2026-12-08,True,False,62.107,75.007
+2026/27,2026-12-08,True,False,62.116,75.134
+2026/27,2026-12-09,True,False,43.452,76.369

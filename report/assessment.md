@@ -1,17 +1,25 @@
-### Daily assessment, 2026-12-09
+### Daily assessment, 2026-12-10
 
-**Verdict: watch.** No gas warning levels are breached, but storage is falling and power prices rose sharply this week.
+**Verdict: watch.** Storage is drawing down (45.6% full) and the weather replay still shows many winters with gaps, but no gas watch indicator is breached.
 
 **Changes since yesterday**
-- Storage fell 0.8 points to 46.6% (115 TWh down 2.0 TWh to 115.3 TWh); it is 4.8 points lower than a week ago.
-- German LNG send-out (7-day mean) rose 13 GWh/day to 442 GWh/day; Norway flow was 1,471 GWh/day, up 6.
-- The THE gas price rose 1.8 to 81.4 EUR/MWh. Day-ahead power averaged 341.7 EUR/MWh over 7 days (previous week 240.4), with a peak of 994.2.
+- Storage fill fell 0.4 points to 45.6% (112.7 TWh, down 1.0 TWh); it is down 4.8 points over the week.
+- The 7-day mean net withdrawal eased by 61 GWh/day to 1,573 GWh/day.
+- LNG send-out (7-day mean) rose 5 GWh/day to 441 GWh/day. The THE gas price fell 2.4 EUR/MWh to 78.8 EUR/MWh.
 
 **Watch indicators**
-None are beyond their warning levels. The next storage checkpoint is 1 Jan 2027: central 39.7%, warning below 37.8%, versus 46.6% now.
+None are beyond their warning levels. LNG send-out is above 350 GWh/day, Norway was below 1,200 GWh/day on 0 of the last 7 days, and the gas price is below 120 EUR/MWh. The next storage checkpoint is 1 Jan 2027: central 39.7%, warning below 37.8%, currently 45.6%.
 
-**Scenarios**
-Of 76 replayed winters, 14 leave a gap of more than 1 TWh in the central case. The count is 7 in the optimistic case, 27 in the pessimistic, 28 under an LNG squeeze, 26 with a Norway outage and 8 with demand response. In the power scenarios, load shedding is needed in the cases with import limits to 5 GW or a gas shortage (S4 to S6), not in S1 to S3.
+**Scenario picture**
+Counts of replayed winters, out of 76, that leave a gap of more than 1 TWh:
+- Optimistic: 11
+- Central: 32
+- Pessimistic: 44
+- LNG squeeze: 46
+- Norway outage: 43
+- Demand response: 14
+
+In the power scenarios, load shedding is needed in S4, S5 and S6 but not in S1 to S3.
 
 *Caveat: the weather replay is not a forecast, and the supply assumptions are judgements.*
 

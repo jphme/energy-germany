@@ -1,25 +1,25 @@
 {
-  "fetched_on": "2026-12-09",
-  "api_calls": 313,
+  "fetched_on": "2026-12-10",
+  "api_calls": 40,
   "agsi_de_last_row": {
-    "date": "2026-12-07",
-    "storage_twh": 115.346,
-    "fill_pct": 46.63,
-    "injection_gwh_d": 17.17,
-    "withdrawal_gwh_d": 2040.6,
-    "net_injection_gwh_d": -2023.43,
+    "date": "2026-12-09",
+    "storage_twh": 112.723,
+    "fill_pct": 45.57,
+    "injection_gwh_d": 42.74,
+    "withdrawal_gwh_d": 1055.9,
+    "net_injection_gwh_d": -1013.16,
     "working_gas_volume_twh": 247.356,
     "source": "GIE AGSI+ (country=DE aggregate; injection/withdrawal as published, not derived)"
   },
   "alsi_vs_entsog": {
-    "overlap_days": 1448,
+    "overlap_days": 1450,
     "overlap_from": "2022-12-20",
-    "overlap_to": "2026-12-07",
-    "mean_alsi_minus_entsog_gwh_d": 2.9,
+    "overlap_to": "2026-12-09",
+    "mean_alsi_minus_entsog_gwh_d": 2.8,
     "mean_abs_diff_gwh_d": 20.2,
-    "corr_daily": 0.933,
-    "sum_ratio_alsi_over_entsog": 1.0122,
-    "corr_weekly": 0.9353,
+    "corr_daily": 0.9333,
+    "sum_ratio_alsi_over_entsog": 1.0119,
+    "corr_weekly": 0.9345,
     "annual_twh": {
       "2022": {
         "alsi": 0.9,
@@ -38,30 +38,30 @@
         "entsog": 105.8
       },
       "2026": {
-        "alsi": 111.5,
-        "entsog": 111.6
+        "alsi": 112.4,
+        "entsog": 112.6
       }
     },
     "per_terminal": {
       "wilhelmshaven": {
-        "n": 1449,
-        "corr": 0.838,
-        "sum_ratio": 0.907
+        "n": 1451,
+        "corr": 0.53,
+        "sum_ratio": 0.738
       },
       "brunsb": {
-        "n": 1406,
+        "n": 1408,
         "corr": 0.999,
         "sum_ratio": 0.999
       },
       "stade": {
-        "n": 40,
+        "n": 42,
         "corr": 0.997,
         "sum_ratio": 1.008
       },
       "mukran": {
-        "n": 615,
-        "corr": 0.999,
-        "sum_ratio": 0.995
+        "n": 917,
+        "corr": 0.998,
+        "sum_ratio": 0.993
       }
     }
   }
