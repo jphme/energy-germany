@@ -1,71 +1,50 @@
 {
-  "started": "2026-12-11T22:09:27+00:00",
+  "started": "2026-12-12T20:54:14+00:00",
   "steps": {
     "fetch_temperature": {
       "script": "scripts/fetch_temperature.py",
       "status": "ok",
-      "seconds": 2.7
-    },
-    "fetch_gas_storage": {
-      "script": "scripts/fetch_gas_storage.py",
-      "status": "ok",
-      "seconds": 21.9
-    },
-    "fetch_energycharts_power": {
-      "script": "scripts/fetch_energycharts_power.py",
-      "status": "ok",
-      "seconds": 28.2
+      "seconds": 2.5
     },
     "fetch_temperature_dwd": {
       "script": "scripts/fetch_temperature_dwd.py",
       "status": "ok",
-      "seconds": 31.0
+      "seconds": 8.4
+    },
+    "fetch_gas_storage": {
+      "script": "scripts/fetch_gas_storage.py",
+      "status": "ok",
+      "seconds": 17.5
     },
     "fetch_smard": {
       "script": "scripts/fetch_smard.py",
       "status": "ok",
-      "seconds": 12.0
+      "seconds": 9.4
+    },
+    "fetch_energycharts_power": {
+      "script": "scripts/fetch_energycharts_power.py",
+      "status": "ok",
+      "seconds": 35.7
     },
     "fetch_energycharts_prices_flows": {
       "script": "scripts/fetch_energycharts_prices_flows.py",
       "status": "ok",
-      "seconds": 136.9
+      "seconds": 129.5
+    },
+    "fetch_gas_supply": {
+      "script": "scripts/fetch_gas_supply.py",
+      "status": "ok",
+      "seconds": 173.4
     },
     "fetch_energycharts_frequency": {
       "script": "scripts/fetch_energycharts_frequency.py",
       "status": "ok",
-      "seconds": 37.8
-    },
-    "fetch_gas_supply": {
-      "script": "scripts/fetch_gas_supply.py",
-      "status": "failed",
-      "returncode": 1,
-      "seconds": 387.2,
-      "log_tail": [
-        "consumption: 3724 rows 2016-10-01..2026-12-11",
-        "  HTTP 504 for https://api.tradinghub.eu/api/website/evoq/GetAusgleichsenergieFinalTabelle?DatumStart=2021-10-01&DatumEnde=2026-12-11",
-        "  HTTP 504 for https://api.tradinghub.eu/api/website/evoq/GetAusgleichsenergieFinalTabelle?DatumStart=2021-10-01&DatumEnde=2026-12-11",
-        "  HTTP 504 for https://api.tradinghub.eu/api/website/evoq/GetAusgleichsenergieFinalTabelle?DatumStart=2021-10-01&DatumEnde=2026-12-11",
-        "  HTTP 504 for https://api.tradinghub.eu/api/website/evoq/GetAusgleichsenergieFinalTabelle?DatumStart=2021-10-01&DatumEnde=2026-12-11",
-        "Traceback (most recent call last):",
-        "  File \"/home/runner/work/energy-germany/energy-germany/scripts/fetch_gas_supply.py\", line 523, in <module>",
-        "    sys.exit(main())",
-        "             ~~~~^^",
-        "  File \"/home/runner/work/energy-germany/energy-germany/scripts/fetch_gas_supply.py\", line 510, in main",
-        "    fetch_price()",
-        "    ~~~~~~~~~~~^^",
-        "  File \"/home/runner/work/energy-germany/energy-germany/scripts/fetch_gas_supply.py\", line 155, in fetch_price",
-        "    r = get(f\"{THE_API}/GetAusgleichsenergieFinalTabelle\",",
-        "            {\"DatumStart\": \"2021-10-01\", \"DatumEnde\": TODAY.isoformat()})",
-        "  File \"/home/runner/work/energy-germany/energy-germany/scripts/fetch_gas_supply.py\", line 60, in get",
-        "    raise RuntimeError(f\"giving up on {url} {params}\")",
-        "RuntimeError: giving up on https://api.tradinghub.eu/api/website/evoq/GetAusgleichsenergieFinalTabelle {'DatumStart': '2021-10-01', 'DatumEnde': '2026-12-11'}"
-      ]
+      "seconds": 36.3
     },
     "fetch_gie": {
       "script": "scripts/fetch_gie.py --no-company",
       "status": "ok",
-      "seconds": 95.3
+      "seconds": 64.6
     },
     "analyze_lng": {
       "script": "scripts/analyze_lng.py",
@@ -75,7 +54,7 @@
     "model_gas": {
       "script": "model/gas_model.py",
       "status": "ok",
-      "seconds": 25.6
+      "seconds": 26.5
     },
     "model_gas_doc": {
       "script": "model/make_gas_doc.py",
@@ -95,12 +74,12 @@
     "make_charts": {
       "script": "scripts/make_charts.py",
       "status": "ok",
-      "seconds": 5.2
+      "seconds": 2.1
     },
     "assess": {
       "script": "scripts/assess.py",
       "status": "ok",
-      "seconds": 6.5
+      "seconds": 6.2
     },
     "build_dashboard_data": {
       "script": "scripts/build_dashboard_data.py",
@@ -110,12 +89,12 @@
     "translate_de": {
       "script": "scripts/translate_de.py",
       "status": "ok",
-      "seconds": 7.9
+      "seconds": 11.3
     }
   },
-  "fetch_seconds": 504.4,
-  "finished": "2026-12-11T22:18:39+00:00",
-  "total_seconds": 552.3,
+  "fetch_seconds": 255.5,
+  "finished": "2026-12-12T20:59:18+00:00",
+  "total_seconds": 304.3,
   "all_fetch_failed": false,
   "model_failed": false
 }
