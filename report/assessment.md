@@ -1,23 +1,22 @@
-### Daily assessment, 2026-12-12
+### Daily assessment, 2026-12-16
 
-**Verdict: watch.** No gas warning level is breached, but storage is falling and 29 of 76 replayed winters in the central case leave a gap of more than 1 TWh.
+**Verdict: calm.** Storage is 45.0% full, above the next warning level, and no watch indicator is breached.
 
-- Storage fell to 45.3% (112 TWh) on 11 Dec, down 0.1 points on the day and 3.1 points on the week.
-- The 7-day mean net withdrawal eased to 1,116 GWh/day, from 1,327 GWh/day yesterday.
-- LNG send-out (7-day mean) rose to 501 GWh/day (+18). Norway flow was 1,525 GWh/day (+20). The THE gas price fell to 76.9 EUR/MWh (-2.9).
+**What changed since yesterday**
+- Storage fell 0.2 percentage points to 45.0% (111.2 TWh, down 0.5 TWh). Over the past week it is down 1.7 points.
+- The 7-day mean net withdrawal eased to 591 GWh/day, from 809 GWh/day yesterday and 1,587 GWh/day a week ago.
+- Norway flows fell to 812 GWh/day (down 697). LNG send-out rose to 579 GWh/day (up 26). The THE gas price slipped to 72.9 EUR/MWh (down 0.4).
 
-**Watch indicators:** none are beyond their warning levels. The next storage checkpoint is 1 Jan 2027, with a warning below 37.8% and a central path of 39.7%. Current fill is 45.3%.
+**Watch indicators:** None are beyond their warning levels. Norway was below 1,200 GWh/day on 1 of the last 7 days. The next storage checkpoint is 1 January 2027: the warning level is below 37.8% and the central path is 39.7%, against 45.0% today.
 
-**Scenarios (gas):** The number of replayed winters, out of 76, that leave a gap of more than 1 TWh:
-- Central: 29
-- Optimistic: 11
-- Pessimistic: 46
-- LNG squeeze: 46
-- Norway outage: 43
-- Demand response: 16
+**Scenario picture:** Replayed winters leave a gap of more than 1 TWh in the following numbers of 76:
+- central: 9
+- optimistic: 1
+- pessimistic: 12
+- LNG squeeze: 16
+- Norway outage: 10
+- demand response: 1
 
-**Power:** Scenarios S1 to S3 show no shedding. S4 to S6, which add import limits or a gas shortage, need load shedding.
-
-*Caveat: the weather replay is not a forecast, and the supply assumptions are judgements.*
+The weather replay is not a forecast, and the supply assumptions are judgements.
 
 <sub>Auto-generated (written by claude-sonnet-5-5) from `report/briefing.json`. Not an official forecast.</sub>

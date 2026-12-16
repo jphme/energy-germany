@@ -1,17 +1,17 @@
 metric,value,unit,note
-as_of_date,2026-12-10,date,last BNetzA daily value
-fill_pct,45.45,pct,
-storage_twh,112.33,TWh,"derived, WGV~247.1 TWh"
-bnetza_text_anchor,45.6% = 112.7 TWh,text,assessment 2026-12-10
-net_withdrawal_last_7d_avg,1324.0,GWh/d,-3.75 pp over 7 d
-fill_change_last_7d,-3.75,pp,
-net_withdrawal_last_14d_avg,1467.0,GWh/d,-8.31 pp over 14 d
-fill_change_last_14d,-8.31,pp,
-net_withdrawal_last_30d_avg,1038.0,GWh/d,-12.60 pp over 30 d
-fill_change_last_30d,-12.6,pp,
-fill_pct_same_date_2025,64.2,pct,2025-12-10; diff -18.75 pp
+as_of_date,2026-12-13,date,last BNetzA daily value
+fill_pct,45.15,pct,
+storage_twh,111.82,TWh,"derived, WGV~247.7 TWh"
+bnetza_text_anchor,45.1% = 111.7 TWh,text,assessment 2026-12-15
+net_withdrawal_last_7d_avg,810.0,GWh/d,-2.29 pp over 7 d
+fill_change_last_7d,-2.29,pp,
+net_withdrawal_last_14d_avg,1222.0,GWh/d,-6.91 pp over 14 d
+fill_change_last_14d,-6.91,pp,
+net_withdrawal_last_30d_avg,1016.0,GWh/d,-12.31 pp over 30 d
+fill_change_last_30d,-12.31,pp,
+fill_pct_same_date_2025,63.24,pct,2025-12-13; diff -18.09 pp
 fill_pct_2026-11-30,51.42,pct,
-twh_2026-11-30_derived,127.1,TWh,
+twh_2026-11-30_derived,127.4,TWh,
 eurostat_stock_end_nov_2015,188.26,TWh,
 eurostat_stock_end_nov_2016,199.17,TWh,
 eurostat_stock_end_nov_2017,193.68,TWh,
