@@ -26858,9 +26858,9 @@ date,t_mean_degc,t_min_degc,t_max_degc,source
 2023-07-13,19.03,13.87,24.66,dwd_cdc_hist
 2023-07-14,20.91,13.49,27.05,dwd_cdc_hist
 2023-07-15,24.70,17.33,32.21,dwd_cdc_hist
-2023-07-16,21.60,16.83,26.06,dwd_cdc_hist
+2023-07-16,21.59,16.83,26.06,dwd_cdc_hist
 2023-07-17,20.18,13.55,25.99,dwd_cdc_hist
-2023-07-18,19.40,12.36,25.85,dwd_cdc_hist
+2023-07-18,19.40,12.35,25.85,dwd_cdc_hist
 2023-07-19,19.72,13.64,26.07,dwd_cdc_hist
 2023-07-20,18.07,13.58,23.02,dwd_cdc_hist
 2023-07-21,16.71,11.69,22.36,dwd_cdc_hist
@@ -28106,3 +28106,5 @@ date,t_mean_degc,t_min_degc,t_max_degc,source
 2026-12-12,2.42,-0.88,4.77,dwd_cdc_recent
 2026-12-13,3.55,0.94,6.01,dwd_cdc_recent
 2026-12-14,4.28,2.61,6.47,dwd_cdc_recent
+2026-12-15,8.59,4.82,10.64,dwd_cdc_recent
+2026-12-16,7.65,4.20,10.38,dwd_cdc_recent

@@ -1,20 +1,22 @@
-### Daily assessment, 2026-12-16
+### Daily assessment, 2026-12-17
 
-**Verdict: calm.** Storage is 45.0% full, above the next warning level, and no watch indicator is breached.
+**Verdict: calm. Storage is above the warning path, no watch indicator is breached, and mild weather is easing demand.**
 
 **What changed since yesterday**
-- Storage fell 0.2 percentage points to 45.0% (111.2 TWh, down 0.5 TWh). Over the past week it is down 1.7 points.
-- The 7-day mean net withdrawal eased to 591 GWh/day, from 809 GWh/day yesterday and 1,587 GWh/day a week ago.
-- Norway flows fell to 812 GWh/day (down 697). LNG send-out rose to 579 GWh/day (up 26). The THE gas price slipped to 72.9 EUR/MWh (down 0.4).
+- Storage was 44.9% full on 15 Dec (111.0 TWh), down 0.1 points from the day before and 1.1 points from a week ago.
+- The 7-day mean net withdrawal fell to 393 GWh/day, from 591 GWh/day the day before and 1,635 GWh/day a week ago.
+- The THE gas price fell to 69.1 EUR/MWh from 72.7. LNG send-out (7-day mean) rose to 607 GWh/day, and Norway flow was steady at 1,501 GWh/day.
 
-**Watch indicators:** None are beyond their warning levels. Norway was below 1,200 GWh/day on 1 of the last 7 days. The next storage checkpoint is 1 January 2027: the warning level is below 37.8% and the central path is 39.7%, against 45.0% today.
+**Watch indicators**
+None are beyond their warning levels. Norway flow was below 1,200 GWh/day on 0 of the last 7 days. The next storage checkpoint is 1 Jan 2027: the warning level is below 37.8%, the central path is 39.7%, and storage is now at 44.9%.
 
-**Scenario picture:** Replayed winters leave a gap of more than 1 TWh in the following numbers of 76:
-- central: 9
+**Scenario picture**
+Of 76 replayed winters, the number leaving a gap of more than 1 TWh is:
 - optimistic: 1
-- pessimistic: 12
-- LNG squeeze: 16
+- central: 9
+- pessimistic: 10
 - Norway outage: 10
+- LNG squeeze: 15
 - demand response: 1
 
 The weather replay is not a forecast, and the supply assumptions are judgements.

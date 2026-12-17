@@ -1900,5 +1900,7 @@ date,the_gastagesindex_eur_mwh,balancing_price_pos_eur_mwh,balancing_price_neg_e
 2026-12-12,76.773,78.308,74.0,,74.0,final,THE Gastagesindex / Ausgleichsenergiepreise
 2026-12-13,76.413,77.941,72.415,,72.415,final,THE Gastagesindex / Ausgleichsenergiepreise
 2026-12-14,76.173,77.696,72.0,74.775,72.0,final,THE Gastagesindex / Ausgleichsenergiepreise
-2026-12-15,73.29,74.756,71.824,,,preliminary,THE Gastagesindex / Ausgleichsenergiepreise
-2026-12-16,72.919,74.377,71.461,,71.625,preliminary,THE Gastagesindex / Ausgleichsenergiepreise
+2026-12-15,73.25,74.715,71.785,,72.845,final,THE Gastagesindex / Ausgleichsenergiepreise
+2026-12-16,72.681,74.135,71.227,,71.625,final,THE Gastagesindex / Ausgleichsenergiepreise
+2026-12-17,69.145,70.528,67.762,,69.2,preliminary,THE Gastagesindex / Ausgleichsenergiepreise
+2026-12-18,69.839,71.236,68.442,,,preliminary,THE Gastagesindex / Ausgleichsenergiepreise
