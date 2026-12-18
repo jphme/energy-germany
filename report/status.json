@@ -1,50 +1,50 @@
 {
-  "started": "2026-12-17T11:47:44+00:00",
+  "started": "2026-12-18T11:28:31+00:00",
   "steps": {
     "fetch_temperature": {
       "script": "scripts/fetch_temperature.py",
       "status": "ok",
-      "seconds": 3.2
+      "seconds": 2.5
     },
     "fetch_temperature_dwd": {
       "script": "scripts/fetch_temperature_dwd.py",
       "status": "ok",
-      "seconds": 10.9
-    },
-    "fetch_gas_storage": {
-      "script": "scripts/fetch_gas_storage.py",
-      "status": "ok",
-      "seconds": 23.7
+      "seconds": 7.4
     },
     "fetch_smard": {
       "script": "scripts/fetch_smard.py",
       "status": "ok",
-      "seconds": 12.1
+      "seconds": 10.1
+    },
+    "fetch_gas_storage": {
+      "script": "scripts/fetch_gas_storage.py",
+      "status": "ok",
+      "seconds": 27.8
     },
     "fetch_energycharts_power": {
       "script": "scripts/fetch_energycharts_power.py",
       "status": "ok",
-      "seconds": 40.2
+      "seconds": 30.1
     },
     "fetch_energycharts_prices_flows": {
       "script": "scripts/fetch_energycharts_prices_flows.py",
       "status": "ok",
-      "seconds": 110.2
+      "seconds": 122.9
     },
     "fetch_gas_supply": {
       "script": "scripts/fetch_gas_supply.py",
       "status": "ok",
-      "seconds": 147.9
+      "seconds": 163.7
     },
     "fetch_energycharts_frequency": {
       "script": "scripts/fetch_energycharts_frequency.py",
       "status": "ok",
-      "seconds": 43.0
+      "seconds": 42.0
     },
     "fetch_gie": {
       "script": "scripts/fetch_gie.py --no-company",
       "status": "ok",
-      "seconds": 26.2
+      "seconds": 25.0
     },
     "analyze_lng": {
       "script": "scripts/analyze_lng.py",
@@ -54,7 +54,7 @@
     "model_gas": {
       "script": "model/gas_model.py",
       "status": "ok",
-      "seconds": 35.9
+      "seconds": 26.1
     },
     "model_gas_doc": {
       "script": "model/make_gas_doc.py",
@@ -64,37 +64,37 @@
     "model_power": {
       "script": "model/power_model.py",
       "status": "ok",
-      "seconds": 1.9
+      "seconds": 1.5
     },
     "build_site_data": {
       "script": "scripts/build_site_data.py",
       "status": "ok",
-      "seconds": 0.7
+      "seconds": 0.6
     },
     "make_charts": {
       "script": "scripts/make_charts.py",
       "status": "ok",
-      "seconds": 2.5
+      "seconds": 2.0
     },
     "assess": {
       "script": "scripts/assess.py",
       "status": "ok",
-      "seconds": 6.9
+      "seconds": 6.7
     },
     "build_dashboard_data": {
       "script": "scripts/build_dashboard_data.py",
       "status": "ok",
-      "seconds": 0.1
+      "seconds": 0.0
     },
     "translate_de": {
       "script": "scripts/translate_de.py",
       "status": "ok",
-      "seconds": 9.0
+      "seconds": 6.1
     }
   },
-  "fetch_seconds": 197.8,
-  "finished": "2026-12-17T11:51:59+00:00",
-  "total_seconds": 255.4,
+  "fetch_seconds": 216.5,
+  "finished": "2026-12-18T11:32:52+00:00",
+  "total_seconds": 260.1,
   "all_fetch_failed": false,
   "model_failed": false
 }
