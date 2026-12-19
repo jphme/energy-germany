@@ -7,27 +7,30 @@ An open, daily-updated picture of Germany's winter energy supply: gas storage an
 ## Today's assessment
 
 <!-- ASSESSMENT:START -->
-### Daily assessment, 2026-12-18
+### Daily assessment, 2026-12-19
 
-**Verdict: calm.** No gas watch indicator is breached, and storage (44.8%) is above the 1 January warning level.
+**Verdict: calm. Storage is 44.6% full, above the 1 Jan warning level of 37.8%, and no watch indicator is breached.**
 
-- **Storage:** fill was 44.8% on 16 Dec, down 0.8 points on a week ago (110.8 TWh, down 1.9 TWh). The 7-day mean net withdrawal fell to 267 GWh/day from 393 GWh/day yesterday.
-- **Supply:** LNG send-out (7-day mean) was 594 GWh/day, down 13 GWh/day on yesterday. Norway flow was 1,482 GWh/day, down 18 GWh/day.
-- **Prices and weather:** the THE gas price was 71.0 EUR/MWh, up 1.6 on yesterday but 8.8 below a week ago. The day-ahead power mean over 7 days was 169.1 EUR/MWh versus 242.9 the week before. Temperature was 3.8 °C above the seasonal norm.
+**Changes since yesterday**
+- Storage fill fell 0.2 points to 44.6% (110.4 TWh, down 0.5 TWh). Over the week it is down 0.8 points.
+- The 7-day mean net withdrawal rose by 21 to 289 GWh/day, far below 1,327 GWh/day a week ago.
+- German LNG send-out (7-day mean) eased by 18 to 576 GWh/day. Norway flows rose by 37 to 1,519 GWh/day. The THE gas price rose 1.4 to 72.7 EUR/MWh.
 
-**Watch indicators:** none are beyond their warning levels. The next storage checkpoint is 1 Jan 2027, with a warning level below 37.8% and a central path of 39.7%, against 44.8% now.
+**Watch indicators**
+None are beyond their warning levels. LNG, Norway (0 of the last 7 days below 1,200 GWh/day) and the gas price are all within limits. The next storage checkpoint is 1 Jan 2027: central 39.7%, warning below 37.8%, currently 44.6%.
 
-**Scenario picture:** of 76 replayed winters, the number leaving a gap of more than 1 TWh is:
-- central: 8
-- pessimistic: 10
-- optimistic: 1
-- LNG squeeze: 13
+**Scenario picture**
+Of 76 replayed winters, the number leaving a gap of more than 1 TWh is:
+- optimistic: 0
+- central: 4
+- pessimistic: 9
 - Norway outage: 9
-- demand response: 1
+- LNG squeeze: 10
+- demand response: 0
 
-The weather replay is not a forecast, and the supply assumptions are judgements.
+In the power scenarios, load shedding is needed only when imports are limited to 5 GW or a gas shortage is added (S4–S6).
 
-In the power scenarios, load shedding is needed only when imports are limited to 5 GW or a gas shortage is added to extreme cold (S4–S6).
+*The weather replay is not a forecast, and the supply assumptions are judgements.*
 
 <sub>Auto-generated (written by claude-sonnet-5-5) from `report/briefing.json`. Not an official forecast.</sub>
 

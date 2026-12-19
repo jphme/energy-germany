@@ -124,7 +124,7 @@
         "demo_over_installed": null
       },
       "biomass": {
-        "installed_gw": 9.043,
+        "installed_gw": 9.047,
         "demo_p99_gw": 5.074,
         "observed_max_gw": 5.134,
         "median_gw": 4.785,
@@ -168,7 +168,7 @@
         "demo_over_installed": null
       },
       "wind_onshore": {
-        "installed_gw": 72.866,
+        "installed_gw": 72.995,
         "demo_p99_gw": 44.25,
         "observed_max_gw": 45.925,
         "median_gw": 15.163,
@@ -176,7 +176,7 @@
         "stress_hours_max_gw": 10.402,
         "n_hours": 537,
         "n_stress_hours": 100,
-        "demo_over_installed": 0.607
+        "demo_over_installed": 0.606
       },
       "wind_offshore": {
         "installed_gw": 11.839,
@@ -190,7 +190,7 @@
         "demo_over_installed": 0.681
       },
       "solar": {
-        "installed_gw": 122.905,
+        "installed_gw": 123.415,
         "demo_p99_gw": 0.821,
         "observed_max_gw": 1.773,
         "median_gw": 0.021,
@@ -203,14 +203,14 @@
     },
     "simultaneity_factor": 0.947,
     "wind": {
-      "fleet_gw": 84.705,
+      "fleet_gw": 84.834,
       "cf_p1": 0.02,
       "cf_p5": 0.047,
       "cf_min": 0.001,
       "cf_median": 0.274,
       "n_hours": 777,
       "p1_gw": 1.696,
-      "p5_gw": 4.017,
+      "p5_gw": 4.018,
       "min_gw": 0.121
     },
     "imports": {
@@ -386,15 +386,15 @@
       "temp_c": -5,
       "peak_load_gw": 75.777,
       "peak_load_p90_gw": 78.823,
-      "available_market_gw": 82.256,
+      "available_market_gw": 82.257,
       "netzreserve_callable_gw": 2.371,
-      "margin_market_gw": 6.479,
-      "margin_with_reserve_gw": 8.85,
-      "margin_with_reserve_p90_load_gw": 5.804,
+      "margin_market_gw": 6.48,
+      "margin_with_reserve_gw": 8.851,
+      "margin_with_reserve_p90_load_gw": 5.805,
       "shortfall_gw": 0.0,
       "verdict": "no shedding",
       "verdict_p90_load": "no shedding",
-      "gas_needed_to_balance_gw": 11.075,
+      "gas_needed_to_balance_gw": 11.074,
       "components": {
         "lignite": 12.714,
         "hard_coal": 8.009,
@@ -406,7 +406,7 @@
         "battery": 5.0,
         "other_renewable": 0.122,
         "solar": 0.0,
-        "wind": 4.017,
+        "wind": 4.018,
         "unreported_other": 1.149,
         "net_imports": 15.602
       }
@@ -635,7 +635,7 @@
       "share_if_at_cap_24h_pct": 23.2,
       "five_day_twh": 4.39,
       "five_day_pct_of_storage": 4.0,
-      "pct_of_last_storage_withdrawal": 769.2,
+      "pct_of_last_storage_withdrawal": 184.6,
       "consumption_basis": "observed mean 30 Nov-6 Dec (THE)"
     },
     {
@@ -648,7 +648,7 @@
       "share_if_at_cap_24h_pct": 18.3,
       "five_day_twh": 4.44,
       "five_day_pct_of_storage": 4.0,
-      "pct_of_last_storage_withdrawal": 777.8,
+      "pct_of_last_storage_withdrawal": 186.6,
       "consumption_basis": "quadratic fit at -5 C, weekday, 2026/27 level"
     },
     {
@@ -661,7 +661,7 @@
       "share_if_at_cap_24h_pct": 15.6,
       "five_day_twh": 4.44,
       "five_day_pct_of_storage": 4.0,
-      "pct_of_last_storage_withdrawal": 777.8,
+      "pct_of_last_storage_withdrawal": 186.6,
       "consumption_basis": "quadratic fit at -10 C, weekday, 2026/27 level"
     },
     {
@@ -674,7 +674,7 @@
       "share_if_at_cap_24h_pct": 15.6,
       "five_day_twh": 4.44,
       "five_day_pct_of_storage": 4.0,
-      "pct_of_last_storage_withdrawal": 777.8,
+      "pct_of_last_storage_withdrawal": 186.6,
       "consumption_basis": "quadratic fit at -10 C, weekday, 2026/27 level"
     },
     {
@@ -687,7 +687,7 @@
       "share_if_at_cap_24h_pct": 4.9,
       "five_day_twh": 1.51,
       "five_day_pct_of_storage": 1.4,
-      "pct_of_last_storage_withdrawal": 265.1,
+      "pct_of_last_storage_withdrawal": 63.6,
       "consumption_basis": "quadratic fit at -10 C, weekday, 2026/27 level"
     },
     {
@@ -700,19 +700,19 @@
       "share_if_at_cap_24h_pct": 4.9,
       "five_day_twh": 1.51,
       "five_day_pct_of_storage": 1.4,
-      "pct_of_last_storage_withdrawal": 265.1,
+      "pct_of_last_storage_withdrawal": 63.6,
       "consumption_basis": "quadratic fit at -10 C, weekday, 2026/27 level"
     }
   ],
   "gas_context": {
-    "storage_twh": 110.844,
-    "storage_date": "2026-12-16",
-    "last_net_withdrawal_gwh_per_day": 114.06,
+    "storage_twh": 110.368,
+    "storage_date": "2026-12-17",
+    "last_net_withdrawal_gwh_per_day": 475.38,
     "consumption_fit_r2": 0.887,
     "consumption_fit_r2_linear": 0.887,
     "coldest_day_in_fit_C": -6.16,
     "max_observed_daily_gwh": 5160.148,
-    "linear_prediction_minus10_gwh": 5992.909,
+    "linear_prediction_minus10_gwh": 5993.476,
     "note": "THE total_gwh sums to about 860 TWh per year, i.e. it includes gas for power; share is therefore gas-for-power divided by total."
   },
   "winter_stress_hours": [
@@ -1161,7 +1161,7 @@
       "days_gt_70gw": 1
     }
   ],
-  "frequency": "Grid frequency, no stress signal. This winter 2026-12-03..2026-12-15: daily mean 49.987-50.008 Hz, lowest second 49.889 Hz, highest 50.108 Hz, at most 0.13 % of a day outside +-100 mHz. Same dates last year 2025-12-03..2025-12-18: daily mean 49.990-50.010 Hz, lowest second 49.870 Hz, highest 50.092 Hz, at most 0.05 % of a day outside +-100 mHz.",
+  "frequency": "Grid frequency, no stress signal. This winter 2026-12-04..2026-12-15: daily mean 49.990-50.008 Hz, lowest second 49.889 Hz, highest 50.108 Hz, at most 0.13 % of a day outside +-100 mHz. Same dates last year 2025-12-04..2025-12-19: daily mean 49.990-50.010 Hz, lowest second 49.870 Hz, highest 50.092 Hz, at most 0.05 % of a day outside +-100 mHz.",
   "assumptions": [
     {
       "key": "battery_dispatch_gw",
