@@ -1,26 +1,22 @@
-### Daily assessment, 2026-12-19
+### Daily assessment, 2026-12-20
 
-**Verdict: calm. Storage is 44.6% full, above the 1 Jan warning level of 37.8%, and no watch indicator is breached.**
+**Verdict: calm.** Storage is 44.5% full, above the next checkpoint's warning level, and no watch indicator is breached.
 
 **Changes since yesterday**
-- Storage fill fell 0.2 points to 44.6% (110.4 TWh, down 0.5 TWh). Over the week it is down 0.8 points.
-- The 7-day mean net withdrawal rose by 21 to 289 GWh/day, far below 1,327 GWh/day a week ago.
-- German LNG send-out (7-day mean) eased by 18 to 576 GWh/day. Norway flows rose by 37 to 1,519 GWh/day. The THE gas price rose 1.4 to 72.7 EUR/MWh.
+- Storage fill fell 0.1 points to 44.5% (110.1 TWh, down 0.3 TWh). It is down 0.8 points on a week ago.
+- The 7-day mean net withdrawal eased to 278 GWh/day, from 289 GWh/day yesterday and 1,116 GWh/day a week ago.
+- LNG send-out (7-day mean) fell to 549 GWh/day from 576. Norway flow was 1,495 GWh/day, down 24. The THE gas price was unchanged at 72.7 EUR/MWh.
 
 **Watch indicators**
-None are beyond their warning levels. LNG, Norway (0 of the last 7 days below 1,200 GWh/day) and the gas price are all within limits. The next storage checkpoint is 1 Jan 2027: central 39.7%, warning below 37.8%, currently 44.6%.
+None are beyond their warning levels. The next storage checkpoint is 1 January 2027: warning below 37.8%, central path 39.7%, current 44.5%.
 
 **Scenario picture**
-Of 76 replayed winters, the number leaving a gap of more than 1 TWh is:
-- optimistic: 0
-- central: 4
-- pessimistic: 9
-- Norway outage: 9
-- LNG squeeze: 10
-- demand response: 0
+In the weather replay of 76 past winters, the number leaving a gap of more than 1 TWh is:
+- Central case: 2.
+- Optimistic and demand-response cases: 0.
+- Pessimistic and LNG-squeeze cases: 9 each.
+- Norway-outage case: 8.
 
-In the power scenarios, load shedding is needed only when imports are limited to 5 GW or a gas shortage is added (S4–S6).
-
-*The weather replay is not a forecast, and the supply assumptions are judgements.*
+The weather replay is not a forecast, and the supply assumptions are judgements.
 
 <sub>Auto-generated (written by claude-sonnet-5-5) from `report/briefing.json`. Not an official forecast.</sub>

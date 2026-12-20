@@ -1,7 +1,7 @@
 scenario,gas_power_mean_gw,gas_gwh_thermal_per_day,gas_gwh_thermal_per_day_if_at_cap_24h,german_gas_consumption_gwh_per_day,share_of_daily_consumption_pct,share_if_at_cap_24h_pct,five_day_twh,five_day_pct_of_storage,pct_of_last_storage_withdrawal,consumption_basis
-S1,18.28,877,956,4131,21.2,23.2,4.39,4.0,184.6,observed mean 30 Nov-6 Dec (THE)
-S2,18.48,887,956,5225,17.0,18.3,4.44,4.0,186.6,"quadratic fit at -5 C, weekday, 2026/27 level"
-S3,18.48,887,956,6125,14.5,15.6,4.44,4.0,186.6,"quadratic fit at -10 C, weekday, 2026/27 level"
-S4,18.48,887,956,6125,14.5,15.6,4.44,4.0,186.6,"quadratic fit at -10 C, weekday, 2026/27 level"
-S5,6.3,302,302,6125,4.9,4.9,1.51,1.4,63.6,"quadratic fit at -10 C, weekday, 2026/27 level"
-S6,6.3,302,302,6125,4.9,4.9,1.51,1.4,63.6,"quadratic fit at -10 C, weekday, 2026/27 level"
+S1,18.28,877,956,4131,21.2,23.2,4.39,4.0,310.5,observed mean 30 Nov-6 Dec (THE)
+S2,18.48,887,956,5221,17.0,18.3,4.44,4.0,314.0,"quadratic fit at -5 C, weekday, 2026/27 level"
+S3,18.48,887,956,6122,14.5,15.6,4.44,4.0,314.0,"quadratic fit at -10 C, weekday, 2026/27 level"
+S4,18.48,887,956,6122,14.5,15.6,4.44,4.0,314.0,"quadratic fit at -10 C, weekday, 2026/27 level"
+S5,6.3,302,302,6122,4.9,4.9,1.51,1.4,107.0,"quadratic fit at -10 C, weekday, 2026/27 level"
+S6,6.3,302,302,6122,4.9,4.9,1.51,1.4,107.0,"quadratic fit at -10 C, weekday, 2026/27 level"
