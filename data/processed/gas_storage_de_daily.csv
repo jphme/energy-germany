@@ -5829,4 +5829,6 @@ date,storage_twh,fill_pct,injection_gwh_d,withdrawal_gwh_d,net_injection_gwh_d,w
 2026-12-15,110.969,44.86,135.52,341.0,-205.48,247.356,"GIE AGSI+ (country=DE aggregate; injection/withdrawal as published, not derived)"
 2026-12-16,110.844,44.81,224.14,338.2,-114.06,247.356,"GIE AGSI+ (country=DE aggregate; injection/withdrawal as published, not derived)"
 2026-12-17,110.368,44.62,96.82,572.4,-475.58,247.356,"GIE AGSI+ (country=DE aggregate; injection/withdrawal as published, not derived)"
-2026-12-18,110.093,44.51,133.17,415.7,-282.53,247.356,"GIE AGSI+ (country=DE aggregate; injection/withdrawal as published, not derived)"
+2026-12-18,110.093,44.51,133.17,415.0,-281.83,247.356,"GIE AGSI+ (country=DE aggregate; injection/withdrawal as published, not derived)"
+2026-12-19,110.246,44.57,290.77,115.7,175.07,247.356,"GIE AGSI+ (country=DE aggregate; injection/withdrawal as published, not derived)"
+2026-12-20,110.315,44.6,258.54,211.9,46.64,247.356,"GIE AGSI+ (country=DE aggregate; injection/withdrawal as published, not derived)"

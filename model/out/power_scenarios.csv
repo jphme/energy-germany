@@ -81,7 +81,7 @@ S4,netzreserve_callable,2.371,reserve,S3 + imports limited to 5 GW
 S4,supply_market,69.333,result,S3 + imports limited to 5 GW
 S4,margin_market,-8.119,result,S3 + imports limited to 5 GW
 S4,margin_with_reserve,-5.748,result,S3 + imports limited to 5 GW
-S4,margin_with_reserve_p90_load,-8.81,result,S3 + imports limited to 5 GW
+S4,margin_with_reserve_p90_load,-8.809,result,S3 + imports limited to 5 GW
 S4,shortfall,5.748,result,S3 + imports limited to 5 GW
 S5,peak_load_expected,77.452,load,S3 + gas shortage
 S5,peak_load_p90,80.514,load,S3 + gas shortage
@@ -100,10 +100,10 @@ S5,unreported_other,0.913,available,S3 + gas shortage
 S5,net_imports,15.602,available,S3 + gas shortage
 S5,netzreserve_callable,2.371,reserve,S3 + gas shortage
 S5,supply_market,66.075,result,S3 + gas shortage
-S5,margin_market,-11.378,result,S3 + gas shortage
-S5,margin_with_reserve,-9.007,result,S3 + gas shortage
+S5,margin_market,-11.377,result,S3 + gas shortage
+S5,margin_with_reserve,-9.006,result,S3 + gas shortage
 S5,margin_with_reserve_p90_load,-12.068,result,S3 + gas shortage
-S5,shortfall,9.007,result,S3 + gas shortage
+S5,shortfall,9.006,result,S3 + gas shortage
 S6,peak_load_expected,77.452,load,S5 + imports limited to 5 GW
 S6,peak_load_p90,80.514,load,S5 + imports limited to 5 GW
 S6,lignite,12.714,available,S5 + imports limited to 5 GW

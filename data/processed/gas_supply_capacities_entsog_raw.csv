@@ -1,32 +1,29 @@
 pointKey,pointLabel,operatorKey,directionKey,firm_available_gwh_d,firm_booked_gwh_d,firm_technical_gwh_d,canonical_group,period,source
-ITP-00007,Überackern SUDAL (AT) / Überackern 2 (DE),DE-TSO-0010,exit,225.031,2.64,,,mean of 2026-12-14..2026-12-20,ENTSOG Transparency Platform /operationaldatas
-ITP-00080,Emden (EPT1) (OGE),DE-TSO-0009,entry,21.346,237.638,,NO,mean of 2026-12-14..2026-12-20,ENTSOG Transparency Platform /operationaldatas
-ITP-00081,Emden (EPT1) (GUD),DE-TSO-0005,entry,114.381,97.563,,,mean of 2026-12-14..2026-12-20,ENTSOG Transparency Platform /operationaldatas
-ITP-00081,Emden (EPT1) (GUD),DE-TSO-0005,exit,2.119,,,,mean of 2026-12-14..2026-12-20,ENTSOG Transparency Platform /operationaldatas
-ITP-00096,Mallnow,DE-TSO-0001,exit,248.148,11.052,,PL,mean of 2026-12-14..2026-12-20,ENTSOG Transparency Platform /operationaldatas
-ITP-00105,Emden (EPT1) (Thyssengas),DE-TSO-0002,entry,22.176,,,NO,mean of 2026-12-14..2026-12-20,ENTSOG Transparency Platform /operationaldatas
-ITP-00126,Dornum / NETRA (OGE),DE-TSO-0009,entry,44.187,377.373,,,mean of 2026-12-14..2026-12-20,ENTSOG Transparency Platform /operationaldatas
-ITP-00126,Dornum / NETRA (OGE),DE-TSO-0009,exit,13.356,,,,mean of 2026-12-14..2026-12-20,ENTSOG Transparency Platform /operationaldatas
-ITP-00188,Dornum / NETRA (GUD),DE-TSO-0005,entry,62.481,90.717,,,mean of 2026-12-14..2026-12-20,ENTSOG Transparency Platform /operationaldatas
-ITP-00188,Dornum / NETRA (GUD),DE-TSO-0005,exit,2.13,,,,mean of 2026-12-14..2026-12-20,ENTSOG Transparency Platform /operationaldatas
-ITP-00291,VIP Kiefersfelden-Pfronten,DE-TSO-0010,exit,9.329,,,AT,mean of 2026-12-14..2026-12-20,ENTSOG Transparency Platform /operationaldatas
-ITP-00308,Haiming 2-RAGES/bn,DE-TSO-0010,entry,187.811,6.349,192.599,,mean of 2026-12-14..2026-12-20,ENTSOG Transparency Platform /operationaldatas
-ITP-00308,Haiming 2-RAGES/bn,DE-TSO-0010,exit,59.777,4.032,61.804,,mean of 2026-12-14..2026-12-20,ENTSOG Transparency Platform /operationaldatas
-ITP-00497,GCP GAZ-SYSTEM/ONTRAS,DE-TSO-0003,entry,2.764,,,PL,mean of 2026-12-14..2026-12-20,ENTSOG Transparency Platform /operationaldatas
-ITP-00497,GCP GAZ-SYSTEM/ONTRAS,DE-TSO-0003,exit,4.679,39.936,,PL,mean of 2026-12-14..2026-12-20,ENTSOG Transparency Platform /operationaldatas
-ITP-00525,Dornum GASPOOL,DE-TSO-0009,entry,80.419,70.198,,NO,mean of 2026-12-14..2026-12-20,ENTSOG Transparency Platform /operationaldatas
-ITP-00537,VIP Brandov,DE-TSO-0001,exit,322.368,156.916,716.089,CZ,mean of 2026-12-14..2026-12-20,ENTSOG Transparency Platform /operationaldatas
-ITP-00539,VIP Oberkappel,DE-TSO-0009,entry,119.643,0.034,,AT,mean of 2026-12-14..2026-12-20,ENTSOG Transparency Platform /operationaldatas
-ITP-00539,VIP Oberkappel,DE-TSO-0009,exit,94.178,120.329,,AT,mean of 2026-12-14..2026-12-20,ENTSOG Transparency Platform /operationaldatas
-ITP-00540,VIP France - Germany,DE-TSO-0004,entry,156.075,25.005,,FR,mean of 2026-12-14..2026-12-20,ENTSOG Transparency Platform /operationaldatas
-ITP-00544,VIP Germany-CH,DE-TSO-0007,entry,316.325,11.947,,CH,mean of 2026-12-14..2026-12-20,ENTSOG Transparency Platform /operationaldatas
-ITP-00544,VIP Germany-CH,DE-TSO-0007,exit,204.881,199.762,,CH,mean of 2026-12-14..2026-12-20,ENTSOG Transparency Platform /operationaldatas
-ITP-00614,VIP THE-ZTP,DE-TSO-0009,entry,,613.625,613.625,BE,mean of 2026-12-14..2026-12-20,ENTSOG Transparency Platform /operationaldatas
-ITP-00614,VIP THE-ZTP,DE-TSO-0009,exit,291.662,9.281,,BE,mean of 2026-12-14..2026-12-20,ENTSOG Transparency Platform /operationaldatas
-ITP-10010,VIP TTF-THE-L,DE-TSO-0002,entry,41.411,184.558,,NL,mean of 2026-12-14..2026-12-20,ENTSOG Transparency Platform /operationaldatas
-ITP-10011,VIP DK-THE,DE-TSO-0005,entry,44.154,0.353,,DK,mean of 2026-12-14..2026-12-20,ENTSOG Transparency Platform /operationaldatas
-ITP-10011,VIP DK-THE,DE-TSO-0005,exit,95.597,0.0,,DK,mean of 2026-12-14..2026-12-20,ENTSOG Transparency Platform /operationaldatas
-ITP-10012,VIP TTF-THE-H,DE-TSO-0005,entry,233.268,328.46,561.745,NL,mean of 2026-12-14..2026-12-20,ENTSOG Transparency Platform /operationaldatas
-ITP-10012,VIP TTF-THE-H,DE-TSO-0005,exit,40.652,0.99,,NL,mean of 2026-12-14..2026-12-20,ENTSOG Transparency Platform /operationaldatas
-LNG-00060,BRUNSBUETTEL HAFEN (FSRU) (DE),DE-TSO-0005,entry,3.51,97.965,95.136,LNG_Brunsbuettel,mean of 2026-12-14..2026-12-20,ENTSOG Transparency Platform /operationaldatas
-LNG-00078,STADE HAFEN (FSRU) - LNG,DE-TSO-0005,entry,5.052,135.3,140.352,LNG_Stade,mean of 2026-12-14..2026-12-20,ENTSOG Transparency Platform /operationaldatas
+ITP-00007,Überackern SUDAL (AT) / Überackern 2 (DE),DE-TSO-0010,exit,224.513,3.158,,,mean of 2026-12-16..2026-12-22,ENTSOG Transparency Platform /operationaldatas
+ITP-00080,Emden (EPT1) (OGE),DE-TSO-0009,entry,19.923,239.061,,NO,mean of 2026-12-16..2026-12-22,ENTSOG Transparency Platform /operationaldatas
+ITP-00081,Emden (EPT1) (GUD),DE-TSO-0005,entry,117.38,94.564,,,mean of 2026-12-16..2026-12-22,ENTSOG Transparency Platform /operationaldatas
+ITP-00081,Emden (EPT1) (GUD),DE-TSO-0005,exit,4.238,,,,mean of 2026-12-16..2026-12-22,ENTSOG Transparency Platform /operationaldatas
+ITP-00096,Mallnow,DE-TSO-0001,exit,248.148,11.052,,PL,mean of 2026-12-16..2026-12-22,ENTSOG Transparency Platform /operationaldatas
+ITP-00105,Emden (EPT1) (Thyssengas),DE-TSO-0002,entry,22.176,,,NO,mean of 2026-12-16..2026-12-22,ENTSOG Transparency Platform /operationaldatas
+ITP-00126,Dornum / NETRA (OGE),DE-TSO-0009,entry,43.615,377.945,,,mean of 2026-12-16..2026-12-22,ENTSOG Transparency Platform /operationaldatas
+ITP-00188,Dornum / NETRA (GUD),DE-TSO-0005,entry,59.811,93.387,,,mean of 2026-12-16..2026-12-22,ENTSOG Transparency Platform /operationaldatas
+ITP-00188,Dornum / NETRA (GUD),DE-TSO-0005,exit,4.26,,,,mean of 2026-12-16..2026-12-22,ENTSOG Transparency Platform /operationaldatas
+ITP-00291,VIP Kiefersfelden-Pfronten,DE-TSO-0010,exit,9.426,,,AT,mean of 2026-12-16..2026-12-22,ENTSOG Transparency Platform /operationaldatas
+ITP-00308,Haiming 2-RAGES/bn,DE-TSO-0010,entry,194.947,6.107,199.712,,mean of 2026-12-16..2026-12-22,ENTSOG Transparency Platform /operationaldatas
+ITP-00308,Haiming 2-RAGES/bn,DE-TSO-0010,exit,60.607,5.542,62.838,,mean of 2026-12-16..2026-12-22,ENTSOG Transparency Platform /operationaldatas
+ITP-00497,GCP GAZ-SYSTEM/ONTRAS,DE-TSO-0003,entry,2.967,,,PL,mean of 2026-12-16..2026-12-22,ENTSOG Transparency Platform /operationaldatas
+ITP-00497,GCP GAZ-SYSTEM/ONTRAS,DE-TSO-0003,exit,6.431,39.936,,PL,mean of 2026-12-16..2026-12-22,ENTSOG Transparency Platform /operationaldatas
+ITP-00525,Dornum GASPOOL,DE-TSO-0009,entry,81.839,70.198,,NO,mean of 2026-12-16..2026-12-22,ENTSOG Transparency Platform /operationaldatas
+ITP-00537,VIP Brandov,DE-TSO-0001,entry,207.576,0.0,,CZ,mean of 2026-12-16..2026-12-22,ENTSOG Transparency Platform /operationaldatas
+ITP-00537,VIP Brandov,DE-TSO-0001,exit,402.826,156.85,716.089,CZ,mean of 2026-12-16..2026-12-22,ENTSOG Transparency Platform /operationaldatas
+ITP-00539,VIP Oberkappel,DE-TSO-0009,exit,94.907,119.599,,AT,mean of 2026-12-16..2026-12-22,ENTSOG Transparency Platform /operationaldatas
+ITP-00540,VIP France - Germany,DE-TSO-0004,entry,153.161,27.919,,FR,mean of 2026-12-16..2026-12-22,ENTSOG Transparency Platform /operationaldatas
+ITP-00544,VIP Germany-CH,DE-TSO-0007,entry,300.178,28.094,,CH,mean of 2026-12-16..2026-12-22,ENTSOG Transparency Platform /operationaldatas
+ITP-00544,VIP Germany-CH,DE-TSO-0007,exit,253.514,151.142,,CH,mean of 2026-12-16..2026-12-22,ENTSOG Transparency Platform /operationaldatas
+ITP-00614,VIP THE-ZTP,DE-TSO-0009,entry,2.555,613.117,613.969,BE,mean of 2026-12-16..2026-12-22,ENTSOG Transparency Platform /operationaldatas
+ITP-00614,VIP THE-ZTP,DE-TSO-0009,exit,296.848,4.095,,BE,mean of 2026-12-16..2026-12-22,ENTSOG Transparency Platform /operationaldatas
+ITP-10010,VIP TTF-THE-L,DE-TSO-0002,entry,41.264,184.705,,NL,mean of 2026-12-16..2026-12-22,ENTSOG Transparency Platform /operationaldatas
+ITP-10012,VIP TTF-THE-H,DE-TSO-0005,entry,235.962,325.903,561.904,NL,mean of 2026-12-16..2026-12-22,ENTSOG Transparency Platform /operationaldatas
+ITP-10012,VIP TTF-THE-H,DE-TSO-0005,exit,46.889,0.99,,NL,mean of 2026-12-16..2026-12-22,ENTSOG Transparency Platform /operationaldatas
+LNG-00060,BRUNSBUETTEL HAFEN (FSRU) (DE),DE-TSO-0005,entry,4.73,90.406,,LNG_Brunsbuettel,mean of 2026-12-16..2026-12-22,ENTSOG Transparency Platform /operationaldatas
+LNG-00078,STADE HAFEN (FSRU) - LNG,DE-TSO-0005,entry,5.052,135.3,140.352,LNG_Stade,mean of 2026-12-16..2026-12-22,ENTSOG Transparency Platform /operationaldatas
