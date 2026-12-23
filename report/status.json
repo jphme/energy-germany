@@ -1,50 +1,50 @@
 {
-  "started": "2026-12-22T12:50:24+00:00",
+  "started": "2026-12-23T12:29:57+00:00",
   "steps": {
     "fetch_temperature": {
       "script": "scripts/fetch_temperature.py",
       "status": "ok",
-      "seconds": 2.9
-    },
-    "fetch_gas_storage": {
-      "script": "scripts/fetch_gas_storage.py",
-      "status": "ok",
-      "seconds": 15.3
+      "seconds": 2.5
     },
     "fetch_temperature_dwd": {
       "script": "scripts/fetch_temperature_dwd.py",
       "status": "ok",
-      "seconds": 16.7
+      "seconds": 9.7
     },
     "fetch_smard": {
       "script": "scripts/fetch_smard.py",
       "status": "ok",
-      "seconds": 7.4
+      "seconds": 11.5
     },
-    "fetch_energycharts_power": {
-      "script": "scripts/fetch_energycharts_power.py",
+    "fetch_gas_storage": {
+      "script": "scripts/fetch_gas_storage.py",
       "status": "ok",
-      "seconds": 35.5
+      "seconds": 29.1
     },
     "fetch_gas_supply": {
       "script": "scripts/fetch_gas_supply.py",
       "status": "ok",
-      "seconds": 94.7
+      "seconds": 119.5
     },
-    "fetch_energycharts_prices_flows": {
-      "script": "scripts/fetch_energycharts_prices_flows.py",
+    "fetch_energycharts_power": {
+      "script": "scripts/fetch_energycharts_power.py",
       "status": "ok",
-      "seconds": 134.2
-    },
-    "fetch_energycharts_frequency": {
-      "script": "scripts/fetch_energycharts_frequency.py",
-      "status": "ok",
-      "seconds": 46.8
+      "seconds": 154.8
     },
     "fetch_gie": {
       "script": "scripts/fetch_gie.py --no-company",
       "status": "ok",
-      "seconds": 252.4
+      "seconds": 89.3
+    },
+    "fetch_energycharts_prices_flows": {
+      "script": "scripts/fetch_energycharts_prices_flows.py",
+      "status": "ok",
+      "seconds": 336.1
+    },
+    "fetch_energycharts_frequency": {
+      "script": "scripts/fetch_energycharts_frequency.py",
+      "status": "ok",
+      "seconds": 37.7
     },
     "analyze_lng": {
       "script": "scripts/analyze_lng.py",
@@ -54,7 +54,7 @@
     "model_gas": {
       "script": "model/gas_model.py",
       "status": "ok",
-      "seconds": 18.0
+      "seconds": 23.4
     },
     "model_gas_doc": {
       "script": "model/make_gas_doc.py",
@@ -64,7 +64,7 @@
     "model_power": {
       "script": "model/power_model.py",
       "status": "ok",
-      "seconds": 1.2
+      "seconds": 1.3
     },
     "build_site_data": {
       "script": "scripts/build_site_data.py",
@@ -74,7 +74,7 @@
     "make_charts": {
       "script": "scripts/make_charts.py",
       "status": "ok",
-      "seconds": 1.6
+      "seconds": 1.7
     },
     "assess": {
       "script": "scripts/assess.py",
@@ -89,12 +89,12 @@
     "translate_de": {
       "script": "scripts/translate_de.py",
       "status": "ok",
-      "seconds": 12.5
+      "seconds": 5.5
     }
   },
-  "fetch_seconds": 362.4,
-  "finished": "2026-12-22T12:57:07+00:00",
-  "total_seconds": 403.1,
+  "fetch_seconds": 528.5,
+  "finished": "2026-12-23T12:39:25+00:00",
+  "total_seconds": 567.9,
   "all_fetch_failed": false,
   "model_failed": false
 }
