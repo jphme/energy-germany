@@ -1,75 +1,75 @@
 {
-  "data_through": "2026-12-21",
+  "data_through": "2026-12-22",
   "unit_note": "GWh/d unless stated; sendout and DTRS from GIE ALSI",
   "current": {
     "DE": {
       "last_7d": {
         "days": 7,
-        "sendout_mean": 476,
-        "dtrs_mean": 984,
-        "utilisation_pct": 48.3,
-        "spare_mean": 508,
-        "sendout_max_day": 612,
+        "sendout_mean": 446,
+        "dtrs_mean": 989,
+        "utilisation_pct": 45.1,
+        "spare_mean": 543,
+        "sendout_max_day": 473,
         "unbooked_primary_capacity_latest": 258,
-        "contracted_capacity_latest": 726,
-        "inventory_gwh_latest": 1792
+        "contracted_capacity_latest": 758,
+        "inventory_gwh_latest": 1384
       },
       "last_14d": {
         "days": 14,
-        "sendout_mean": 528,
-        "dtrs_mean": 984,
-        "utilisation_pct": 53.6,
-        "spare_mean": 457,
+        "sendout_mean": 526,
+        "dtrs_mean": 987,
+        "utilisation_pct": 53.3,
+        "spare_mean": 460,
         "sendout_max_day": 638,
         "unbooked_primary_capacity_latest": 258,
-        "contracted_capacity_latest": 726,
-        "inventory_gwh_latest": 1792
+        "contracted_capacity_latest": 758,
+        "inventory_gwh_latest": 1384
       },
       "last_28d": {
         "days": 28,
-        "sendout_mean": 450,
-        "dtrs_mean": 984,
-        "utilisation_pct": 45.8,
-        "spare_mean": 534,
+        "sendout_mean": 453,
+        "dtrs_mean": 986,
+        "utilisation_pct": 45.9,
+        "spare_mean": 533,
         "sendout_max_day": 638,
         "unbooked_primary_capacity_latest": 258,
-        "contracted_capacity_latest": 726,
-        "inventory_gwh_latest": 1792
+        "contracted_capacity_latest": 758,
+        "inventory_gwh_latest": 1384
       }
     },
     "EU": {
       "last_7d": {
         "days": 7,
-        "sendout_mean": 4883,
+        "sendout_mean": 4760,
         "dtrs_mean": 8195,
-        "utilisation_pct": 59.6,
-        "spare_mean": 3311,
+        "utilisation_pct": 58.1,
+        "spare_mean": 3435,
         "sendout_max_day": 5518,
-        "unbooked_primary_capacity_latest": 762,
-        "contracted_capacity_latest": 5394,
-        "inventory_gwh_latest": 29101
+        "unbooked_primary_capacity_latest": 606,
+        "contracted_capacity_latest": 5582,
+        "inventory_gwh_latest": 28896
       },
       "last_14d": {
         "days": 14,
-        "sendout_mean": 4953,
+        "sendout_mean": 4951,
         "dtrs_mean": 8206,
-        "utilisation_pct": 60.4,
-        "spare_mean": 3254,
+        "utilisation_pct": 60.3,
+        "spare_mean": 3255,
         "sendout_max_day": 5518,
-        "unbooked_primary_capacity_latest": 762,
-        "contracted_capacity_latest": 5394,
-        "inventory_gwh_latest": 29101
+        "unbooked_primary_capacity_latest": 606,
+        "contracted_capacity_latest": 5582,
+        "inventory_gwh_latest": 28896
       },
       "last_28d": {
         "days": 28,
-        "sendout_mean": 4683,
+        "sendout_mean": 4697,
         "dtrs_mean": 8213,
-        "utilisation_pct": 57.0,
-        "spare_mean": 3530,
+        "utilisation_pct": 57.2,
+        "spare_mean": 3515,
         "sendout_max_day": 5518,
-        "unbooked_primary_capacity_latest": 762,
-        "contracted_capacity_latest": 5394,
-        "inventory_gwh_latest": 29101
+        "unbooked_primary_capacity_latest": 606,
+        "contracted_capacity_latest": 5582,
+        "inventory_gwh_latest": 28896
       }
     }
   },
