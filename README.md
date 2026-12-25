@@ -7,23 +7,19 @@ An open, daily-updated picture of Germany's winter energy supply: gas storage an
 ## Today's assessment
 
 <!-- ASSESSMENT:START -->
-### Daily assessment, 2026-12-24
+### Daily assessment, 2026-12-25
 
-**Verdict: calm. Storage is above the central path, no watch indicator is breached, and the gas price is well below its warning level.**
+**Verdict: calm. Storage is 44.3% full, above the 37.8% warning level for 1 January, and no watch indicator is breached.**
 
-**Changes since yesterday**
-- Storage fill is 44.3% (-0.1 points), or 109.5 TWh (-0.4 TWh); the data is from 22 Dec.
-- The 7-day mean net withdrawal rose to 214 GWh/day (+26), but is below the 393 GWh/day of a week ago.
-- LNG send-out (7-day mean) fell to 446 GWh/day (-30). Norway flow fell to 1,421 GWh/day (-77). The THE gas price eased to 68.3 EUR/MWh (-3.0).
+- Storage fill was unchanged at 44.3% (109.6 TWh, +0.1 TWh) on 23 Dec; it is 0.5 points below a week ago.
+- The 7-day mean net withdrawal fell to 182 GWh/day from 214 GWh/day yesterday. The mean LNG send-out eased to 431 GWh/day (-14).
+- Norway flow rose to 1,447 GWh/day (+26). The THE gas price fell to 66.1 EUR/MWh (-1.9). Temperatures are 5.2 °C above normal.
 
-**Watch indicators**
-None are beyond their warning levels. LNG send-out is above its 350 GWh/day warning level, Norway had 0 days below 1,200 GWh/day in the last 7, and the gas price is below the 120 EUR/MWh level. The next storage checkpoint is 1 Jan 2027: 44.3% now, versus a central path of 39.7% and a warning level of 37.8%.
+**Watch indicators:** none are beyond their warning levels. The next storage checkpoint is 1 January 2027: central 39.7%, warning below 37.8%, current 44.3%.
 
-**Scenario picture**
-- Of 76 replayed winters, the gap exceeds 1 TWh in 0 for the central case, 0 for optimistic, 0 for demand response, 2 for pessimistic, 1 for Norway outage and 6 for LNG squeeze.
-- The power scenarios show no shedding up to extreme cold (S3). Load shedding is needed where imports are limited to 5 GW (S4) or there is also a gas shortage (S5, S6).
+**Scenarios:** Replaying 76 historical weather years, the central case leaves a gap of more than 1 TWh in 0 winters. The optimistic and demand-response cases show 0 of 76, the pessimistic case 2 of 76, the Norway outage case 1 of 76, and the LNG squeeze case 4 of 76. This is a weather replay, not a forecast, and the supply assumptions are judgements.
 
-The weather replay is not a forecast, and the supply assumptions are judgements. Some data feeds (GIE, Energy-Charts prices/flows and frequency) reported issues, so some figures may be incomplete.
+Note: the price and frequency data fetches reported issues today.
 
 <sub>Auto-generated (written by claude-sonnet-5-5) from `report/briefing.json`. Not an official forecast.</sub>
 

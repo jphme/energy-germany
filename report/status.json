@@ -1,70 +1,53 @@
 {
-  "started": "2026-12-24T12:38:38+00:00",
+  "started": "2026-12-25T12:24:57+00:00",
   "steps": {
     "fetch_temperature": {
       "script": "scripts/fetch_temperature.py",
       "status": "ok",
-      "seconds": 2.9
+      "seconds": 2.8
     },
     "fetch_temperature_dwd": {
       "script": "scripts/fetch_temperature_dwd.py",
       "status": "ok",
-      "seconds": 10.0
+      "seconds": 8.0
     },
     "fetch_gas_storage": {
       "script": "scripts/fetch_gas_storage.py",
       "status": "ok",
-      "seconds": 23.8
+      "seconds": 14.7
     },
     "fetch_smard": {
       "script": "scripts/fetch_smard.py",
       "status": "ok",
-      "seconds": 11.8
+      "seconds": 8.9
     },
     "fetch_gas_supply": {
       "script": "scripts/fetch_gas_supply.py",
       "status": "ok",
-      "seconds": 126.1
+      "seconds": 103.9
     },
     "fetch_gie": {
       "script": "scripts/fetch_gie.py --no-company",
-      "status": "failed",
-      "returncode": 1,
-      "seconds": 41.6,
-      "log_tail": [
-        "AGSI+ Germany",
-        "AGSI+ EU",
-        "ALSI Germany",
-        "ALSI EU",
-        "ALSI per German terminal",
-        "FAILED alsi_de_facility: ValueError: No objects to concatenate",
-        "wrote agsi_de_daily.csv: 5835 rows, 2011-01-01 .. 2026-12-22",
-        "wrote agsi_eu_daily.csv: 5835 rows, 2011-01-01 .. 2026-12-22",
-        "wrote alsi_de_daily.csv: 5470 rows, 2012-01-01 .. 2026-12-22",
-        "wrote alsi_eu_daily.csv: 5470 rows, 2012-01-01 .. 2026-12-22",
-        "wrote gas_storage_de_daily.csv: 5835 rows, 2011-01-01 .. 2026-12-22",
-        "wrote gas_storage_history_by_winter.csv: 366 rows",
-        "wrote gas_storage_history_by_winter_twh.csv: 366 rows",
-        "api calls: 17; failed: ['alsi_de_facility']"
-      ]
+      "status": "ok",
+      "seconds": 30.2
     },
     "fetch_energycharts_power": {
       "script": "scripts/fetch_energycharts_power.py",
       "status": "ok",
-      "seconds": 320.9
+      "seconds": 311.0
     },
     "fetch_energycharts_prices_flows": {
       "script": "scripts/fetch_energycharts_prices_flows.py",
       "status": "failed",
       "returncode": 1,
-      "seconds": 219.4,
+      "seconds": 218.3,
       "log_tail": [
-        "HTTP 503 https://api.energy-charts.info/price?bzn=DE-LU&start=2026-11-23&end=2026-12-26",
-        "HTTP 503 https://api.energy-charts.info/price?bzn=DE-LU&start=2026-11-23&end=2026-12-26",
-        "HTTP 503 https://api.energy-charts.info/price?bzn=DE-LU&start=2026-11-23&end=2026-12-26",
-        "HTTP 503 https://api.energy-charts.info/price?bzn=DE-LU&start=2026-11-23&end=2026-12-26",
-        "HTTP 503 https://api.energy-charts.info/price?bzn=DE-LU&start=2026-11-23&end=2026-12-26",
-        "HTTP 503 https://api.energy-charts.info/price?bzn=DE-LU&start=2026-11-23&end=2026-12-26",
+        "HTTP 503 https://api.energy-charts.info/price?bzn=DE-LU&start=2026-11-23&end=2026-12-27",
+        "HTTP 503 https://api.energy-charts.info/price?bzn=DE-LU&start=2026-11-23&end=2026-12-27",
+        "HTTP 503 https://api.energy-charts.info/price?bzn=DE-LU&start=2026-11-23&end=2026-12-27",
+        "HTTP 503 https://api.energy-charts.info/price?bzn=DE-LU&start=2026-11-23&end=2026-12-27",
+        "HTTP 503 https://api.energy-charts.info/price?bzn=DE-LU&start=2026-11-23&end=2026-12-27",
+        "HTTP 503 https://api.energy-charts.info/price?bzn=DE-LU&start=2026-11-23&end=2026-12-27",
         "Traceback (most recent call last):",
         "  File \"/home/runner/work/energy-germany/energy-germany/scripts/fetch_energycharts_prices_flows.py\", line 52, in <module>",
         "    p = price(WIN_START.isoformat(), tom.isoformat()).dropna()",
@@ -73,14 +56,14 @@
         "    d = get(\"price\", bzn=\"DE-LU\", start=start, end=end)",
         "  File \"/home/runner/work/energy-germany/energy-germany/scripts/fetch_energycharts_prices_flows.py\", line 34, in get",
         "    raise RuntimeError(f\"failed {ep} {p}\")",
-        "RuntimeError: failed price {'bzn': 'DE-LU', 'start': '2026-11-23', 'end': '2026-12-26'}"
+        "RuntimeError: failed price {'bzn': 'DE-LU', 'start': '2026-11-23', 'end': '2026-12-27'}"
       ]
     },
     "fetch_energycharts_frequency": {
       "script": "scripts/fetch_energycharts_frequency.py",
       "status": "failed",
       "returncode": 1,
-      "seconds": 16.1,
+      "seconds": 15.0,
       "log_tail": [
         "Traceback (most recent call last):",
         "  File \"/home/runner/work/energy-germany/energy-germany/scripts/fetch_energycharts_frequency.py\", line 23, in <module>",
@@ -96,12 +79,12 @@
     "analyze_lng": {
       "script": "scripts/analyze_lng.py",
       "status": "ok",
-      "seconds": 0.5
+      "seconds": 0.6
     },
     "model_gas": {
       "script": "model/gas_model.py",
       "status": "ok",
-      "seconds": 28.0
+      "seconds": 36.6
     },
     "model_gas_doc": {
       "script": "model/make_gas_doc.py",
@@ -111,37 +94,37 @@
     "model_power": {
       "script": "model/power_model.py",
       "status": "ok",
-      "seconds": 1.6
+      "seconds": 2.0
     },
     "build_site_data": {
       "script": "scripts/build_site_data.py",
       "status": "ok",
-      "seconds": 0.6
+      "seconds": 0.8
     },
     "make_charts": {
       "script": "scripts/make_charts.py",
       "status": "ok",
-      "seconds": 2.8
+      "seconds": 2.6
     },
     "assess": {
       "script": "scripts/assess.py",
       "status": "ok",
-      "seconds": 8.1
+      "seconds": 6.9
     },
     "build_dashboard_data": {
       "script": "scripts/build_dashboard_data.py",
       "status": "ok",
-      "seconds": 0.0
+      "seconds": 0.1
     },
     "translate_de": {
       "script": "scripts/translate_de.py",
       "status": "ok",
-      "seconds": 11.1
+      "seconds": 9.2
     }
   },
-  "fetch_seconds": 556.4,
-  "finished": "2026-12-24T12:48:48+00:00",
-  "total_seconds": 609.2,
+  "fetch_seconds": 544.4,
+  "finished": "2026-12-25T12:35:00+00:00",
+  "total_seconds": 603.1,
   "all_fetch_failed": false,
   "model_failed": false
 }
