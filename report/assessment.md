@@ -1,15 +1,20 @@
-### Daily assessment, 2026-12-25
+### Daily assessment, 2026-12-26
 
-**Verdict: calm. Storage is 44.3% full, above the 37.8% warning level for 1 January, and no watch indicator is breached.**
+**Verdict: calm. Storage is 44.7% full, above the 37.8% warning level for 1 January, and no watch indicator is breached.**
 
-- Storage fill was unchanged at 44.3% (109.6 TWh, +0.1 TWh) on 23 Dec; it is 0.5 points below a week ago.
-- The 7-day mean net withdrawal fell to 182 GWh/day from 214 GWh/day yesterday. The mean LNG send-out eased to 431 GWh/day (-14).
-- Norway flow rose to 1,447 GWh/day (+26). The THE gas price fell to 66.1 EUR/MWh (-1.9). Temperatures are 5.2 °C above normal.
+- Storage rose to 44.7% (110.5 TWh) on 24 Dec, up 0.4 points from the day before. The 7-day mean net withdrawal swung to -18 GWh/day from 182 GWh/day, so storage is now slightly net injecting.
+- LNG send-out (7-day mean) fell to 421 GWh/day, down 10 from yesterday and 155 from a week ago. Norway flow was steady at 1,450 GWh/day.
+- The THE gas price was 65.8 EUR/MWh, down 6.8 from a week ago. Temperatures are 5.5 °C above normal, and the 16-day outlook is 2.8 °C above normal.
 
-**Watch indicators:** none are beyond their warning levels. The next storage checkpoint is 1 January 2027: central 39.7%, warning below 37.8%, current 44.3%.
+**Watch indicators:** none are beyond their warning levels. The next checkpoint is 1 January 2027: central path 39.7%, warning below 37.8%, currently 44.7%.
 
-**Scenarios:** Replaying 76 historical weather years, the central case leaves a gap of more than 1 TWh in 0 winters. The optimistic and demand-response cases show 0 of 76, the pessimistic case 2 of 76, the Norway outage case 1 of 76, and the LNG squeeze case 4 of 76. This is a weather replay, not a forecast, and the supply assumptions are judgements.
+**Scenarios:** 
+- Of 76 replayed winters, 0 leave a gap of more than 1 TWh in the central, optimistic and demand-response cases.
+- 1 of 76 does so in the pessimistic case and in the Norway-outage case.
+- 2 of 76 do so in the LNG-squeeze case.
 
-Note: the price and frequency data fetches reported issues today.
+The weather replay is not a forecast, and the supply assumptions are judgements.
+
+Note: the power-system stress cases S4 to S6 (import limits or gas shortage on top of extreme cold) show load shedding. Two data fetches, prices/flows and frequency, had issues.
 
 <sub>Auto-generated (written by claude-sonnet-5-5) from `report/briefing.json`. Not an official forecast.</sub>

@@ -1,55 +1,55 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "metrics": {
   "storage_fill_pct": {
-   "date": "2026-12-23",
-   "value": 44.3,
+   "date": "2026-12-24",
+   "value": 44.7,
    "prev_day": 44.3,
-   "d_prev_day": 0.0,
-   "week_ago": 44.8,
-   "d_week_ago": -0.5
+   "d_prev_day": 0.4,
+   "week_ago": 44.6,
+   "d_week_ago": 0.1
   },
   "storage_twh": {
-   "date": "2026-12-23",
-   "value": 109.6,
-   "prev_day": 109.5,
-   "d_prev_day": 0.1,
-   "week_ago": 110.8,
-   "d_week_ago": -1.3
+   "date": "2026-12-24",
+   "value": 110.5,
+   "prev_day": 109.6,
+   "d_prev_day": 0.9,
+   "week_ago": 110.4,
+   "d_week_ago": 0.1
   },
   "net_withdrawal_7d_mean_gwh_d": {
-   "date": "2026-12-23",
-   "value": 182.0,
-   "prev_day": 214.0,
-   "d_prev_day": -32.0,
-   "week_ago": 267.0,
-   "d_week_ago": -85.0
+   "date": "2026-12-24",
+   "value": -18.0,
+   "prev_day": 182.0,
+   "d_prev_day": -199.0,
+   "week_ago": 289.0,
+   "d_week_ago": -306.0
   },
   "lng_sendout_gwh_d": {
-   "date": "2026-12-23",
-   "value": 431.0,
-   "prev_day": 446.0,
-   "d_prev_day": -14.0,
-   "week_ago": 594.0,
-   "d_week_ago": -163.0,
+   "date": "2026-12-24",
+   "value": 421.0,
+   "prev_day": 431.0,
+   "d_prev_day": -10.0,
+   "week_ago": 576.0,
+   "d_week_ago": -155.0,
    "note": "German terminals, GIE ALSI, 7-day mean"
   },
   "norway_flow_gwh_d": {
-   "date": "2026-12-24",
-   "value": 1447.0,
-   "prev_day": 1421.0,
-   "d_prev_day": 26.0,
-   "week_ago": 1482.0,
-   "d_week_ago": -35.0
+   "date": "2026-12-25",
+   "value": 1450.0,
+   "prev_day": 1447.0,
+   "d_prev_day": 3.0,
+   "week_ago": 1519.0,
+   "d_week_ago": -69.0
   },
   "norway_days_below_1200_last7": 0,
   "the_gas_price_eur_mwh": {
-   "date": "2026-12-25",
-   "value": 66.1,
-   "prev_day": 68.0,
-   "d_prev_day": -1.9,
-   "week_ago": 71.2,
-   "d_week_ago": -5.2
+   "date": "2026-12-26",
+   "value": 65.8,
+   "prev_day": 66.0,
+   "d_prev_day": -0.1,
+   "week_ago": 72.7,
+   "d_week_ago": -6.8
   },
   "dayahead_price_7d": {
    "mean_eur_mwh": 154.8,
@@ -83,40 +83,40 @@
    "note": "positive = net import"
   },
   "temperature": {
-   "date": "2026-12-24",
-   "t_mean_c": 8.3,
-   "climatology_c": 3.1,
-   "anomaly_c": 5.2,
-   "last_7d_anomaly_c": 2.9
+   "date": "2026-12-25",
+   "t_mean_c": 8.4,
+   "climatology_c": 2.9,
+   "anomaly_c": 5.5,
+   "last_7d_anomaly_c": 3.3
   },
   "temperature_outlook": {
    "days": 16,
-   "from": "2026-12-25",
-   "to": "2027-01-09",
-   "mean_c": 4.0,
-   "min_c": -1.2,
-   "anomaly_c": 2.0
+   "from": "2026-12-26",
+   "to": "2027-01-10",
+   "mean_c": 4.7,
+   "min_c": 1.5,
+   "anomaly_c": 2.8
   }
  },
  "scenarios_gas": {
   "basis": "weather replay of past winters, trend-adjusted; winters_with_shortfall = replayed winters with any unmet demand",
   "cases": {
    "pessimistisch": {
-    "winters_with_shortfall": 3,
+    "winters_with_shortfall": 2,
     "of": 76,
-    "share": 0.039,
-    "winters_with_min_fill_below_10pct": 6,
-    "fill_1apr_median_pct": 32.0,
-    "fill_1apr_p10_pct": 16.3,
-    "winters_gap_over_1twh": 2
+    "share": 0.026,
+    "winters_with_min_fill_below_10pct": 5,
+    "fill_1apr_median_pct": 33.5,
+    "fill_1apr_p10_pct": 18.1,
+    "winters_gap_over_1twh": 1
    },
    "zentral": {
-    "winters_with_shortfall": 1,
+    "winters_with_shortfall": 0,
     "of": 76,
-    "share": 0.013,
+    "share": 0.0,
     "winters_with_min_fill_below_10pct": 1,
-    "fill_1apr_median_pct": 39.0,
-    "fill_1apr_p10_pct": 23.3,
+    "fill_1apr_median_pct": 40.6,
+    "fill_1apr_p10_pct": 25.2,
     "winters_gap_over_1twh": 0
    },
    "optimistisch": {
@@ -124,26 +124,26 @@
     "of": 76,
     "share": 0.0,
     "winters_with_min_fill_below_10pct": 0,
-    "fill_1apr_median_pct": 50.1,
-    "fill_1apr_p10_pct": 34.3,
+    "fill_1apr_median_pct": 51.7,
+    "fill_1apr_p10_pct": 36.3,
     "winters_gap_over_1twh": 0
    },
    "lng_squeeze": {
-    "winters_with_shortfall": 6,
+    "winters_with_shortfall": 4,
     "of": 76,
-    "share": 0.079,
-    "winters_with_min_fill_below_10pct": 8,
-    "fill_1apr_median_pct": 29.5,
-    "fill_1apr_p10_pct": 13.7,
-    "winters_gap_over_1twh": 4
+    "share": 0.053,
+    "winters_with_min_fill_below_10pct": 6,
+    "fill_1apr_median_pct": 31.0,
+    "fill_1apr_p10_pct": 15.6,
+    "winters_gap_over_1twh": 2
    },
    "norway_outage": {
     "winters_with_shortfall": 1,
     "of": 76,
     "share": 0.013,
-    "winters_with_min_fill_below_10pct": 3,
-    "fill_1apr_median_pct": 34.8,
-    "fill_1apr_p10_pct": 19.0,
+    "winters_with_min_fill_below_10pct": 2,
+    "fill_1apr_median_pct": 36.4,
+    "fill_1apr_p10_pct": 21.0,
     "winters_gap_over_1twh": 1
    },
    "demand_response": {
@@ -151,12 +151,12 @@
     "of": 76,
     "share": 0.0,
     "winters_with_min_fill_below_10pct": 0,
-    "fill_1apr_median_pct": 45.6,
-    "fill_1apr_p10_pct": 30.6,
+    "fill_1apr_median_pct": 47.2,
+    "fill_1apr_p10_pct": 32.5,
     "winters_gap_over_1twh": 0
    }
   },
-  "model_last_storage_day": "2026-12-23"
+  "model_last_storage_day": "2026-12-24"
  },
  "gas_watch": {
   "thresholds": {
@@ -191,15 +191,15 @@
   },
   "breached": [],
   "ok": [
-   "LNG send-out 7-day mean 431 GWh/day vs warning level 350",
+   "LNG send-out 7-day mean 421 GWh/day vs warning level 350",
    "Norway flow below 1,200 GWh/day on 0 of the last 7 days",
-   "THE gas price 66.1 EUR/MWh vs warning level 120"
+   "THE gas price 65.8 EUR/MWh vs warning level 120"
   ],
   "next_checkpoint": {
    "date": "2027-01-01",
    "central_pct": 39.7,
    "warning_below_pct": 37.8,
-   "current_pct": 44.3
+   "current_pct": 44.7
   }
  },
  "scenarios_power": {
@@ -224,12 +224,12 @@
   "S4": {
    "label": "S3 + imports limited to 5 GW",
    "margin_with_reserve_gw": -5.748,
-   "margin_with_reserve_p90_load_gw": -8.809,
+   "margin_with_reserve_p90_load_gw": -8.81,
    "verdict": "load shedding needed"
   },
   "S5": {
    "label": "S3 + gas shortage",
-   "margin_with_reserve_gw": -9.006,
+   "margin_with_reserve_gw": -9.007,
    "margin_with_reserve_p90_load_gw": -12.068,
    "verdict": "load shedding needed"
   },

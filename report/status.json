@@ -1,5 +1,5 @@
 {
-  "started": "2026-12-25T12:24:57+00:00",
+  "started": "2026-12-26T11:47:57+00:00",
   "steps": {
     "fetch_temperature": {
       "script": "scripts/fetch_temperature.py",
@@ -9,45 +9,45 @@
     "fetch_temperature_dwd": {
       "script": "scripts/fetch_temperature_dwd.py",
       "status": "ok",
-      "seconds": 8.0
+      "seconds": 8.5
     },
     "fetch_gas_storage": {
       "script": "scripts/fetch_gas_storage.py",
       "status": "ok",
-      "seconds": 14.7
+      "seconds": 17.8
     },
     "fetch_smard": {
       "script": "scripts/fetch_smard.py",
       "status": "ok",
-      "seconds": 8.9
+      "seconds": 10.5
     },
     "fetch_gas_supply": {
       "script": "scripts/fetch_gas_supply.py",
       "status": "ok",
-      "seconds": 103.9
+      "seconds": 118.8
     },
     "fetch_gie": {
       "script": "scripts/fetch_gie.py --no-company",
       "status": "ok",
-      "seconds": 30.2
+      "seconds": 32.6
     },
     "fetch_energycharts_power": {
       "script": "scripts/fetch_energycharts_power.py",
       "status": "ok",
-      "seconds": 311.0
+      "seconds": 314.1
     },
     "fetch_energycharts_prices_flows": {
       "script": "scripts/fetch_energycharts_prices_flows.py",
       "status": "failed",
       "returncode": 1,
-      "seconds": 218.3,
+      "seconds": 218.8,
       "log_tail": [
-        "HTTP 503 https://api.energy-charts.info/price?bzn=DE-LU&start=2026-11-23&end=2026-12-27",
-        "HTTP 503 https://api.energy-charts.info/price?bzn=DE-LU&start=2026-11-23&end=2026-12-27",
-        "HTTP 503 https://api.energy-charts.info/price?bzn=DE-LU&start=2026-11-23&end=2026-12-27",
-        "HTTP 503 https://api.energy-charts.info/price?bzn=DE-LU&start=2026-11-23&end=2026-12-27",
-        "HTTP 503 https://api.energy-charts.info/price?bzn=DE-LU&start=2026-11-23&end=2026-12-27",
-        "HTTP 503 https://api.energy-charts.info/price?bzn=DE-LU&start=2026-11-23&end=2026-12-27",
+        "HTTP 503 https://api.energy-charts.info/price?bzn=DE-LU&start=2026-11-23&end=2026-12-28",
+        "HTTP 503 https://api.energy-charts.info/price?bzn=DE-LU&start=2026-11-23&end=2026-12-28",
+        "HTTP 503 https://api.energy-charts.info/price?bzn=DE-LU&start=2026-11-23&end=2026-12-28",
+        "HTTP 503 https://api.energy-charts.info/price?bzn=DE-LU&start=2026-11-23&end=2026-12-28",
+        "HTTP 503 https://api.energy-charts.info/price?bzn=DE-LU&start=2026-11-23&end=2026-12-28",
+        "HTTP 503 https://api.energy-charts.info/price?bzn=DE-LU&start=2026-11-23&end=2026-12-28",
         "Traceback (most recent call last):",
         "  File \"/home/runner/work/energy-germany/energy-germany/scripts/fetch_energycharts_prices_flows.py\", line 52, in <module>",
         "    p = price(WIN_START.isoformat(), tom.isoformat()).dropna()",
@@ -56,14 +56,14 @@
         "    d = get(\"price\", bzn=\"DE-LU\", start=start, end=end)",
         "  File \"/home/runner/work/energy-germany/energy-germany/scripts/fetch_energycharts_prices_flows.py\", line 34, in get",
         "    raise RuntimeError(f\"failed {ep} {p}\")",
-        "RuntimeError: failed price {'bzn': 'DE-LU', 'start': '2026-11-23', 'end': '2026-12-27'}"
+        "RuntimeError: failed price {'bzn': 'DE-LU', 'start': '2026-11-23', 'end': '2026-12-28'}"
       ]
     },
     "fetch_energycharts_frequency": {
       "script": "scripts/fetch_energycharts_frequency.py",
       "status": "failed",
       "returncode": 1,
-      "seconds": 15.0,
+      "seconds": 14.0,
       "log_tail": [
         "Traceback (most recent call last):",
         "  File \"/home/runner/work/energy-germany/energy-germany/scripts/fetch_energycharts_frequency.py\", line 23, in <module>",
@@ -79,12 +79,12 @@
     "analyze_lng": {
       "script": "scripts/analyze_lng.py",
       "status": "ok",
-      "seconds": 0.6
+      "seconds": 0.4
     },
     "model_gas": {
       "script": "model/gas_model.py",
       "status": "ok",
-      "seconds": 36.6
+      "seconds": 22.6
     },
     "model_gas_doc": {
       "script": "model/make_gas_doc.py",
@@ -94,17 +94,17 @@
     "model_power": {
       "script": "model/power_model.py",
       "status": "ok",
-      "seconds": 2.0
+      "seconds": 1.5
     },
     "build_site_data": {
       "script": "scripts/build_site_data.py",
       "status": "ok",
-      "seconds": 0.8
+      "seconds": 0.6
     },
     "make_charts": {
       "script": "scripts/make_charts.py",
       "status": "ok",
-      "seconds": 2.6
+      "seconds": 1.9
     },
     "assess": {
       "script": "scripts/assess.py",
@@ -114,17 +114,17 @@
     "build_dashboard_data": {
       "script": "scripts/build_dashboard_data.py",
       "status": "ok",
-      "seconds": 0.1
+      "seconds": 0.0
     },
     "translate_de": {
       "script": "scripts/translate_de.py",
       "status": "ok",
-      "seconds": 9.2
+      "seconds": 9.6
     }
   },
-  "fetch_seconds": 544.4,
-  "finished": "2026-12-25T12:35:00+00:00",
-  "total_seconds": 603.1,
+  "fetch_seconds": 546.9,
+  "finished": "2026-12-26T11:57:48+00:00",
+  "total_seconds": 590.5,
   "all_fetch_failed": false,
   "model_failed": false
 }

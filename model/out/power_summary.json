@@ -59,7 +59,7 @@
       "2023": 71.203,
       "2024": 71.697,
       "2025": 73.186,
-      "2026": 74.102
+      "2026": 74.103
     },
     "level_trend_gw_per_year_2022_2025": 1.186,
     "check_vs_7_dec": {
@@ -450,7 +450,7 @@
       "netzreserve_callable_gw": 2.371,
       "margin_market_gw": -8.119,
       "margin_with_reserve_gw": -5.748,
-      "margin_with_reserve_p90_load_gw": -8.809,
+      "margin_with_reserve_p90_load_gw": -8.81,
       "shortfall_gw": 5.748,
       "verdict": "load shedding needed",
       "verdict_p90_load": "load shedding needed",
@@ -478,13 +478,13 @@
       "peak_load_p90_gw": 80.514,
       "available_market_gw": 66.075,
       "netzreserve_callable_gw": 2.371,
-      "margin_market_gw": -11.377,
-      "margin_with_reserve_gw": -9.006,
+      "margin_market_gw": -11.378,
+      "margin_with_reserve_gw": -9.007,
       "margin_with_reserve_p90_load_gw": -12.068,
-      "shortfall_gw": 9.006,
+      "shortfall_gw": 9.007,
       "verdict": "load shedding needed",
       "verdict_p90_load": "load shedding needed",
-      "gas_needed_to_balance_gw": 15.306,
+      "gas_needed_to_balance_gw": 15.307,
       "components": {
         "lignite": 12.714,
         "hard_coal": 8.009,
@@ -635,7 +635,7 @@
       "share_if_at_cap_24h_pct": 23.2,
       "five_day_twh": 4.39,
       "five_day_pct_of_storage": 4.0,
-      "pct_of_last_storage_withdrawal": -791.5,
+      "pct_of_last_storage_withdrawal": -95.3,
       "consumption_basis": "observed mean 30 Nov-6 Dec (THE)"
     },
     {
@@ -643,12 +643,12 @@
       "gas_power_mean_gw": 18.48,
       "gas_gwh_thermal_per_day": 887,
       "gas_gwh_thermal_per_day_if_at_cap_24h": 956,
-      "german_gas_consumption_gwh_per_day": 5205,
-      "share_of_daily_consumption_pct": 17.0,
+      "german_gas_consumption_gwh_per_day": 5198,
+      "share_of_daily_consumption_pct": 17.1,
       "share_if_at_cap_24h_pct": 18.4,
       "five_day_twh": 4.44,
       "five_day_pct_of_storage": 4.0,
-      "pct_of_last_storage_withdrawal": -800.4,
+      "pct_of_last_storage_withdrawal": -96.4,
       "consumption_basis": "quadratic fit at -5 C, weekday, 2026/27 level"
     },
     {
@@ -656,12 +656,12 @@
       "gas_power_mean_gw": 18.48,
       "gas_gwh_thermal_per_day": 887,
       "gas_gwh_thermal_per_day_if_at_cap_24h": 956,
-      "german_gas_consumption_gwh_per_day": 6111,
+      "german_gas_consumption_gwh_per_day": 6102,
       "share_of_daily_consumption_pct": 14.5,
       "share_if_at_cap_24h_pct": 15.7,
       "five_day_twh": 4.44,
       "five_day_pct_of_storage": 4.0,
-      "pct_of_last_storage_withdrawal": -800.4,
+      "pct_of_last_storage_withdrawal": -96.4,
       "consumption_basis": "quadratic fit at -10 C, weekday, 2026/27 level"
     },
     {
@@ -669,12 +669,12 @@
       "gas_power_mean_gw": 18.48,
       "gas_gwh_thermal_per_day": 887,
       "gas_gwh_thermal_per_day_if_at_cap_24h": 956,
-      "german_gas_consumption_gwh_per_day": 6111,
+      "german_gas_consumption_gwh_per_day": 6102,
       "share_of_daily_consumption_pct": 14.5,
       "share_if_at_cap_24h_pct": 15.7,
       "five_day_twh": 4.44,
       "five_day_pct_of_storage": 4.0,
-      "pct_of_last_storage_withdrawal": -800.4,
+      "pct_of_last_storage_withdrawal": -96.4,
       "consumption_basis": "quadratic fit at -10 C, weekday, 2026/27 level"
     },
     {
@@ -682,12 +682,12 @@
       "gas_power_mean_gw": 6.3,
       "gas_gwh_thermal_per_day": 302,
       "gas_gwh_thermal_per_day_if_at_cap_24h": 302,
-      "german_gas_consumption_gwh_per_day": 6111,
-      "share_of_daily_consumption_pct": 4.9,
-      "share_if_at_cap_24h_pct": 4.9,
+      "german_gas_consumption_gwh_per_day": 6102,
+      "share_of_daily_consumption_pct": 5.0,
+      "share_if_at_cap_24h_pct": 5.0,
       "five_day_twh": 1.51,
       "five_day_pct_of_storage": 1.4,
-      "pct_of_last_storage_withdrawal": -272.8,
+      "pct_of_last_storage_withdrawal": -32.9,
       "consumption_basis": "quadratic fit at -10 C, weekday, 2026/27 level"
     },
     {
@@ -695,24 +695,24 @@
       "gas_power_mean_gw": 6.3,
       "gas_gwh_thermal_per_day": 302,
       "gas_gwh_thermal_per_day_if_at_cap_24h": 302,
-      "german_gas_consumption_gwh_per_day": 6111,
-      "share_of_daily_consumption_pct": 4.9,
-      "share_if_at_cap_24h_pct": 4.9,
+      "german_gas_consumption_gwh_per_day": 6102,
+      "share_of_daily_consumption_pct": 5.0,
+      "share_if_at_cap_24h_pct": 5.0,
       "five_day_twh": 1.51,
       "five_day_pct_of_storage": 1.4,
-      "pct_of_last_storage_withdrawal": -272.8,
+      "pct_of_last_storage_withdrawal": -32.9,
       "consumption_basis": "quadratic fit at -10 C, weekday, 2026/27 level"
     }
   ],
   "gas_context": {
-    "storage_twh": 109.579,
-    "storage_date": "2026-12-23",
-    "last_net_withdrawal_gwh_per_day": -110.84,
+    "storage_twh": 110.5,
+    "storage_date": "2026-12-24",
+    "last_net_withdrawal_gwh_per_day": -920.5,
     "consumption_fit_r2": 0.886,
-    "consumption_fit_r2_linear": 0.886,
+    "consumption_fit_r2_linear": 0.885,
     "coldest_day_in_fit_C": -6.16,
     "max_observed_daily_gwh": 5160.148,
-    "linear_prediction_minus10_gwh": 5970.118,
+    "linear_prediction_minus10_gwh": 5964.91,
     "note": "THE total_gwh sums to about 860 TWh per year, i.e. it includes gas for power; share is therefore gas-for-power divided by total."
   },
   "winter_stress_hours": [
